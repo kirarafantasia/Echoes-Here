@@ -36,6 +36,10 @@ button,select{font:inherit;font-size:16px;min-height:44px;padding:8px 14px;borde
 button.pri{background:var(--sky);color:#fff;border-color:transparent}
 button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
 .near h2{font-size:28px}
+.tg{display:flex;gap:16px;flex-wrap:wrap}.tg label{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}.tg input{width:22px;height:22px;accent-color:var(--brick)}
+.news{border-top:1px solid var(--line);padding-top:12px}.news h3{font-size:21px;margin-bottom:6px}
+.news ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.news a{color:var(--ink);text-decoration:none}.news a:hover{text-decoration:underline}.news small{color:var(--mut);display:block;font-size:13px}
 .near .yr{color:var(--brick);font-weight:700}
 .dist{font-variant-numeric:tabular-nums;white-space:nowrap}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
@@ -55,7 +59,7 @@ footer{padding:24px max(5vw,16px) 40px;color:var(--mut);font-size:14px;max-width
 <body>
 <header>
   <h1>Echoes Here｜此地回聲</h1>
-  <p>走到古蹟或事件現場附近時，手機會提醒你：這裡曾經發生過什麼事。第一站：桃園市，目前收錄 13 個地點，每則故事都附上出處。</p>
+  <p>走到古蹟或事件現場附近時，手機會提醒你這裡曾經發生過什麼事，也能推播你所在行政區最近的新聞。第一站：桃園市，目前收錄 13 個地點，每則故事都附上出處。</p>
 </header>
 
 <main class="band">
@@ -69,8 +73,13 @@ footer{padding:24px max(5vw,16px) 40px;color:var(--mut);font-size:14px;max-width
           <select id="rad"><option value="200">200 公尺</option><option value="500" selected>500 公尺</option><option value="1000">1 公里</option><option value="2000">2 公里</option></select>
         </label>
       </div>
+      <div class="tg" role="group" aria-label="要推播哪些事件">
+        <label><input type="checkbox" id="pushH" checked>推播歷史事件</label>
+        <label><input type="checkbox" id="pushN" checked>推播附近新聞</label>
+      </div>
       <div class="note">若瀏覽器不允許定位（例如在預覽視窗裡），可以直接點地圖任一處，假裝自己走到那裡，一樣會跳出提醒。</div>
       <div class="near" id="near"></div>
+      <div class="news" id="news"></div>
     </section>
   </div>
 </main>
@@ -85,7 +94,7 @@ footer{padding:24px max(5vw,16px) 40px;color:var(--mut);font-size:14px;max-width
 </section>
 
 <footer>
-  地點座標取自維基百科或依地址估計（標示「約略位置」者），僅供提醒用，實際位置請以現場為準。內容整理自文末各則出處，若發現錯誤歡迎回報。
+  地點座標取自維基百科或依地址估計（標示「約略位置」者），僅供提醒用，實際位置請以現場為準。內容整理自文末各則出處，若發現錯誤歡迎回報。新聞每 3 小時從 Google 新聞依行政區名稱自動抓取，只比對到「區」，不代表事件就在你身邊。
 </footer>
 <div id="toast" role="status"></div>
 
@@ -134,9 +143,10 @@ const S=[
 ];
 const $=q=>document.querySelector(q),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let me=null,sel=null,watch=null,notified=new Set(),visited=new Set(store.get("tyh-visited",[]));
+let me=null,sel=null,watch=null,NEWS=null,curD=null,notified=new Set(),visited=new Set(store.get("tyh-visited",[]));
 const rad=()=>+$("#rad").value;
 $("#rad").value=store.get("tyh-rad","500");
+$("#pushH").checked=store.get("tyh-pushH",true);$("#pushN").checked=store.get("tyh-pushN",true);
 function dist(a,b,c,d){const R=6371e3,r=Math.PI/180,x=(c-a)*r,y=(d-b)*r,h=Math.sin(x/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
 const fmt=m=>m<1000?Math.round(m)+" 公尺":(m/1000).toFixed(1)+" 公里";
 const B={la0:24.79,la1:25.11,lo0:121.04,lo1:121.36},K=Math.cos(24.95*Math.PI/180);
@@ -168,13 +178,24 @@ function listHtml(){const e=$("#era").value;let a=S.filter(p=>!e||p.e===e);
  if(me)a=[...a].sort((x,y)=>dist(me.lat,me.lon,x.lat,x.lon)-dist(me.lat,me.lon,y.lat,y.lon));
  $("#count").textContent=`${a.length} 個地點，已走訪 ${visited.size} 個`;
  $("#list").innerHTML=a.map(p=>`<button class="stamp${sel===p.id?" on":""}" data-id="${p.id}"><div class="meta"><span>${esc(p.y)}</span><span>${esc(p.d)}</span><span>${esc(p.e)}</span>${me?`<span class="dist">${fmt(dist(me.lat,me.lon,p.lat,p.lon))}</span>`:""}</div><h3>${esc(p.n)}</h3>${visited.has(p.id)?'<span class="got" style="align-self:flex-start">已走訪</span>':""}<span style="font-size:15px;color:var(--mut)">${esc(p.t.slice(0,54))}…</span></button>`).join("")}
-function render(){draw();nearHtml();listHtml()}
+function render(){draw();nearHtml();listHtml();newsHtml()}
 function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("show"),7000)}
-function check(){if(!me)return;for(const p of S){const d=dist(me.lat,me.lon,p.lat,p.lon);
+function push(msg,title,body,tag){toast(msg);
+ try{if(window.Notification&&Notification.permission==="granted")new Notification(title,{body,tag})}catch(e){}
+ try{navigator.vibrate&&navigator.vibrate([120,60,120])}catch(e){}}
+function district(){if(!me||!NEWS||!NEWS.districts.length)return null;let b=null,bd=1/0;
+ for(const x of NEWS.districts){const d=dist(me.lat,me.lon,x.lat,x.lon);if(d<bd){bd=d;b=x}}return bd<15000?b:null}
+const ago=t=>{const m=(Date.now()-new Date(t))/6e4;return !t||isNaN(m)?"":m<60?Math.max(1,Math.round(m))+" 分鐘前":m<1440?Math.round(m/60)+" 小時前":Math.round(m/1440)+" 天前"};
+function newsHtml(){const el=$("#news");
+ if(!NEWS){el.innerHTML=`<p class="note">附近新聞要在正式網址上才讀得到。</p>`;return}
+ const D=district();
+ if(!D){el.innerHTML=`<p class="note">開始定位（或點地圖）後，這裡會列出你所在行政區最近的新聞。</p>`;return}
+ el.innerHTML=`<h3>${esc(D.n)}最近的新聞</h3>`+(D.news.length?`<ul>${D.news.map(x=>`<li><a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a><small>${esc(x.s)}${x.at?" · "+ago(x.at):""}</small></li>`).join("")}</ul>`:`<p class="note">這幾天沒有抓到${esc(D.n)}的新聞。</p>`)}
+function checkNews(){const D=district();if(!D||D.n===curD)return;curD=D.n;
+ if($("#pushN").checked&&D.news.length){const x=D.news[0];push(`你進入${D.n}，最近有 ${D.news.length} 則新聞：${x.t}`,`${D.n}最近的新聞`,x.t,"news-"+D.n)}}
+function check(){if(!me)return;checkNews();for(const p of S){const d=dist(me.lat,me.lon,p.lat,p.lon);
  if(d<=rad()){if(!notified.has(p.id)){notified.add(p.id);visited.add(p.id);store.set("tyh-visited",[...visited]);sel=p.id;
-   const msg=`你在${p.n}附近（${fmt(d)}）：${p.y} 年，${p.t.slice(0,40)}…`;toast(msg);
-   try{if(window.Notification&&Notification.permission==="granted")new Notification(`附近的歷史：${p.n}`,{body:`${p.y}｜${p.t.slice(0,80)}…`,tag:p.id})}catch(e){}
-   try{navigator.vibrate&&navigator.vibrate([120,60,120])}catch(e){}}}
+   if($("#pushH").checked)push(`你在${p.n}附近（${fmt(d)}）：${p.y} 年，${p.t.slice(0,40)}…`,`附近的歷史：${p.n}`,`${p.y}｜${p.t.slice(0,80)}…`,p.id)}}
  else if(d>rad()*1.5)notified.delete(p.id)}}
 function setMe(lat,lon,how){me={lat,lon};$("#status").innerHTML=`<b>${how}</b> · ${lat.toFixed(4)}, ${lon.toFixed(4)}`;check();render()}
 $("#go").addEventListener("click",async()=>{
@@ -190,6 +211,8 @@ fig.addEventListener("click",ev=>{const g=ev.target.closest("[data-id]");if(g){s
 $("#list").addEventListener("click",ev=>{const b=ev.target.closest("[data-id]");if(!b)return;sel=b.dataset.id;render();fig.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})});
 $("#rad").addEventListener("change",()=>{store.set("tyh-rad",$("#rad").value);notified.clear();check();render()});
 $("#era").addEventListener("change",listHtml);
+for(const k of ["pushH","pushN"])$("#"+k).addEventListener("change",e=>store.set("tyh-"+k,e.target.checked));
+fetch("news.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.districts)){NEWS=j;check();render()}}).catch(()=>{});
 render();
 }
 </script>
