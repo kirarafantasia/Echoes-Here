@@ -249,12 +249,12 @@ function proj(W,H){const B=bounds(),K=Math.cos((B.la0+B.la1)/2*Math.PI/180),sw=(
  return{x:lo=>ox+(lo-B.lo0)*K*s,y:la=>oy+(B.la1-la)*s,lo:x=>B.lo0+(x-ox)/s/K,la:y=>B.la1-(y-oy)/s,m:s/111320}}
 function fallback(msg){useL=false;fig.classList.remove("leaf");if(LM){try{LM.remove()}catch(e){}LM=null}$("#mapnote").textContent=msg||"";drawS()}
 function initL(){if(!window.L){fallback("真實地圖載入失敗，先用簡易圖顯示地點位置。");return}
- try{LM=L.map("lmap",{zoomControl:true});
+ try{fig.classList.add("leaf");LM=L.map("lmap",{zoomControl:true});
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'})
    .on("tileload",()=>{tileOk=true}).on("tileerror",()=>{if(!tileOk)fallback("地圖底圖載入失敗（可能是網路或預覽視窗擋住），先用簡易圖顯示。")}).addTo(LM);
   LG=L.layerGroup().addTo(LM);LM.on("click",e=>setMe(e.latlng.lat,e.latlng.lng,"模擬位置"));
   useL=true;fig.classList.add("leaf");fit()}catch(e){fallback("真實地圖載入失敗，先用簡易圖顯示地點位置。")}}
-function fit(){if(useL&&LM){const B=bounds();LM.fitBounds([[B.la0,B.lo0],[B.la1,B.lo1]])}}
+function fit(){if(useL&&LM){LM.invalidateSize();const B=bounds();LM.fitBounds([[B.la0,B.lo0],[B.la1,B.lo1]])}}
 function drawL(){LG.clearLayers();
  for(const p of RS()){const on=sel===p.id,v=visited.has(p.id),col=p.c==="聞"?HEX.g:HEX.b;
   L.circle([p.lat,p.lon],{radius:rad(),color:HEX.s,weight:1,opacity:.35,fillOpacity:.06,interactive:false}).addTo(LG);
