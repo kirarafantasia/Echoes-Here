@@ -40,7 +40,8 @@ def event_q(country, wiki):
 
 # 事件類型：排除運動、節慶、展覽、建築，以及針對個人的凶殺與失蹤
 SKIP = re.compile(r"sport|season|tournament|championship|grand prix|olympic|open|cup|festival|exhibition|edition|golf|tennis|rugby|football|race|match|building|station|statue|church|concert|conference|election|murder|disappearance|homicide|kidnapping|trial|wedding|funeral", re.I)
-OLD_WAR = re.compile(r"battle|siege|skirmish|war|uprising|rebellion|raid", re.I)
+EVENT = re.compile(r"disaster|accident|crash|attack|bomb|explosion|fire|earthquake|cyclone|typhoon|hurricane|storm|flood|shipwreck|sinking|riot|massacre|protest|incident|shooting|collision|derailment|outbreak|epidemic|strike|demonstration|occurrence|landslide|tsunami|eruption|blitz|airstrike|battle|siege|skirmish|\bwar\b|uprising|rebellion|\braid\b|collapse|spill|leak|stampede|crush|hijack", re.I)
+OLD_WAR = re.compile(r"battle|siege|skirmish|\bwar\b|uprising|rebellion|\braid\b", re.I)
 
 def year(v):
     m = re.match(r"(-?\d{1,4})", v or ""); return int(m.group(1)) if m else None
@@ -58,7 +59,7 @@ def collect(rows, region, wiki, kind, items):
             it = items[q] = {"q": q, "n": name, "en": r.get("el") or r["wt"], "lat": p[0], "lon": p[1], "r": region,
                              "d": r.get("zd") or r.get("ed") or "", "w": [wiki, r["wt"]], "z": r.get("zt") or "", "c": "史", "ty": set()}
         if kind == "h":
-            y = year(r.get("inc"));  it["y"] = it.get("y") or y
+            it["h"] = True; y = year(r.get("inc"));  it["y"] = it.get("y") or y
         else:
             it["ev"] = True; y = year(r.get("t")); it["y"] = min(filter(None, [it.get("y"), y]), default=None); it["ty"].add(r.get("tyl", ""))
     return items
@@ -66,10 +67,14 @@ def collect(rows, region, wiki, kind, items):
 def finish(items):
     out = []
     for it in items.values():
+        her = it.pop("h", False)
         if it.pop("ev", False):
             ty = it["ty"]
-            if any(SKIP.search(t) for t in ty) and not any(OLD_WAR.search(t) for t in ty): continue
-            it["c"] = "史" if (any(OLD_WAR.search(t) for t in ty) or (it.get("y") or 0) < 1900) else "聞"
+            bad = (any(SKIP.search(t) for t in ty) and not any(OLD_WAR.search(t) for t in ty)) or not any(EVENT.search(t) for t in ty)
+            if bad and not her: continue
+            if bad: ty.clear()
+            if bad: it["c"] = "史"
+            else: it["c"] = "史" if (any(OLD_WAR.search(t) for t in ty) or (it.get("y") or 0) < 1900) else "聞"
         it["k"] = sorted(t for t in it.pop("ty") if t)[:2]
         if it.get("y") is None: it.pop("y", None)
         out.append(it)
