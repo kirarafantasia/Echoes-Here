@@ -79,6 +79,7 @@ REGIONS = {
     "tw": {"country": "Q865", "wiki": "zh", "boxes": [((118, 21), (123, 27))]},
     "uk": {"country": "Q145", "wiki": "en", "boxes": [((-9, la), (2.5, la + 1)) for la in range(49, 61)]},
 }
+import os; os.makedirs("data", exist_ok=True)
 summary = {}
 for reg, cfg in REGIONS.items():
     items = {}
