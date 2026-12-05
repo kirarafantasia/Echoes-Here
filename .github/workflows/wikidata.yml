@@ -1,0 +1,24 @@
+name: 從 Wikidata 更新地點
+on:
+  schedule:
+    - cron: "23 4 * * 1"   # 每週一
+  workflow_dispatch:
+  push:
+    paths: ["scripts/fetch_wikidata.py", ".github/workflows/wikidata.yml"]
+permissions:
+  contents: write
+concurrency: wikidata
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/fetch_wikidata.py
+      - run: |
+          git config user.name "echoes-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "更新 Wikidata 地點 $(date -u +%F)" && git pull --rebase && git push)
