@@ -1,1 +1,720 @@
-{"updated":"","districts":[]}
+{
+ "updated": "2026-12-05T15:08:29.550008+00:00",
+ "districts": [
+  {
+   "n": "桃園區",
+   "lat": 24.993,
+   "lon": 121.301,
+   "news": [
+    {
+     "t": "桃園市托育專業人員表揚活動肯定托育從業人員及機構深耕專業- 社會新聞 - PChome Online 新聞",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbWREYmpYRW5KX1ZyS18ydVBNRlJfTjhRXzd2YkNUalh6WUdsYTVnSWFLOERucEJ2YnBoMnlLMU1Ya1RyV3p4Tnc4NFA4SnBYWG1mUnpvcHF6UTFhUFRTOW00bGZfZnpDcHl3YzAzd0MzWHE4S2ktcjFCMndsVjRrNHpTamJvZWpkQVFN?oc=5",
+     "s": "PChome Online 新聞",
+     "at": "2026-12-05T13:42:20+00:00"
+    },
+    {
+     "t": "桃食安心健康永續嘉年華 結合市民卡APP數位闖關及人氣攤商票選 - 蕃新聞",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PYkdrVDYyTE81ellNMFQ2ZVVuWmNkRVZQaVkyQms3aTZsNTRHR3BhSkM2aWd1RWhmd1F5YkFPR0hld2NhNjB6OU1HWDdqRnhHT3c?oc=5",
+     "s": "蕃新聞",
+     "at": "2026-12-05T13:35:22+00:00"
+    },
+    {
+     "t": "桃園托育人員表揚活動 副市長宣布明年準公共托育收費調增1000元 - LIFE 生活網",
+     "u": "https://news.google.com/rss/articles/CBMihANBVV95cUxPQnduVXQtc25nTWx5ZXBkUGkxR0VKMXNqd2NtclhrekMtR05MeEluSHdMVXZqRjBjQm1FQ0pCdFExN2N3RDA0TFFaNUVqeFAyYTB3SUVBTVlNcXlrX1BGSlFVT3J0UzJiVjhYQnByZkN1SUFzUTl0MmFXWHRnM1lSSzUwdC1RTF84azB1QWVxVFFNSmJSSEVGREZVRkQ1WEswTmdvWDl3VkN3ZnJ3Um8xN290Y0czOUUxZ1FWdjRGaDl6cnozQ1pjdURjemNtUHUxeWdwVEl5LXI0akZyVGgtdFlfeDlRWFZLa0dmSngyVjgzRTNhMXF3WXVPV3FBUjVvMHpIYUJLbXcwNS1tQU1rOGJ1YXpuNHhZdjZwT1dEeklDc2tYVkNYS1VKNkVvS2UwRVhkZlNWcFZvT0lLaTRwREM2a1dUYWN5SGY1dmZhUm1qYmRPdWxpdS1JUE9pQkZ6N3pEcW90RnRHdDJKZUVMazVETFJ6YnFUZHRmUUVVT3ZxVHc0?oc=5",
+     "s": "LIFE 生活網",
+     "at": "2026-12-05T12:23:13+00:00"
+    },
+    {
+     "t": "桃園表揚優秀托育人員 王明鉅：明年準公共托育收費調增1,000元由市府全額補助 - 蕃新聞",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wT1RMOHFvT1JEV3k0b3ROZld4bkdYdGJDYjVacXhWb1BhdFZUMzdwMmRSMDhGZU1ZQVFfUGQxUldUNTYzVURJN2VjZFp3MnlESkE?oc=5",
+     "s": "蕃新聞",
+     "at": "2026-12-05T12:14:40+00:00"
+    },
+    {
+     "t": "中藥本草文化節桃園登場 邀市民體驗闖關、共享科學養生 - 中華新聞雲／中華日報",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pNjVSWXk1cWZxV3R2QkFvbW9GeVIxT0NQY09xT20wN1cxa0JueF93OGFkZ1R2UGk4N1pZVU9pN0dma2ZyLWlMQm5hZ0hSSUh3eFE?oc=5",
+     "s": "中華新聞雲／中華日報",
+     "at": "2026-12-05T10:01:42+00:00"
+    },
+    {
+     "t": "2026桃園水彩藝術展登場 - 臺灣導報",
+     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PU1pEMG5IajJDeTBjMVBzcU1UUFBkbjg1Q1FKNWM2eS1pQ24wd2tjQUU0QWpfU2dDZzZFOUh0cTdLS3Y1QWhLZGtybEhYS2JXWWh3QQ?oc=5",
+     "s": "臺灣導報",
+     "at": "2026-12-05T10:01:22+00:00"
+    },
+    {
+     "t": "桃園115年度中藥本草文化節 張善政市長邀市民體驗5大闖關 - 蕃新聞",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YZTZPcFlZaW50WGNmY2pGOTZpOXZqbnlDQWZ0SW9ZWDctalRsQmdpQ2VRODcwUTRieEpDcnNBZTFKYWJ5czlTbVR1NV9NWU1meWc?oc=5",
+     "s": "蕃新聞",
+     "at": "2026-12-05T09:50:52+00:00"
+    },
+    {
+     "t": "楊梅2026桃園仙草嘉年華開幕 張善政市長邀親子共遊紫花海 - LIFE 生活網",
+     "u": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQTHpqRld5LUJhaFZra20zTnEzU3FxOFA1VkM5bkRLNW52Y3hNd2dlUXZmQjhuajl5VjNXRjQ5czB3RzdrOGhqOG5tMFRIelFPTUkzYU1aNkw1OEJkU1h3V1V2N19oYkRNOXZHS3QtdDdwTXpUclA5ZkdUd2k1dnJKQmc1enJkWXVoLTA5TjZmdlVMNFpWN1dJdkxnWm9XOGkwXzdKY2V6Y1VpYlo0NVpXV2tGbldZdXI4RkRRNlI1ZGRGMm8taE1FNFJDVEVvY3pUY1U0WGM1dndDR3lxRUxiVVBkM3dvLVM0MnZkVzlmVm5ic1gwTmNNR29Tc1RYRGxxU1JLNzFtaGVUVDFWdVA2cmZ3VGZLVzNRWnFPal9wVVlycnJnc2c5MTg5SVVycURqcTlRWi1IdERjU3E2VzFkR3FaZnNsVmlOY0hrMmtqV1NfYzNPVHpLdlYzMEtfZmw0bXgzUzNWbUh5QlJKNmc?oc=5",
+     "s": "LIFE 生活網",
+     "at": "2026-12-05T09:40:24+00:00"
+    }
+   ]
+  },
+  {
+   "n": "中壢區",
+   "lat": 24.965,
+   "lon": 121.225,
+   "news": [
+    {
+     "t": "臺鐵中壢站男子落軌 站務人員扶回月台無傷 鐵警依鐵路法函送裁處 - 報新聞 Mega News",
+     "u": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQVTZSblVWWlNDcmZ4cmxWMmRDdXFBME1WRmx6Z2NwZ0NIbDBTQnZTd0xNY0hnZ24xdE5uMlU2Nk5sM3BlVFhaaGg3bExvNmxWUnBnOW9td2dsNkdWVmlyQ0w2SGI1UDhhMlhXbzNXeEpPYk5DUjZtWlRLSnctZl9yRFdIWEdyQ1NMNzVIWmk2dGpINTRyVnZFR01rMjUxZUR0bjRDS1RTN3Z2WTI1MFdxV0FpZ0NRb0NjRjh1V2FNcVpkSHd5ZUkwcWtVMXhaTFdfUGVmZTFIMGZUb0N3VUotY2NFLUt1UWwwNm4wLTliQnYzNW90cnNPbHEweThvemd5dEZxMXEtb3VVTW9JV3drZ003LWZDVURRTjBfNGhPNVhSZlQyV2diWnFSWW1SZlpnZ1NtRVhKUXVnX0V1M2lTanpUTllHTGc5QXBjb1p0Mi1QSGs5UE5ZN0d2ZzZjZWs3TVZXUVVRYw?oc=5",
+     "s": "報新聞 Mega News",
+     "at": "2026-12-05T14:01:27+00:00"
+    },
+    {
+     "t": "臺鐵中壢站男子落軌 站務人員扶回月台無傷 鐵警依鐵路法函送裁處 - 蕃新聞",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1STWg3Wk84dk5IYnNiVVRyMzBmTWpuUjFtcHlsTHYtWnNtS3M5MU9xaWJjUmVMWVRQVXh0SFRaRi1UbTJHZTNrZ19qOGNkckFIWmc?oc=5",
+     "s": "蕃新聞",
+     "at": "2026-12-05T14:01:27+00:00"
+    },
+    {
+     "t": "刈包老闆是小水滴! 中壢刈包獨門配料還有\"沈伯洋套餐\"－民視新聞- 民視新聞網 - 民視新聞網",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HUVZxTGpTUklmNjJKMVJWVW16ZGlpYUhTeHVseDdxZFNkRzV1QUZmcjRBbUkwTjRmaWJqMVI5VVk2d0ZsQTFQcVBlTV9NeVJldTVnSTFkOW4yeV9MLU1VM09RQW1LZDg?oc=5",
+     "s": "民視新聞網",
+     "at": "2026-12-05T11:44:27+00:00"
+    },
+    {
+     "t": "中壢仁海宮領軍全臺23家宮廟赴日會香 王明鉅：讓臺灣宗教文化走向國際 - 台灣好新聞",
+     "u": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQQVFwNDVDUGwxa1ZNaUVhLTlZakpwM1N2NjQyREhrbXdrM3gtV0RhWlE2ZHkyZUhHRThUTzZnd0tnRnRxd1pvRDNMdVNGdF8tSktpb1dVUDAyZ2R0YTU5WEJONm81X0FvNXA1Z3k0cEllbmZhZy1FVDdhM2RJeUlyM1RIMjIydENqMVREWWZSR0tTcXp2Z3k0d0ZEMlRVV21qal9YcGV5RkxEUFNTYlRlMlFhS0hXMjR0ZlZoekUwcVhjQTBxRzhkQUlaQ3NTajNQR1dacVh1WGlBM1A3UkdXRXZwaUpCYU9wZnpnTkhWeGR5NWR0OUtsUW42MEZtNk1lWEJCS2NRck5sOWx0UVg4YVZXR05XZjJ2ZzdrNHdjSGNpYUJMeEJmSjkzNkNubmNFM2FSNTlNU25VVzd5blhFd2Q1UGc2ZlpkSmlyY3gxU3dWWDk3VmFaNnZvU3NCS0s5RXZrLTZua0tNdmJIWXVNLTBqakpOclpLcWdwbGVKTHZBMkdrX3RYdEowVEJEckp5VDhJMWJGNmVWTnNVZVY1RmxtWXNPM3lKMEp4WGM1aVhycDh5Q2hRZTFSYk9wVmlySFczMWdkMUg?oc=5",
+     "s": "台灣好新聞",
+     "at": "2026-12-05T09:45:57+00:00"
+    },
+    {
+     "t": "中壢仁海宮號召全台23宮廟赴日會香 24尊神明跨海深化民間信仰交流 - LIFE 生活網",
+     "u": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNRlBueGJYa3dfdkVrbVFoMVhGNDliX1loZ0dqc3YtTWstd1RaU0NXYjFXZnFHdHhwWkplTWc0NGV1eFdjdlh5QUJKZFRZbDhkMTVNckVkV3dYTnVPZVdKbVp2NldJX3VuX1cwc3NkVjNfWHgxcC1pejYwRWJpTlpKbWZidzBobEowc3I2bm5uQktSLWd0d0FVYjNLbWxUZldHR2VDMF9rT0xheHRHR1YyY0tJbEVOak1wRGVpXy1EMFlNZHJoY2FMRWdPdlhiMVMtZ0s0VkJVVjdFaEt2eFpMeFBIM0REdy10R2ZHVmU2TkpuQlgzWVZFamwzb1o5ZU1DX25aWDhDdFA2UmZwRHVsRzZNVHUwRjhORVpvb1U3bDlheXg2WVBPMDZZMnhzTHJBSlMxZzlHc0g0V0EtbXNsYUg3WGM1N194alg3bk50bWVuREZRQUlfWnlYQkw2U3BQV2h3UzBPOV9EVTF1Wkxidkt6R1V5c09Eb2c?oc=5",
+     "s": "LIFE 生活網",
+     "at": "2026-12-05T09:32:28+00:00"
+    },
+    {
+     "t": "討論牆 | 中壢站驚傳落軌！65歲男跳軌道撿輪椅 2站務員急拉回月台 - LINE TODAY",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaM09vYlZZTERhQUF3NF9YcUtBWDg2OGZMQXNLZm1NMHZiUWN4VW1ldm9LMWtqYmttMU0wc2NqeHlIYmFIQ3hkSGd3U3ZVRHdlcE1sTi0yX2FGM2dfczVjbnZhYWU?oc=5",
+     "s": "LINE TODAY",
+     "at": "2026-12-05T08:44:33+00:00"
+    },
+    {
+     "t": "中壢站落軌驚魂！ 翁跳下月台「撿輪椅」被救起 - 壹電視",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNmY3amx6QWxmRG9RczhwUzdmMm91Z3FPQW84OVJNNEFRcjJHc0dDQTVNVUZaaXBWYVhyNzVfTkJ1dTZsWE9TYlNfb3FxYU9qMWJ1ZUdpQmNPcnNDVkNHcm5OS1hybGhkMmpYVDJhN3JLb3VWaGNQWVEzQk5MQlRwaTdB?oc=5",
+     "s": "壹電視",
+     "at": "2026-12-05T05:44:19+00:00"
+    },
+    {
+     "t": "中壢火車站驚魂一幕！男子為撿輪椅竟跳下月台軌道 2站務員急救援 - 鏡報",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WMndfRFlSWXBaZmRTckxxV200STlTWll3TjBRVWF6VTlGTjg0YzhOQ0FNalJuQ3RFYk1rcDZQQmhkRzVoclJ1bG1WMVpydmszT0dj?oc=5",
+     "s": "鏡報",
+     "at": "2026-12-05T05:31:00+00:00"
+    }
+   ]
+  },
+  {
+   "n": "平鎮區",
+   "lat": 24.946,
+   "lon": 121.218,
+   "news": [
+    {
+     "t": "桃園平鎮新興路打通最後60公尺 盼紓解周邊的義興街等壅塞 - 自由時報",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fQWdMRHd0UlVybk95VmhSX182S2Z5QjNHeTNmV2ZoQ0FEMGJLcmFGS1lxa2dJY3RyVjd4V3hWZWE1cGs0ZG8tYkU0QXNBTUowOXJRWVhucHd2SHc5eTlidkdmNkrSAWpBVV95cUxOS2tmTDhIS0tybnlEaVBFcE9odmdkNk5MdG9JeFVfRlRzMkhIWjg2M1ZKSzExU0tFN0dWUjEwajBQY3N1QzZ4MWdUODkyczczRFBKa0F2MDBURzY4ZHpBU0s2VlJESEdWTGhn?oc=5",
+     "s": "自由時報",
+     "at": "2026-12-05T08:35:33+00:00"
+    },
+    {
+     "t": "平鎮消防安全宣導前進親子園遊會 趣味關卡提升鄉親防災知識 - 行銷人",
+     "u": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQRWE5WUxXdmpQMjNURzZ3SVFSaVhqaWtlRnlYQ2ZmUG4wM0x1Zm8xNzZLZVMxcHQyU1gxeFdVUlNRUFN5bzVNcEtrbi1VNDFzbHU1d0NmaXVzbzZwRWF0a0ZYdmpjOFVHWjNtMGg2cTNRRzUwQUc0YjJ5NFo5dWpldEJhLVN4UmE5Q0tWMzRETkp6cHJiSlhsNlBOSmxIQjlWMm5LdXZZaXRjTjdRb3E3SHhsMnpESVpNREJPa0FmWU5UM2JaVGhoTzEyTVRoeldiWndIUXNYYWtudi1CN29NODREb25SdHV5b0NSalREVGpsUGlhRHhkRkZUMmRablNJcWtHYWxhMmdUY2JoTnZrMmxtXzBTWTd2QTdDVGRaSmdhd0N3YWRxUlZqS3VXQmdvT2t4OWpIWXlEalJPZldkbmU5YWl3TUZRT0lDY0tEUWlQZktEaWY1Z2Mwb0VZR2tieU5qY05Kam1WdG1iMzVnS3d2QnFiTjNZbHlSYlhqdGhwRFJYanJn?oc=5",
+     "s": "行銷人",
+     "at": "2026-12-05T07:45:39+00:00"
+    },
+    {
+     "t": "串聯義興街優化通學環境 平鎮新興路179巷9弄用地徵收獲准 - 台灣好新聞",
+     "u": "https://news.google.com/rss/articles/CBMingNBVV95cUxQcDBubmdfV2ZPV0xYV3N6blQyUlNVQWdfcEdXcDJOS0dOdjR1Q3dBY3pwRjIyR01EN3JoMllkNUw0c2lLVXF4RFUxVlRFLUdrb3pWcEZFOUlCMjJMakZFNEpGbnhneFNfUzRINHVtMWtGcHdPbU55T0pCTVdELWtrUzZZcGg4UVJWdlJEOXdIbTdBWDNwS3IwQTZHMEJVSEhWTG9YQzMtQnpRc0RqbU9ydTBMeEpqcjBJZ3B4ZWtOS19rUTBfeW15QXl4VFhLTlQzbTdmVjNmUldMZWVlYkh3YXQ3S2pQR3l1c29sdmVidk81WDZvTzBMMFhHZHdTYWI0VnZNd2xCamdxZ2ZIU09CcUhzOHkwX1pFTU90SXJVeHFNcEFPbkFIQ3MwWmZnVzFFQWcyMG9qUHF2NUhBSGdaOFNVSzlBVWxGOU93SWgxblhyZWJvSHhyRW1walM4VEdCM0p6S2IzWlpLUWV5OHVoNThKN2FRdl9ERWk4VHZDMGF1bEtEc2tNeG90enE3c21fVU9SNHByN05VT1Y5RlE?oc=5",
+     "s": "台灣好新聞",
+     "at": "2026-12-05T06:19:08+00:00"
+    },
+    {
+     "t": "平鎮消防安全宣導前進親子園遊會 趣味關卡提升鄉親防災知識 - 桃園電子報",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZNmg5MVZFRDRUTDJRU0VMS3p2eFdkOTRUUUEzSERtX3hnRUo2dFRpbHV6aWMtLWNVSXB4SnoyQVFKRWtHT3dhbVJjbVk?oc=5",
+     "s": "桃園電子報",
+     "at": "2026-12-05T05:22:50+00:00"
+    },
+    {
+     "t": "平鎮消防安全宣導前進親子園遊會 趣味關卡提升鄉親防災知識 - newsdaily.tw",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqWV94cTFBdFkwaW5aY014SGRhU0lLR2UyaC1hdGgzajJ5aHlCdWxVekkxbGpXSmE1RnUxY3BNUXNReWVTSnJmRHFvVkM2QQ?oc=5",
+     "s": "newsdaily.tw",
+     "at": "2026-12-05T05:22:50+00:00"
+    },
+    {
+     "t": "桃園平鎮新興路獲准徵收 砸千萬打通義興街改善通學安全 - 中時新聞網",
+     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53eHh6THNRemJvYUFDRnFOWnVfZXYwUWhzbHJIb1oybHJOSTVVR3dUdXlPMHlwNUtsZG9CZEhCazZFLTBOdnc1TGVVLThvRmhjV0tCQTQ5YlJRU0ZvUnN2cWxtY29qb3c3OHFpRVRn?oc=5",
+     "s": "中時新聞網",
+     "at": "2026-12-05T03:24:56+00:00"
+    },
+    {
+     "t": "九合一選後桃園復旦學子化身小小立法委員 走進立法院學民主 - 大紀元",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUcnRZZmhHT3BoX1p3RXVGazUwYi1xQW0zT1o4YWxiT2dzRmV6RTZYRFpHS3JSOHc0d2E3dk95U1dJdFNocXF4RzMwSUdPUDc0aUhreXVJMUhZNGpET29kRdIBZkFVX3lxTE11SWdIZFA1YnQtR2F3TFhISHlCSFk1VFBhblhjSVdxRFJ0bkotdkh4amtUWDZYRUpOdWhnZm5Zdm9xU1M4c3pDZUp0VDJqbE15LU9KMHJQX2U0WU01eHN6cFFvVGpOQQ?oc=5",
+     "s": "大紀元",
+     "at": "2026-12-04T08:05:00+00:00"
+    },
+    {
+     "t": "討論牆 | 平鎮金陵路五、六段新闢替代道路 預計117年完工 - LINE TODAY",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6RnZTSjV0WUFQTEstdnN6NThzWWpfZTZUbHUtSlFFSTh1aFN5d2FRZGwxOUNCNUFxSkFXcEpHa0ZLUEZqYmNLRHI2amxDcVdKdlE1YXI0bXl6OXVXYUVmZHQyd2I?oc=5",
+     "s": "LINE TODAY",
+     "at": "2026-12-04T05:20:41+00:00"
+    }
+   ]
+  },
+  {
+   "n": "八德區",
+   "lat": 24.928,
+   "lon": 121.285,
+   "news": [
+    {
+     "t": "網紅蹦闆涉竹聯幫暴力討債遭起訴 本人發3點聲明否認是黑道 - 蕃新聞",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3OUNHSTdQdEZRMnJRWnpadVo5Ym5rUldJT3NTQmtta21DcUFjZ3ZzeUttSUZ1ZHZXTFpTeUpYTkVqazlxQmdiWUVqSnFSaTJFbXc?oc=5",
+     "s": "蕃新聞",
+     "at": "2026-12-05T10:16:33+00:00"
+    },
+    {
+     "t": "聖誕紅盆花評鑑出爐！桃園青農吳承燁奪「年度達人獎」 - 自由時報",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zTWw3Y2VTZnRjOWZJaV9IQlVxWk9vQ25Gb2V5RmExM2I0dS0zVmFiUHlWcDFKQW9fY0NLTU5Odkw5dnQyUnBXVGtTOWtLVnFodUdMc2hXNzQxME5pQkpCUkUzSDPSAWpBVV95cUxOUmFJLUN1RjhENU9pYlUyVHpleU9lRHFIYjJVRGFybm0weGd3bU41Y0prbGljVjN0Tl9GOUZZYTlnNVkxRHBYZXBJSXJXYTdROGV5dTNqNk1WTHNNSll6QU1sMUdfQ19FZWtn?oc=5",
+     "s": "自由時報",
+     "at": "2026-12-04T15:48:26+00:00"
+    },
+    {
+     "t": "聖誕紅盆花評鑑出爐！桃園青農吳承燁奪「年度達人獎」 - 尋夢園聊天室",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HOVNCaTJYUEkxdFZOZkM5c3pVci01TWtxSFhLbkxKU3BRU3h5ZThmeWxESTF2VVFjVEoyRjFmMll2azE3OGZjWmtfRmdVNGtwejRSSjFITFJkQQ?oc=5",
+     "s": "尋夢園聊天室",
+     "at": "2026-12-04T15:48:26+00:00"
+    },
+    {
+     "t": "桃園聖誕紅評鑑出爐 八德吳承燁蟬聯達人獎 - 中華新聞雲／中華日報",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tcHZqLUxjNVVpMVJfdHF5dXJJU2E4WnV4cmU0YW1VcVlPWk1QRXpmemR2NUxaajZadkp0eVBPT201cEVOQ2ZvTFBYX1BPMTRmLXc?oc=5",
+     "s": "中華新聞雲／中華日報",
+     "at": "2026-12-04T09:51:37+00:00"
+    },
+    {
+     "t": "桃園聖誕紅年產逾30萬盆 八德青農吳承燁再奪全國聖誕紅達人獎 - 台灣好新聞",
+     "u": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPbllzV3Y5V1NUTXhzaDF1WVVxMU9iN3B1R2VhaGxkT1BPQ1hXdDFOdEdUYTctZFY1SGh5M2s4TTZ2QWN1S3dESzhRWV9Ya3hUSE9rM3VFMHpRVnctdDJEbHhVLXRRekpseUwyYUFvYjNJRTgtalZUWkk3YlpFNlNKZ1BEZm1kc2RZV1RhWkVPZkFzUWdIZ250Zkt5X3NpQ0xuVW13dGN5YkxHYWN5QjlKSUJQMVJtTE13VGJ3OXB2dEpsQVlUcjJsanJOLVV3d3hHN3VqTnVFUlBRT3pZbWVrT2k4b2x3dkJUTGVENEV3cGhYVm83WWpZdHpjZ0dLU2d3Vy1QQnE0VFNpQV8xNmp5eTBZdHdJY0poeU9kODN1TVFRcEdSbHlhWktWNjI5bXl6a29BUDBma3Y5OWNhdDF4TW5IenVPNUZ1VURoYXcteVlYandMcFhPZm96SkJKSWUyLUpkZm1PVnlRNll3azZ6NTFqT0lReWVNcGwwTGxTVElRZm1HNHRMampyakpMWUFsTk9DUGpYLWhwa0ZwOHVNWUJHTkF0S2lUTnFrNFNuTTNWdmFNTWs2bXhLLU16UQ?oc=5",
+     "s": "台灣好新聞",
+     "at": "2026-12-04T09:34:45+00:00"
+    },
+    {
+     "t": "桃園2026耶誕紅盆花評鑑出爐 八德青農吳承燁再奪全國聖誕紅達人獎 - UDN",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rTGRheU81MUVNbGZsOFlCZnloZHVZWGpQS0dhM2hiY3BDRFphMlpzTFMtZEJFRTFLN2lrSkVvUHVpbnRreWoybnRzTUNJUE5fdklLUThn0gFWQVVfeXFMT2JzanN5eUFKWUZQTjE4bzk3X2ZnRWNoWVA3ZHhDci13QTlTQ0pEeVg4MEdMZVBpOTlQeEVmVlhkcUIxcWl4SHZVd3RJSy1KSUxtQ05Ra1E?oc=5",
+     "s": "UDN",
+     "at": "2026-12-04T08:04:49+00:00"
+    },
+    {
+     "t": "桃園聖誕紅年產逾30萬盆 八德青農再奪全國達人獎 | 時尚生活 | 商情 - 經濟日報",
+     "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxdENYVzhvbUhJZEF5SHBweTJuV1BrbEJmRll1dS1JcTNUWHZOb3RLQ3Q2OGdrUXBWbWJsU0hsR3BBd3dVUldXMjlIYVM2di1uaTlZTHpTT1gzZw?oc=5",
+     "s": "經濟日報",
+     "at": "2026-12-04T08:02:34+00:00"
+    },
+    {
+     "t": "聖誕紅盆花評鑑揭曉！八德花農展現栽培實力再奪年度達人獎 - 桃園電子報",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1weXVRSXh2TktweVhjcUpnXzdkN21lZmdwMEFrRmo3dnVibGtXc2ZlcGpjTjJYbjJyc083M05oZm1MTG5JVnJGbTNtOFQ?oc=5",
+     "s": "桃園電子報",
+     "at": "2026-12-04T06:05:29+00:00"
+    }
+   ]
+  },
+  {
+   "n": "楊梅區",
+   "lat": 24.907,
+   "lon": 121.146,
+   "news": [
+    {
+     "t": "仙草嘉年華串聯富岡鐵道藝術生活節 張善政邀親子深度暢遊楊梅 - newsdaily.tw",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5a3hRM2RuOHFQSGlleWZJQnRsT3cxNHZkS2Jhc3REVTVONjFhV1RrRmQ2c1lidHltelNDa2pXaU8tYlhsWFZHRGdrcmhsQQ?oc=5",
+     "s": "newsdaily.tw",
+     "at": "2026-12-05T13:13:54+00:00"
+    },
+    {
+     "t": "遊紫色浪漫再現 桃園仙草嘉年華12月5日開跑 - LIFE 生活網",
+     "u": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNUjV1cXRqdGFrcGViZVppNmJmZDBfTHN6MUtUdjhHaE13OG05aDV4YjhCTGJicHRBQ1NvMHQwYU9mTFhqUVJWUlhXZ0hMeWU2OVVQN2M2c1p5ZnUxTTlGTTV0TXlVcy11VHBweHVEd3lBYUozamRRb3NDajJ0cGh5ZXQ3Q0RfU2ZyNDlxSnk3bTAtYmk2NEZqOFROUllUbUJ3RTR0cC1oOTZxczc2RVZSNUVTVjZ0WG1tbWxVSDVHZTFWbzBHZ3o0aEh1V0p6MFpzNHNqMUs2X0VHa1NMY1dIdzZ4bWZOQmZVeWdkUkNpNHBlTzhoa3RicDgyYUZmQUpfRkFaUndOSXV6M3o0MWN1cVJhZkFBdTdYUThWOEFXWWJmNEYt?oc=5",
+     "s": "LIFE 生活網",
+     "at": "2026-12-05T12:51:07+00:00"
+    },
+    {
+     "t": "仙草花海結合佩佩豬打造親子樂園 張善政邀遊楊梅賞紫花 - 蕃新聞",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkV1RsX3VOZlFBbFpIZnlfNEh6QTNwOXU4VkJhZ0kxY010eWVOMGV2b1VxWFhJV052Qmx4VElackxtM1ZNcnlwT01oaHFNVUx2TlE?oc=5",
+     "s": "蕃新聞",
+     "at": "2026-12-05T12:28:00+00:00"
+    },
+    {
+     "t": "楊梅仙草花嘉年華開跑 2.5公頃花海盛開8成、還有超大粉紅豬小妹花海 - UDN",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CYjJabG5ENy1lQUNUUHlXd2FDVkgzdnhXNGtTanVsbXFKa29ja082a0ZEUElGQzN3NDl1UHBFaUNmWDFuMFFRT1o5ZDJRS0NNT2pWZTdB0gFWQVVfeXFMTUcyQ2dxQXRDTmNzaWJrSjFpUkR5S0ZEckRra3VjSldYcXplOWN0VGZPMHhXYjhkbTU4TnNldHJybUhSUTlSRjc3dkxLRHo4dkFMNFN6RGc?oc=5",
+     "s": "UDN",
+     "at": "2026-12-05T12:19:15+00:00"
+    },
+    {
+     "t": "富岡鐵道藝術生活節開幕！特色鐵道車展、多元遊程齊發 帶動楊梅觀光新熱潮 - 蕃新聞",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YTlJTaUU2NmRNZC1pTHFsYThfNDRZcHN3UFNDdjJLMHFaTkhiMG9IcU40UWJOUlBuOFJkN0otLWxvT1RnZWJFNWd6RmdFQmczd2c?oc=5",
+     "s": "蕃新聞",
+     "at": "2026-12-05T11:27:10+00:00"
+    },
+    {
+     "t": "跟著佩佩豬遊紫色花海！楊梅仙草嘉年華、富岡鐵道藝術節同步登場 - 自由時報",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fYkVhSFdSZEwyYTlZVzhUT0sybF9ldnJ1amU1QmpkZWNYR1dWTUlrOUZxVFl6U2JRV1pjYjF5Y3gzWWlXZ2VMdG8zWlpPaVhjd3pOVUdoY2VlTTRpZmFVWGNRUEbSAWpBVV95cUxOdWJWM0xzQlZoMTNTenRNY3I1bGhxZ0RvZDFsaGVjV2FFa0xKeDFkV0JNRWJKR3VPSHpHV3ZKR2FWUW1zNWdFZHExWlNXMTYyNjQ2d1B0MHJDdTFLNFNva2QwREFwdVlnWmRB?oc=5",
+     "s": "自由時報",
+     "at": "2026-12-05T10:30:44+00:00"
+    },
+    {
+     "t": "桃園楊梅115年12月20日前舉辦富岡鐵道藝術生活節 市長張善政出席開幕 - LIFE 生活網",
+     "u": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOQmZmc1dJRWxKcFpOQjhxQl92WHRyYldoVTRCWUkyVzdfUlhVcFBMY0xpLXBEVXBPdi1KLUZuN2cxdkdyZy1TdndITXozMFlDNjBBY2lPRmVORGlaU0xPZjhZcUJiQnVfRHFFQ1VlUDI3NVZHQ2JuWEI3NFhnM3otWC01UUY5eGNtdFkwekVSSVQ5ckJlZHAzQjlweFlheWVEN3lRUE5Dc2Y5ZGNzNFlKaGJxX3JCZHdxUURtSjFucE5ZWVBUajF4M2JpckxkS002YXlfZ0lkaktiRWZQM19tMmwxWlQ1VlRiNjlDN1BxUDVWVnl3NXZDTVJXakhMckllNnRvWnRwTE1sc25QS0lYVXdZM1ljaWhudlZpR0hKZ3BDU1VJa0lfYnBCMXFDdGxzX0VISUktYTlQYXByZWZOWlV0Rlk1NVY0XzhZUUw1ZjhfR1MyQkhZdUNn?oc=5",
+     "s": "LIFE 生活網",
+     "at": "2026-12-05T10:04:11+00:00"
+    },
+    {
+     "t": "楊梅2026桃園仙草嘉年華開幕 張善政市長邀親子共遊紫花海 - 蕃新聞",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrYzBlNWJxMVppdC1WT2dsUk0tOEs3RDJqUnNqVUxhdGRSUDVBNjZieF96WGJjR0hCUWFLc3ZVY0FzN1lVM0RxNWpSX1dsUUhxM2c?oc=5",
+     "s": "蕃新聞",
+     "at": "2026-12-05T09:50:19+00:00"
+    }
+   ]
+  },
+  {
+   "n": "蘆竹區",
+   "lat": 25.046,
+   "lon": 121.292,
+   "news": [
+    {
+     "t": "桃園福海宮驚傳槍聲 70歲前主委中彈亡 - 上報Up Media",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVnRhTnZTRGVOZm5scnlrRFh2OWY1bmU0c3V1YXBrOG1wcW1zYTBYZDRlSHozYUI3MDdlejd6QXJlY0J4ZkhlaDg2SlBPLW9ubFl5MlpfSWM1NWs?oc=5",
+     "s": "上報Up Media",
+     "at": "2026-12-05T10:23:00+00:00"
+    },
+    {
+     "t": "竹圍福海宮主委遭槍擊身亡 友李柏瑟痛訴盡速徹查槍枝來源並呼籲宮廟財務應透明 - 鏡週刊Mirror Media",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PamZXVjVseE50NTBwcllUWkc2a3lWQXZYRXpBRFJzeHpoRTVMU1RmRExYYXR6S096cjM2cEFZb2RwWkExLUpzZVVYRmpkbmpzY0xrVHVPUWxXNkpGdjlmUnR6bVAzUQ?oc=5",
+     "s": "鏡週刊Mirror Media",
+     "at": "2026-12-05T07:46:00+00:00"
+    },
+    {
+     "t": "4億拆遷補助惹殺機？蘆竹福海宮爆槍擊 主委心臟、頭部中彈身亡 - 桃園電子報",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WamZDaWZZSnJ4Z2hvZXlUNzZmZnY4UnhIMHlFZ3dsX3czbnVXOG5TbTlOS3pZWFJBb29GU010LWE3aHozNVYzdUVYRWY?oc=5",
+     "s": "桃園電子報",
+     "at": "2026-12-05T07:34:23+00:00"
+    },
+    {
+     "t": "悚！桃園竹圍福海宮主委遭槍殺 心臟、頭部中2槍亡 | 太報 - LINE TODAY",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rSGpQOG5XdndocUM1eGdJWXRHTDFxR0hJM081dlkwMXpkS3BGMmNCdnZFbERMSnBCUm04ak1pb210OGhGWTljYk5RYXJkY2pFQmdNdjdn?oc=5",
+     "s": "LINE TODAY",
+     "at": "2026-12-05T07:32:29+00:00"
+    },
+    {
+     "t": "桃園蘆竹濱海路一段發生槍擊案 涉案嫌犯投案 - 大紀元",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5ajU1VGlNdUtWbW0tVFBOTHlwempKZF9Cbng4ZHFXS0lIZTc3SnRGdGIxaVR4b2J0YWsxbTdWX3ZJekp3aktVdEZxSno1VUVaTEYtOTNVeHNOSGVxS0xfR9IBZkFVX3lxTE01dlhpS194c1prcXFjMFZBTURpeldLQkNDQ09ORHd6dk1tVTdGeUhUUGVMTl9EeTBpOWN4TlRveHZKODc4VXhiLUVINFd2RDdlRng5S0l1WW1SN1ZGYkxvTVJrQXVXZw?oc=5",
+     "s": "大紀元",
+     "at": "2026-12-05T07:27:00+00:00"
+    },
+    {
+     "t": "桃園竹圍福海宮主委頭部、心臟遭槍擊身亡 槍手投案 - Yahoo新聞",
+     "u": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQSmcwNm5NNHFDT0Q2V19WOXVUYTFETTdfaVVrbWJmU0NtMHhDQ2ZIUE1uNnNmZC1idG1DcjQ5ZWNUV1pyOEt1UFBNYURiOTRncUlPd012bnMzcFBwN2c1c2NWWlhSd3dnQ1ZQY0JkZGJFSWhGNHQ3MnZhUVoyU3hwdjhESjlOVGNBSXl2ZXFRaDg1ZWZBa1lVLUFrVHE4Q2VhSDU4bWU5N2dyc24zc0ozcktwVjN1MnZxRnN3M1MtbnJBTFR1Vy11TUljYWctbFFoa2x4WDA5bnVKbkVDRXFwUWNqV0lsZmxHTDJLVEx0VTlteFdyY2dmdHVIWk0xT1hDSjFYR1ZUTEE1cHd4MlplNW05LXlqcE44MlQ3RENMZ0NrcndZQ1Vjd25rbkdTdDVnb3ZuRkpTZk52dG9tVnZSNVpvSVVnWXRITjNzS1R0NUFIRm9FT1JjVnBHcXFHbHljd0RaMG1nY0Y?oc=5",
+     "s": "Yahoo新聞",
+     "at": "2026-12-05T07:23:32+00:00"
+    },
+    {
+     "t": "桃園竹圍福海宮主委遭開2槍打死 槍手投案偵訊中 - LIFE 生活網",
+     "u": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNeHYxdm04NVpzMHRRT29maHlQTUczeGJmSGJQYzZzRG1wVDN5TjRvZnlfMVpLUlhHN3p2MEVLbk5qU2Q1SThFb2h6LUs3UnJfYkk4TmpVZlNwalpPR1pvVEhsMU41UUhlejZvWDBqYlItREdKUnM5T1BwWXg2TDVCZFp5dDVoQkVXUHM0M2tubUtkTUx6VVVwbGxPWklwTXRsbTdoY2FMTndQY19DVkZjWEtlMktuNjVGTElkN1YwVl91aHg3Wmg3di1zZ2g2OWVhWlk4R0FxWkJHQU1GTzNHeTBqVVpfVTF5c0NlOEJWVm42UnczUi1wVGFZVVNXNFRyMFBKQk1fX1F1aEQ0X0V1Um9Fc2dpMnVBOFlVLW1fcXlDVDFHSWl0QkVnaEhwRm5OSUJYa3lmQTdObEROa3NHVVg4aFhWdw?oc=5",
+     "s": "LIFE 生活網",
+     "at": "2026-12-05T07:14:12+00:00"
+    },
+    {
+     "t": "心臟、頭部中彈！竹圍福海宮主委遭槍擊亡 凶嫌投案警追動機 - udn",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50d3UxLU5FREE3b1dmd0N0QXJEMlF2YThMSEZSTGQ4N2lpN2xLclFvQ2V6RW5LeFNUajZfSHR1dFc3NG5Lb2RKWTZYZFAzbUVL0gFWQVVfeXFMT1VkWlNvQmZRV1paRGExSThVcDNMMFhlb2lmUllpQzlwRE40QjRCVFJOZTc4YkdjT0s1MGkzcjdDV3NVVmlBaFBkRlFGcW5qTWJBZVNkanc?oc=5",
+     "s": "udn",
+     "at": "2026-12-05T07:09:33+00:00"
+    }
+   ]
+  },
+  {
+   "n": "大溪區",
+   "lat": 24.88,
+   "lon": 121.287,
+   "news": [
+    {
+     "t": "桃園BMW暴衝撞進超商！男駕駛辯沒排P檔　警一查安非他命陽性遭逮 | 社會 | CTWANT - CTWANT",
+     "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPS0dCelB1bXVIa1ZGV0RkWEMtX0VmOFN5VDREZTJRVkFjcTlpRk91MzJhdWFfU2NFZlhUTFFBSHgtbjFUU2dadWlLR2M4YTTSAVRBVV95cUxOdlpZVzFRMEplTE8yamM0d1hEcjRhbXhfVDR6WG5xendnUUdpTy1oQTJNcDZPRWMyRFNVd3BiNEppZlRFckxuU3V5ZUlub3R6R1Y4UTI?oc=5",
+     "s": "CTWANT",
+     "at": "2026-12-05T09:34:55+00:00"
+    },
+    {
+     "t": "BMW撞進全家滿地碎片！24歲恍惚男辯「沒打P檔」 毒篩一測秒露餡 - 鏡週刊Mirror Media",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jYVVESV9QUXUteElHNUdLc3ZsQjIzME1ub0JXVHUxTmNzQ2pVOGE5U2JPQm1YbU1lT0dBOHljUmJpN1BrenJuU3VlQmtsazBUUHNHc1BULWVFLWo0YWFuWFFaSXc?oc=5",
+     "s": "鏡週刊Mirror Media",
+     "at": "2026-12-05T09:12:00+00:00"
+    },
+    {
+     "t": "自稱沒排入P檔 桃園男開BMW「毒駕撞超商」 | 太報 - LINE TODAY",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNWTNaUU91NlM4SzhueGVvSkl4TjFYV2FKQXZwUDNzNWcwXy1pdEhGM0VKdUJIOENtR2pOQVItc2hJSnZ2VkEtNy1kSjNyMjRpeGZtVHln?oc=5",
+     "s": "LINE TODAY",
+     "at": "2026-12-05T09:08:51+00:00"
+    },
+    {
+     "t": "木器上的蝙蝠、牡丹藏祝福 大溪木博館展出3位鑿花藝師故事 - 自由藝文網",
+     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10X0MtTmJFbGI5UkE0RDVZNWtOblFjOEJ6Sm16QU5ueDVZZ0RTQzR5dklyNFp3ODJ6NUZGM3BJcFJEVkp6RFFSMC1yZXBzNkdPTXlWZEZ0bU4zTTY1VEhNQtIBZkFVX3lxTE83Ym5ITTBLLV9BVGV1UDhmN0dDRG1MZ2tTeGJ6QVZpd05VdUZFTW15M0VrR21SLUM0Q0JFMll2VnluaVJBcDBNeFNrc2U4bVBBZzM2SGtVem13UkFtODVMX1ZObWdRUQ?oc=5",
+     "s": "自由藝文網",
+     "at": "2026-12-05T08:58:00+00:00"
+    },
+    {
+     "t": "24歲男駕BMW撞碎大溪超商落地窗 快篩呈安毒陽性遭扣車送辦 - 台灣好新聞",
+     "u": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOVXVYQWJHYkYxa2JrUXpiblFROTRwVHhKSnpjQXp3UzdNTmxJd0FHRTk4UmNVRUQtUXkzbk1lcFVGS3AwcDUyVVppZHhLckNCSXN1MktZRGNvNFNKbjYyWllHOHV4SzllZ1J2Z2h2UjBIZExqZlVCTDFDN0x0U2JMWjhBb1hmUGgtMkJORzFJZVI2bU1wUWo5M0NMTGJzOUpKRlhjbXNhMXpNRXMwRElUUnQzTm1ENWl5UWVJN1pkYTdjS0Nia3dUV0IycXZLRWVmWG1WeXYtRjVYWWZuYm5BRHpKcHdGVHdHQ1lCZEFTQldoN1FfU0FHTVl1STdUdlFyb1dNVjVrcnJHNjFseDVXYUl1MWJUTHVHbkpzdm5mVEtzcF9UQy01d2N1N2ZSaHBUZWZaLUtwZks4OWF3RTFaSi1OYVhMbUpNZUFSTTN4bHBNZDZaUDF0T2JwUVNvcHBtaW1KTmNHREFwOW5sZWdUSEJfMTQxeURY?oc=5",
+     "s": "台灣好新聞",
+     "at": "2026-12-05T08:55:39+00:00"
+    },
+    {
+     "t": "BMW毒駕撞進超商！ 24歲男安非他命快篩陽性警移法送辦 - 記者爆料網",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxVjBpaXlIZEpWVlFBRzR2UTFTUncyUFVONDBoNVR0TG44RkQ2MXhMYTRjQk42OVhyUjJQVTFVTUlHcTk1UW1NWXVGcks0QQ?oc=5",
+     "s": "記者爆料網",
+     "at": "2026-12-05T08:28:00+00:00"
+    },
+    {
+     "t": "木博館「刻祝福的人」特展 看見大溪鑿花藝師的生命印記 - 台灣好新聞",
+     "u": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOY3VtRHk4bmtpbTNEVTJmUFFtcUFKeWltUzBJWUlhSEF0azFvbXd0bWE2U0kxdDhQdG4xZDZFN0hVSDRQb19TcEVVeDl6MUpIZm5JY3F4R05sUmR4Y2lQUGUtakp1ZzFBc2gzOUNoVFpHLXVDN2NjN29nczk2SVFlVDlJZ3FhRU1KRkVBblJoWERKQmE1eWhZR2FHN2dndmpGYUNsQ2pFMzhoLWpnSkZza0taUkFaYWlidGE3UEtGLW0tTW1nSm1CcF9MMDR4MUVQbm1tVFU2ek40ejhfcjAyd2lxd2V3SENySktXdzVzbXVkNS1TU3JPZVdXMS1nVDNLVWFOOXU3eFo2VTloZ0RVLVVMOEdQU08zX3ZneWJ2Y1pRV1FZZDhZU2lScGZYN3dtSDhER1NiRlE1VXlvNlNOaHFJNXNjczBHdGNBVExfWUdEN2hkSkdfclFSRTd5YUhodTkxMHl1NHhrT0J2NkR6Qmx3MGI1MWhmWXI2MU5R?oc=5",
+     "s": "台灣好新聞",
+     "at": "2026-12-05T08:26:57+00:00"
+    },
+    {
+     "t": "桃園男子疑毒駕失控撞進超商 警逮捕送法辦 - 自由時報",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yTHF1YmYzWjkwc2Fac1Q3d2NZNWR4TGRuWWhYM0tqdUJrTEhZZUNPNzlyaUI3RmxrSUs2NGhfMjlPN01uQVFRRUJSUGw4ejdKLWFPQUVhRkt4OUd5dy1seXJqRU0wSzZU0gFuQVVfeXFMT1VlRzhzTmlTbkJHOVBWLXJoWW9ReDFvWjQydldSOHNvdTE0MkQ0dEtCTjNRc1RKM1ZlMGtUc2R5NmFob1FCd1VjT09ZSTFheS1abFJuMl9OaFRGX1BlSVBteXE3aGRpR2pSY1hKQkE?oc=5",
+     "s": "自由時報",
+     "at": "2026-12-05T06:55:15+00:00"
+    }
+   ]
+  },
+  {
+   "n": "龍潭區",
+   "lat": 24.864,
+   "lon": 121.216,
+   "news": [
+    {
+     "t": "力拚117年底交地建廠！竹科龍潭基地擴建案獲國發會通過 科管局採平行作業加速推動 - 蕃新聞",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PUTVweHNMZE16VjFzNWNqclRVQjRFODRfdkEwZ25HRVpqdzVKOTRfdnVEcXRiVDRSNlA4YlpoeG5IMDdRVE5oV1VRcnhzbzRoMUE?oc=5",
+     "s": "蕃新聞",
+     "at": "2026-12-05T12:25:02+00:00"
+    },
+    {
+     "t": "出席龍潭工區會員大會 張善政：攜手廠協會優化產業環境 - Yahoo新聞",
+     "u": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOMVRMRjBXbThHX1pyNnEtaWkwbklSTXYzMUp4djFPVktfbnB6cFpzR1pwMjViVnJJbVVwM2twa09xblJXZzBuTmlRRXVDczhLbmxCMGFoSko4WDh3MTlieEhmVHR6VHY5bXhqanU4Q245ajVJV1FIVnNqVzlVNkZJZ3FGMi1ONVU0SGpobjQ4Sno4UDZZQ1JUcEVCT0pKQ2NqTTZseWNybTlmbmVKRGpKRm0yRm16b2ZaVkp2M1A3dnpNVmUxUEhrWEctUEtJekNhUk9lakJ3SFROVkhDMkhKREpLMFhaZ3FKRG1yZFdNLTNMLWU1MUpXWENnWnotTm1pZ1o5MEdwREJlcFZTcGlobnd3dDFrZnFCSEFieHRmaW03RUpLRk9xZzE0aWRVcUZBVDk1WFlHbTkzY2FsLTd5M1NLN2lpUldzeHZqSXVpVU5KWGV0S3hfSmhsZ2NfTUg0dnB5TG9PWk5sdnZySl9RRWE5VnJ0dw?oc=5",
+     "s": "Yahoo新聞",
+     "at": "2026-12-05T12:11:44+00:00"
+    },
+    {
+     "t": "文化浸潤與專業共學：高中北區客語教師跨校社群齊聚龍潭高中 - Yahoo新聞",
+     "u": "https://news.google.com/rss/articles/CBMimANBVV95cUxNLXk0MS1oR0dhU0lfYTJaTkdQaE5FTk9IZWxXeFByZ0NvUUdxN2NBWk9mb1JnQ2dDZFF4MmZISnFvVTJreWUzdmNsYXJjWG5ZZ0gzWFVOVm9lRFNDZXZ1OHEtbzNiRHhRM1gxSktNTzR1UDNwY0Z6bGhQTGVlZlRTT0hreS1PZTlfYWZOZ1Rub2EwMklCYnBKbFd2MnI2cndMeW1GSXYzTU1CaGxLU2J4MjR3bmNOSF84aW1kcmY4cFd3RV9PSzRzcUtYZlhGLXBfcTBZMGpYN2VFSzU0WEx5c0tHOHNramlsTzVLNGJvbkRGTDNTRFFUS3Q0R1Jib2VZR0Z5dmF0RzA3Z0ozMTI4a1lMUVA2Z1lUU2EzMDljbTlNNm80cDZRRFVyVXZON0pDcHR0YVVycFJtUFpmNmlISmxBSnlsWFdvRHdVTDN0cTdMcVBaMTZ6MDN6NjZDYjM3X0gzcW1wcFBQTjE5Sm5vNWwyVlJLVk9INmpOZ3RJbmFYUVIxZFdJeTV1Z3NUdEV5eS1SVXNTbHo?oc=5",
+     "s": "Yahoo新聞",
+     "at": "2026-12-05T04:44:26+00:00"
+    },
+    {
+     "t": "龍潭啟智院前進高平分隊學防災知識 手沖咖啡感謝打火英雄 | 桃園電子報 - LINE TODAY",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObTVYYVlmT194aERUb1Z3eWNnVlZMVDQ0MklTT1N0UklLdll2SlV3TWNnQVNLSmREMm4yZjRVM2lDdGVfLWc2bGNKRmpPZ0gweFJLQU9Qd21PYUFpcnM5VjZvcE1jOE03cWdGSUVRcEtEVkxmR2tBVzltSWJMa2U5bw?oc=5",
+     "s": "LINE TODAY",
+     "at": "2026-12-05T04:42:36+00:00"
+    },
+    {
+     "t": "378點茶樣競逐「桃映紅茶」 龍潭茶農獲評特等【最新快訊】 - 台視全球資訊網",
+     "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vdDlhcm1CVUtuazFRWHZDSHFxazh0VUxWc2tucU1JRkVWSHRhUlpmUHNUQ3Y0TkEteTQ4Q0lVM0xlVHRZajhqbHE2TTI4b2lMSE43ZFNrSEFDWnlDNXFIQ0lKUUlLSmdYQkNyNi1Dd3NyYzEyUEFVWXgyOW0?oc=5",
+     "s": "台視全球資訊網",
+     "at": "2026-12-05T03:44:26+00:00"
+    },
+    {
+     "t": "討論牆 | 名人特展開幕！彭政閔重返龍潭回憶湧心頭 恰恰寵粉現場成「簽名會」 - LINE TODAY",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SbUl0ODRzUmNJUXhKYllRSW5fZ2F3LTZKZWt0S1JyaE9HNVdKSDZRT0hjYzNKVjM3RklLaVBzazgyZlFjUmUzLTIxOENpY0tHQ0hsNjRQLThEaks4X1RKR2dRRlE?oc=5",
+     "s": "LINE TODAY",
+     "at": "2026-12-04T23:40:50+00:00"
+    },
+    {
+     "t": "永康警龍潭所新任所長布達 傳承接棒守護地方治安 - 蕃新聞",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WLWtFWW5RaHJUMFNtYUM1N0h1Zlp0LUJqRnVXUDRJRVlGV18yMlA4aWM1Tm9aYW0wSy1FOFlNelN0dXVjOTd3eG9KMlowQWhEaXc?oc=5",
+     "s": "蕃新聞",
+     "at": "2026-12-04T11:02:24+00:00"
+    },
+    {
+     "t": "竹科地不夠、龍潭三期拍板 台積電：持續評估建廠用地 - Yahoo新聞",
+     "u": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOS0diZlYydnhoenA3TXdZcWpUNzlsVjFYbjlYc0t3MW90blVZdzlZZ1E0WHhPdjE2OTVWcG42emt6WTQxQktILXc3elpzWUlxWlptT2gxc3ZjbDJqcVhDa3gtRHdSZXdsblo3dGVlNzdZdUEwVV9OcDdUUTdPRkt2R0lha19COVZxaXprMXlYampvcy1BNGJZZnc0Q0lxeG1DYmNPYTExMzVXdVB3YThEaXVyWXdOZVI3Nk5pazJXeEJDVmlFYWJNU2xwbk5jZ21MTmMxWFZzbXJJNmRfSmRhaTl1Qkxnc2Q5RlNoOHJZdGR0WHlVdHRLSHhCOXVxZkZ1MEhlYnVLYmNGLWNQako1dmp4ZFdiLUV3c05XSkp2S2I5MWNTREJKZUQ0ajBvdkt5RUVva2c5bDFFLWR5QmlWNHBSWTUtbTFKX3FlSW5fcFh2SkJyOWVRLTBtZjdBUFE?oc=5",
+     "s": "Yahoo新聞",
+     "at": "2026-12-04T08:50:19+00:00"
+    }
+   ]
+  },
+  {
+   "n": "龜山區",
+   "lat": 24.993,
+   "lon": 121.338,
+   "news": [
+    {
+     "t": "林口路邊撿到北市這區「里長選舉有效票袋」 選委會火速回應了 - TVBS新聞",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YMjhrTGpWOWVibTNacjF6LTgzYUVlMDJRQnByeWd5QkZvRjFwZnZWalpuVWxGUlZ5VTgxZHpPb3B2SEFsb2J0Z19BUmlnUm43VkZJ?oc=5",
+     "s": "TVBS新聞",
+     "at": "2026-12-05T13:30:00+00:00"
+    },
+    {
+     "t": "鴻海租廠房 未來3年營運表現可望推升！ - 民視財經網",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nbFRjTm94eS15aXNFRXBoeGVybkxzdFFMTWZSUUZpbnlTSW5BMXN1aDV0SlZITmt4WlNKOThDQlVvRF9pVFVTYUpfVGtGNHJSYllXSmo1YXRwLWFvRURyc21SeGFxZw?oc=5",
+     "s": "民視財經網",
+     "at": "2026-12-05T11:11:02+00:00"
+    },
+    {
+     "t": "3天賀成交！永義房屋劉俊宏「用量取勝」：高CP值非5168莫屬 - 5168實價登錄比價王",
+     "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5zMjN0N0RRVG1OemRqME9DSDN3alhkNFZxNGNRRFVSOEZYaGo0Y043OEh0ZE5IMEZmUFNoYVNkM2FjeWVIY0d4bw?oc=5",
+     "s": "5168實價登錄比價王",
+     "at": "2026-12-05T01:00:00+00:00"
+    },
+    {
+     "t": "瑞薩電子有意收購夏普龜山第二工廠生產半導體 - 共同網",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RV1l0NkxSN0ZwS1Vpd2dyN3VYS0xZNWhYSnRpT0swMFd4NWZvb19pOVJuUnNjb0FMdlBMQ01MY01HM2w5dzc0RG9mcHQ4WW1mVkhXdXZuNlo?oc=5",
+     "s": "共同網",
+     "at": "2026-12-04T17:09:26+00:00"
+    },
+    {
+     "t": "桃園3區28里12/7日停水　逾3.3萬戶受影響最長5.5小時 - ETtoday新聞雲",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Wa3p0cmNWVTItM0t4VHZ4QkdpalNzS3hqeDN5RlV5Q2UxQmRqeHg0ZjhHQWt3aklkSUNDT1JHaWZfZGZHS0VFZzA4eFQzeFFLVjFXMlMxZERjNUlOZ1HSAUtBVV95cUxPQndoNlRWTERhSVVwSXVXUjRQZkp0dzNRTGFhQzZvTlZfVE5HVllneEFXRV9KLWJ3akZMUG1BOTN3R1h1UVUzdDVIdXM?oc=5",
+     "s": "ETtoday新聞雲",
+     "at": "2026-12-04T15:01:00+00:00"
+    },
+    {
+     "t": "點擊榜TOP5 （12月5日） - 共同網",
+     "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52U3Y2WERlWlRNZ1JMaG5FUmxQVmg3UTc5OEtlaFZnWGoxdjFHa3BHZWlGdnBPUG5jUzVOU01SYXdVN04tSVJ5UWhOU2o4a0psRGRfbm5hOGo?oc=5",
+     "s": "共同網",
+     "at": "2026-12-04T15:00:00+00:00"
+    },
+    {
+     "t": "快儲水！桃園12/7停水5.5小時 影響範圍曝 - 鏡週刊Mirror Media",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1ZEZkYUtVS1p0MG1reldDQncyMHl4UnZTbzlPQ0doVmNLNlFnRTh1X1FMQUgxQXpiWE1nZDdaR2NweWRKdDVFOG5YaUtWN3NNM1VSZFctdUJwQ2JL?oc=5",
+     "s": "鏡週刊Mirror Media",
+     "at": "2026-12-04T13:09:00+00:00"
+    },
+    {
+     "t": "萬美玲傳被反對選立委？在野「４戰將」讓藍委緊張？翻盤？ | 民視新聞網 - LINE TODAY",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YWWZNNFFOTlFnUURUZ3Y0cG5ZNm9ZblVoRTdqemZRQnVWRFoteVNUeVlpY1h4LVZMbnMwVGFrLW9iZ2Z3QzhwY3VDNy1jX25UWHpsWFBB?oc=5",
+     "s": "LINE TODAY",
+     "at": "2026-12-04T12:41:01+00:00"
+    }
+   ]
+  },
+  {
+   "n": "大園區",
+   "lat": 25.064,
+   "lon": 121.196,
+   "news": [
+    {
+     "t": "主委遭槍殺震撼地方！揭密桃園大園百年「竹圍福海宮」 飛輦轎成全台唯一民俗奇觀 - 鏡週刊Mirror Media",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZMVlCYmlhZU4yc0JyTm5RbkdKNi1XYUpoaTM2ZDZvRk81cDVJZEhZVGcwWlQwbTE5SHlSaW8wVHFXUHREX2gwNFdmNmU1V0VXVFZsOEZyblo1b1hJZkhyZjJ4b09kdw?oc=5",
+     "s": "鏡週刊Mirror Media",
+     "at": "2026-12-05T10:58:00+00:00"
+    },
+    {
+     "t": "主委遭槍殺震撼地方！揭密桃園大園百年「竹圍福海宮」 飛輦轎成全台唯一民俗奇觀 - 鏡報",
+     "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UX3pBSG93SzA4eGhmb2p0T0ppZFAzQWNRaUJ2TnBYZFZOcVFUbU5IVWdybDc2OUdodkpyS0ZqQkZRbllWcDAxRG4yMmM4eGl6UnJR?oc=5",
+     "s": "鏡報",
+     "at": "2026-12-05T10:58:00+00:00"
+    },
+    {
+     "t": "朝心臟開槍再爆頭！福海宮主委遭管委狙殺 疑捲「4.8億拆遷補償金」內鬥疑雲 - 鏡週刊Mirror Media",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hYzVneGcwMm96Qm94MGUzSDZxcWZXM1otbV9mUFZ3YlhiNlRCOFJhVW8wMEkybW1XOWVyTGVOaXBNUFEyR0tjLWMtaTZJV2dnc3FZS1kwMXk1ZmlsdU5aZ3V5MHM?oc=5",
+     "s": "鏡週刊Mirror Media",
+     "at": "2026-12-05T10:49:00+00:00"
+    },
+    {
+     "t": "桃園福海宮驚傳槍響! 主委遭\"換帖兄弟\"槍殺慘死| 民視新聞網 - LINE TODAY",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnc1otN0tsUU9Ja1BsbkZxeGxPZFlwMzJ0YjJrSm5mOEZkS3R2S3NnZTcxVjFwdmJiRmNpZEs0RzZRZU9UYkp2al9qWHFELUE1VHBCMHVn?oc=5",
+     "s": "LINE TODAY",
+     "at": "2026-12-05T09:24:20+00:00"
+    },
+    {
+     "t": "大園客運園區「1坪28萬」一票勸退　住戶喊：本人住覺得很好 - ETtoday新聞雲",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13N1RVQS10UjFTS3lXSHk3YTRRSDhDcjNQajBIT2VvWG9mdGc2RE1WM2lHTXVPcVpGaktXVzFOODR2ZzFKRDN0ZnRqOVp1NzBMUWlFcTZTa1djczFuVlHSAU5BVV95cUxNeHBUX1A1UGp5WHJFUUJGOElxSk00UzExTGZIbDRySlQzZWFYNGhEejZrQXp5ZDZtc0w5aFR5ZHM4ZjBZN3pXSl9yV19zeHc?oc=5",
+     "s": "ETtoday新聞雲",
+     "at": "2026-12-05T08:27:00+00:00"
+    },
+    {
+     "t": "宮廟主委遭爆頭亡！疑4億拆遷補償費害命 槍手曾嗆「要顧好神明的錢」 - Yahoo新聞",
+     "u": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNSjZUd291Qzd5Wk4xakhZcUhfMDhaRTdOaXhUYnk2dXZKWVFhT2tjbjBjM0cycW8xcHFXa3RKNG9UcGVTWlFIZ0Zza2JYcndKT0dicWNIeTdHUFlMd1UzM3dHZGdpZlR3Y3R3VXA1R1Myc01panRHQTBrenE2THBOU1kxbDhFR1FvbEVjRlM4OWZWUG5iNHAyUWVSejBUMm9BVTJ3YXdjTjJNSVZfd2VrUldMZGt1TnZEZlJPencwWEc0ZzZ3T0Z5S3FkY1lMQTVrQ0tXNDkzNzE0b3ZnNjRwbm4zSl94SWVXRlJBYnlRcUJOYkNrMU54dVI3OFRUV20yWGN0MFFDc3lDMFRoR00tclJJalBhR0ZzQTlPb1VhOE1wS0JzcUJ0Yy1RVE9xYnRkTFc4N2Z3OTFGWDRtTG9STF9hbHd1eF9yQjZnam1sVTdfeDV3MDB6X0ZMM1JlNmFkYkhtSkdvTkJOOTh4RXJHeVR5UEhudnVMQlJkWF9VYU5UT3pzdnVOQVZMdjJzaHFEam1YT1ZGREhNVkhzVHBxUmFZVFBGMEhO?oc=5",
+     "s": "Yahoo新聞",
+     "at": "2026-12-05T08:04:00+00:00"
+    },
+    {
+     "t": "宮廟主委遭爆頭亡！疑4億拆遷補償費害命　槍手曾嗆「要顧好神明的錢」 - 三立新聞",
+     "u": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OMHpld3BMU01mSzBmb3BIVzlrZjVocG5ZdmxoRjZiU0FmdDZJYlNYOVBSV29vTEd6NU1vVlE0TzZUZ05scUk5RkQwODnSAUxBVV95cUxOTjB6ZXdwTFNNZkswZm9wSFc5a2Y1aHBuWXZsaEY2YlNBZnQ2SWJTWDlQUldvb0xHejVNb1ZRNE82VGdObHFJOUZEMDg5?oc=5",
+     "s": "三立新聞",
+     "at": "2026-12-05T07:59:00+00:00"
+    },
+    {
+     "t": "心臟、頭部中彈！竹圍福海宮主委遭槍擊亡 凶嫌投案警追動機 - udn",
+     "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50d3UxLU5FREE3b1dmd0N0QXJEMlF2YThMSEZSTGQ4N2lpN2xLclFvQ2V6RW5LeFNUajZfSHR1dFc3NG5Lb2RKWTZYZFAzbUVL0gFWQVVfeXFMT1VkWlNvQmZRV1paRGExSThVcDNMMFhlb2lmUllpQzlwRE40QjRCVFJOZTc4YkdjT0s1MGkzcjdDV3NVVmlBaFBkRlFGcW5qTWJBZVNkanc?oc=5",
+     "s": "udn",
+     "at": "2026-12-05T07:09:33+00:00"
+    }
+   ]
+  },
+  {
+   "n": "觀音區",
+   "lat": 25.035,
+   "lon": 121.083,
+   "news": [
+    {
+     "t": "《奧林P客》EP1650：桃園市觀音區 大潭國小｜奧林遊樂園大挑戰S20 - 客家電視台",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qamdfeDhxN2VOYTFqWHAzYmgwN1lzS3hrWnItaDlPVW1qLW5jMHlwelpBZDhrR1h6S3dEdE9RR19KUFNmcEFoSG56WmFBNkZNdllMd3FGX2dxX2Q4WXc?oc=5",
+     "s": "客家電視台",
+     "at": "2026-12-05T11:21:58+00:00"
+    },
+    {
+     "t": "鋼鐵業看好電商千億商機 物流倉儲變身小金雞 - 自由財經",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lQnZDZDBjT0NvZGhQN25VZ05yVy0zeHdDTnVPeUNMR2dNS3ZqZUYxWE1kcmZvdjZTMDZKWFkwUjd0ZXhuSzdPRjNMbnZwSjdGZ2hTdVdlUUZ3ei16RFhv?oc=5",
+     "s": "自由財經",
+     "at": "2026-12-05T08:48:38+00:00"
+    },
+    {
+     "t": "科博館植物園《聖誕・紅妝花展》 650盆聖誕紅打造冬日變裝舞會 - LIFE 生活網",
+     "u": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQWG1TTmZLanpuRGJSU05kRG4tT3hSd0dWcmxkQnJKb204TXY1aThCdUlodnpFaWZsN1NESVFYdXFFRkJFVjg4SlFOVHhjS1czMS1jcmRfdmpjSzNXOXV4YkdmSVYzT3d2ZzBSSWhCMXJRNVBSWDFFelJia28weDZlTFdvOHExSWFiVnZlUFFQN3prMmdYZVlPOTF3S3oyRWNISE8wOG1WTG1uTzhpdFBfN3RBd2FFRTljdVQ0OG1TOHg0U1JUVTJrdldGaEhmZnBvekYzc2NlTlV2Wmhyeksya25ESTVxLXR2NGJLNmJMUEp2VzhqNkM1WHp3dnRDbGpDUmpFSWN4TkI3NWVHUGRaa3ZLMXNnT29wZ01NQV8tSGpfNFdTTHNLNUw5UGZDX0lBSElGUm5OY2pfa3VacmJSVXNDd0ZmS0xyR2E1cVIzUC1PNkwzRXgtWmpJYkstWXIzeFJfWFo3STlwdFBna1E?oc=5",
+     "s": "LIFE 生活網",
+     "at": "2026-12-05T00:44:03+00:00"
+    },
+    {
+     "t": "聖誕紅盆花評鑑出爐！桃園青農吳承燁奪「年度達人獎」 - 自由時報",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zTWw3Y2VTZnRjOWZJaV9IQlVxWk9vQ25Gb2V5RmExM2I0dS0zVmFiUHlWcDFKQW9fY0NLTU5Odkw5dnQyUnBXVGtTOWtLVnFodUdMc2hXNzQxME5pQkpCUkUzSDPSAWpBVV95cUxOUmFJLUN1RjhENU9pYlUyVHpleU9lRHFIYjJVRGFybm0weGd3bU41Y0prbGljVjN0Tl9GOUZZYTlnNVkxRHBYZXBJSXJXYTdROGV5dTNqNk1WTHNNSll6QU1sMUdfQ19FZWtn?oc=5",
+     "s": "自由時報",
+     "at": "2026-12-04T15:48:26+00:00"
+    },
+    {
+     "t": "黃狗遭拴店門口多日餓成皮包骨 桃園議員當選人為牠尋找認養家庭 - 鏡週刊Mirror Media",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56NllGd3ZManMwS2tDOU9jRG8zMDNtZVlXMG9vR1U0aHFOZk45MUF3cnJzb2ZVSjNKczAySFktbklsUGNCdWhjUnVOTG5UR3Q3SzRyNG9jSXhTWFkzbE0td1lGVjlKZw?oc=5",
+     "s": "鏡週刊Mirror Media",
+     "at": "2026-12-04T10:36:00+00:00"
+    },
+    {
+     "t": "桃園聖誕紅評鑑出爐 八德吳承燁蟬聯達人獎 - 中華新聞雲／中華日報",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tcHZqLUxjNVVpMVJfdHF5dXJJU2E4WnV4cmU0YW1VcVlPWk1QRXpmemR2NUxaajZadkp0eVBPT201cEVOQ2ZvTFBYX1BPMTRmLXc?oc=5",
+     "s": "中華新聞雲／中華日報",
+     "at": "2026-12-04T09:51:37+00:00"
+    },
+    {
+     "t": "桃園聖誕紅年產逾30萬盆 八德青農吳承燁再奪全國聖誕紅達人獎 - 台灣好新聞",
+     "u": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPbllzV3Y5V1NUTXhzaDF1WVVxMU9iN3B1R2VhaGxkT1BPQ1hXdDFOdEdUYTctZFY1SGh5M2s4TTZ2QWN1S3dESzhRWV9Ya3hUSE9rM3VFMHpRVnctdDJEbHhVLXRRekpseUwyYUFvYjNJRTgtalZUWkk3YlpFNlNKZ1BEZm1kc2RZV1RhWkVPZkFzUWdIZ250Zkt5X3NpQ0xuVW13dGN5YkxHYWN5QjlKSUJQMVJtTE13VGJ3OXB2dEpsQVlUcjJsanJOLVV3d3hHN3VqTnVFUlBRT3pZbWVrT2k4b2x3dkJUTGVENEV3cGhYVm83WWpZdHpjZ0dLU2d3Vy1QQnE0VFNpQV8xNmp5eTBZdHdJY0poeU9kODN1TVFRcEdSbHlhWktWNjI5bXl6a29BUDBma3Y5OWNhdDF4TW5IenVPNUZ1VURoYXcteVlYandMcFhPZm96SkJKSWUyLUpkZm1PVnlRNll3azZ6NTFqT0lReWVNcGwwTGxTVElRZm1HNHRMampyakpMWUFsTk9DUGpYLWhwa0ZwOHVNWUJHTkF0S2lUTnFrNFNuTTNWdmFNTWs2bXhLLU16UQ?oc=5",
+     "s": "台灣好新聞",
+     "at": "2026-12-04T09:34:45+00:00"
+    },
+    {
+     "t": "桃園市- 縣市預報 - 交通部中央氣象署",
+     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iY2tqX3Fla0c5blVzMk9RT0F0ajhWR2ZQaHhtaF9ZTGZhNG1ta3F2Vk0yeXJJYkZ5WHRkRWhRSG5YSDVfbE5wTmd4YjNGcnZYdGFGb2Q1ZmVrSW5nVVhrRUl2ZFZpUzA5NXNwekVaME5ERGZNcTlZZ3Zn?oc=5",
+     "s": "交通部中央氣象署",
+     "at": "2026-12-04T09:17:00+00:00"
+    }
+   ]
+  },
+  {
+   "n": "新屋區",
+   "lat": 24.972,
+   "lon": 121.106,
+   "news": [
+    {
+     "t": "桃青局「窯滾青春」歡樂登場 結合農村體驗促進跨校交流 - 蕃新聞",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lb1gxOEtMOGlwaTF6M1NLbU5wRnlpTFRoS0twS2Rza3R3Wm93UFhNNTNGZ1FXLWlHWEJ6bVJCSEFmazBwQVluZUZXRFNpTU5HaXc?oc=5",
+     "s": "蕃新聞",
+     "at": "2026-12-05T13:24:04+00:00"
+    },
+    {
+     "t": "桃青局「窯滾青春」歡樂登場 結合農村體驗促進跨校交流 - 報新聞 Mega News",
+     "u": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQOENyMGlWQjE3ZGlXQXBJZGJEcUVWQWZ0VGR1dDlrQkxab3MyaGlmWTRFaWlXc0RxOTI5d3EydExPM3hxdkpUdXFQSkRybXRaOHFqZHJHTGJ4RXF1Y201cGo3NDUzam5fRzA1b3p4b0xFUzFvZUJYb0xPQzB4azNFVjl3SjZIbklLTVJyTmk5TU5SdU5EOG1pZUg5U256bVpsQWhQamNGeU1oM1BTRmQtMkpESjJ6M2tyX0Y1WjdBWkRYbkNzYUZEcWVDU0dlMUZiS2s2YUFlcUtjSXpQUE5ZRG9vNHNlS0JXNDEtU0lkSUdfTFYyS1NJc1U4YmozUlVXdUdyX1ZaSHBiUFpkZkVvblA4X01oa3BIbjRPOTJtajNIYm0zbUx3NC1mbjFobWV0Z09SaXV0TWg0MTd2TFY0NlhFcmEwMG9JRlB0Tnp4b0N6bTRXOG9ySzR5S04xYmhYN1BhQXFKRQ?oc=5",
+     "s": "報新聞 Mega News",
+     "at": "2026-12-05T13:24:04+00:00"
+    },
+    {
+     "t": "商用不動產吹起基建風 業者營運思維迎根本變革 - 樂屋網",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jN0lBTEF1MVhBSmlxVTNnTGwxNHpCZEtzbWJXWHg1bm1lcG8zZUF1VTNvLVRES2x2VjhEbDd1d1lGc29Ub09DWGdxS3dqZ0JBNlJ0b1B0ZXEyTmMxQ2c?oc=5",
+     "s": "樂屋網",
+     "at": "2026-12-05T10:02:58+00:00"
+    },
+    {
+     "t": "高通膨與持有成本夾殺 美國房東嘆靠租金度日變難 - 樂屋網",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fQUtmdDJ0Ukd2NU8weHRPRlphZjl5MUdCS2hqNld2ektfTzlBQWQyYnBXVWxENjEyQVpJS0VFV2JFeTkwa245c0NndjhCekNPZkxxZlBMOVdMNjNxYXc?oc=5",
+     "s": "樂屋網",
+     "at": "2026-12-05T10:02:57+00:00"
+    },
+    {
+     "t": "預售破百萬萬華3年漲61.2％冠西區- 其他 - 旺得富理財網",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oamlKeHlLVVZMSGZycjU2dnViV3lCd3ZUWGdwdmdXOEVINURGZWc2aDQxVVdEdlV2M01VWTVialNuNldJRzkyejcxVGZBekRVSUFUM3pid2ZKWlBDcDFFOXU5aUtKM1JVMWc?oc=5",
+     "s": "旺得富理財網",
+     "at": "2026-12-05T01:00:10+00:00"
+    },
+    {
+     "t": "討論牆 | 下個四年持續讓新屋「趨吉避凶」 張善政：全力建設新屋、絕不讓SRF運作 - LINE TODAY",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHN2FxWlZPcVpZMExXSFhGdmF4MXhGM3REbVlWR3NXWmtrcmJhZ1I3Nm02M09kdnhqaHhWVUNLQXlZOVdlbUxvZks1bUlUVkc1eDliSkZpWWhmZlJNLWRNRmt6eTE?oc=5",
+     "s": "LINE TODAY",
+     "at": "2026-12-04T23:06:11+00:00"
+    },
+    {
+     "t": "桃園 新屋，四輪大爺 鬼切 還攔車開嗆 下秒🔔轎車闖燈自撞⚠️⚠️ - Mobile01",
+     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DOTFNY01ha0cwTkIxTUxvX1hORnFoZ2dIR2J6ZXB1aGhtU21lZzR1bFhHN3oxV1VXc1ZHWEl2TVFULVMzTjdGbUw0NFhaRk1BQnRRRDJqVlRvZTZERGJkaFlIMGI3aTlVZ2tCRA?oc=5",
+     "s": "Mobile01",
+     "at": "2026-12-04T15:49:50+00:00"
+    },
+    {
+     "t": "討論牆 | 〈房產〉全台六都住宅前三季使照核發年減5.4% 新屋供給量縮近5000宅 - LINE TODAY",
+     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NTUdHOWh3U1BTQ3d6QXJpcUJrejRuNVJTTkdrRmVqakVvWFAzNUdGV2dBVzZfM2lzMjZrSk1CcGVHbFlCSFd6OTdtX1ZrMmt0N2NUenFNQ1piNHVjel9aNnZZVEY?oc=5",
+     "s": "LINE TODAY",
+     "at": "2026-12-04T13:41:33+00:00"
+    }
+   ]
+  },
+  {
+   "n": "復興區",
+   "lat": 24.82,
+   "lon": 121.352,
+   "news": [
+    {
+     "t": "當族語不再只是課堂上的語言 從高雄族語保母攜幼兒參賽看原住民族文化傳承與語言永續 - LIFE 生活網",
+     "u": "https://news.google.com/rss/articles/CBMipANBVV95cUxNdEZhTXJIcl9KNG1xS0RSSGdRNVp4RjMxRG9RWjVtdWZ2azQ0OXlqeW11UHFvVmZpb1MxYlNsQ2pJOGt4ZGg2dGZlMjRwcGluM2JPTzJGMEVudWh4X09McGJUWk84bm12d1VDSXV6b2tYVHFOVjI5WW93RFc3ajA0YkZoMlNjMDYxTzhKcnE5Nkt3eEpiX0kzVDhITHNyMmJLUVFSSmVsWjVwMU1qY1cydmRmVGw5TTBGRXhzLWp1RHZHSDFDYWZDZzAxbjJiMGJZbFhsTDZrbm9Eb1JHU3F2WjI1c2NuMnM5ZE5UYjI1ZkZQSVJPOV9Hd2JBbXJLYzZVV3NfYmE5a3hFdVhWTG10eDdZbnFCRkQxWTVqMVc0YzUzanF2OTFCeTFrTkFlcURoMU5EaGQwTmw2V20yYlZvbGh1c3RnWHBwc2lvMXZyeDZhdlhjMUphQnVNaVBYYmZPZ21RaVk0a3JTQTN2SGZ3MDVtTk1QR2Q1aHpNQnlUSGFmbGZXNmlBTnE3OGFrRTltY09BVE1MQjl3ZHgydEQ5eU44M0I?oc=5",
+     "s": "LIFE 生活網",
+     "at": "2026-12-05T13:28:42+00:00"
+    },
+    {
+     "t": "免跑遠豐原監理站開進梨山 高齡換照、機車考照一次辦 - 蕃新聞",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OY0UzYWNnMS1uRXhJUmx5Skc0SHROVUhmbDJjcmgtODlWZW1mOUF6RkNBbmhBUGVYV0VuU1REUXdUZm9OeUVINGR4WmZsMnVVaEE?oc=5",
+     "s": "蕃新聞",
+     "at": "2026-12-05T10:57:32+00:00"
+    },
+    {
+     "t": "宋江陣到小丑雜耍！桃園閩南文化嘉年華寓教於樂 帶親子認識母語魅力 - LIFE 生活網",
+     "u": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQNVpSeFh5TnNweWtuT1p0aUlBb2xWTUpyVkppbk1pMWJUZUkwamhBNXJpWlVVdkNmUGpKLUc4REEydXFfRDVneWV2M3VmUlhmX2R5Q0tPQlpfNEtBYW9iN2dfNzI2X1FKa0RqU0hGanlKR2hJY0J2amw1dW9vT1JHUW1qV1BSTnRQWmNHQ25XZTFVMm1wRC1HZ0FsTk1QSlUtMDdWeDkzanVJSUY5NmozOW5aTUpWMXZReUlRRkItZFBseU9tcHFHeER6NEo5SWRRenBwTHE1LW8tMFBjMmdKY2E4T1BqZGhPcTlwUHR4TnR3R3lCdUFEZEZMZy1iOFdfZHFJSHk1TjFhMWtqeFVUQ0h3UUl0RTBGTEhvRDd1TENNaV8tNmd0OVFhTGt5RnRDR0F6MlVFNDZnVmZSZGZhNlBxRmZ5RjdpRnptUlJCSHlubW1rTFp6bUh4Y1QtYmFFUFZrblplcG5PRzZJOUJHX1dfYTJPeEM3SmZCZVJSYnIyRjZhbGFzM3dEY1FQeC1GbV9YNzQ0aDBCQQ?oc=5",
+     "s": "LIFE 生活網",
+     "at": "2026-12-05T06:07:21+00:00"
+    },
+    {
+     "t": "桃園男子疑毒駕失控撞進超商警逮捕送法辦- 社會 - 華視新聞網",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OaXc2M01PY01qeWpBcEhPQ3BjWGh5OGhHSG54d0JCaE1TZ1dhOW9xOHJQUXVuSWkyWHVRck9EWGp6SGRETkpOdF9IT1hINWw2ellKdWxtWThxX0ZYV1k0YTRvUjkxMFkzMVB5S1NWN0c?oc=5",
+     "s": "華視新聞網",
+     "at": "2026-12-05T06:04:58+00:00"
+    },
+    {
+     "t": "長輩們快領錢！明年全國敬老卡福利大升級「最高每月1500元領到身故」， 符合條件靠卡就入帳 - 風傳媒",
+     "u": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBoM1lVeEJxV0RMaDVOZjBEUVJCTlAtaW85YW13cnpCX2dRRG00VmJLS0Q1YjR0ajQ2WTh2TG05aUx1UWwteTFmQzhWMmdkZw?oc=5",
+     "s": "風傳媒",
+     "at": "2026-12-05T00:23:00+00:00"
+    },
+    {
+     "t": "桃園敬老卡明年擴大使用 議員質疑市府宣傳不足 - 自由時報",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UeU9CQTNtTEZMdzhXb3gzRkowVnBYallTZVljazRVeWpsbWN2azh0dmNXZlhkLWZGOThJY3A4Rm1NRTRNTXN0U3hib0lSQWJQRHhicW5VSl9ab3fSAWBBVV95cUxNYS1icVIyUGlFcDA2M0IwM1BiZmUtVEQyaDczakZmWk1NeTd1clVyaVZ5bzJiYXFSZHBhcUw4NU41YkpNMHNpUmFQTUloZmZMOFh6LWh6bGRub2pQNUt5YkE?oc=5",
+     "s": "自由時報",
+     "at": "2026-12-04T21:30:00+00:00"
+    },
+    {
+     "t": "時尚桃源 | 族群文化軌跡交織出的摩登城市風景 - Vogue Taiwan",
+     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EWFRUZVpyY0pmM0xFemlzQXhmMExlM1o1WDQtYTRxalVENFVfQ0NHdlVid2hINlhoa3lrc3ZwMHliYi1FYllrS041aFdBU245dUhFdUNPMm9hOUNqbmpHdm1yYzBPNTdnbUpZV0hYcUxsd3loRUVGUQ?oc=5",
+     "s": "Vogue Taiwan",
+     "at": "2026-12-04T14:38:33+00:00"
+    },
+    {
+     "t": "桃園敬老愛心卡明年擴大使用項目 議員批民眾不清楚兌換、消費管道 - 自由時報",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wbkNsaFdXMnJLMzRoYk95UFpLcGJrRGNnaTZVMXVjNTg2emtaQWFmd1VySlJxNDhBMUdHbUZFa1hta2lUbHRUQ3VTZjNhVks3SEJjdGhKa2l5TzhaZ2VFNGV1MVItdUg2SFHSAW9BVV95cUxQUTZOMW5HbWJmdlM0b2w4T0N0Nk14LWc5Ym9abjkzWnhfbkx0QnFOSzZqOVFQdmUtUlJGVENTTEJ2eS1lekc0eWRWTk9LMHpqeGhMWlZ6WEJ0aW5aZEZ0eF9QeEtnVXZyTWRTMWFMeUU?oc=5",
+     "s": "自由時報",
+     "at": "2026-12-04T12:37:08+00:00"
+    }
+   ]
+  }
+ ]
+}
