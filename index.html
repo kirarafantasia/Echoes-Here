@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Echoes Here｜此地回聲</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly walking guide, plain facts, every story sourced
+   IDEA: a travel passport for Taoyuan: each site a stamp you collect when you walk near it
+   PICTURE: a large plotted map of Taoyuan's sites with alert rings and a live "you are here" dot
+   COLOUR and TYPE: Daxi brick red ground for the header, warm paper white, sky blue accent; LXGW WenKai for titles, Noto Sans TC body
+   LAYOUT: map + nearest card side by side over 900px, stacked below; site list as stamp cards underneath */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf8f3,#16120f);--ink:light-dark(#1d1915,#f2ece4);--mut:light-dark(#6c6157,#b3a89c);
+--brick:light-dark(#b5342a,#8e2a22);--sky:light-dark(#1f6fc2,#6cb2ff);--card:light-dark(#ffffff,#221c17);
+--line:light-dark(#e6ddd2,#3a312a);--map:light-dark(#f2ece2,#1d1814)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"LXGW WenKai TC","Noto Sans TC",serif;line-height:1.1;text-wrap:balance;margin:0}
+header{background:var(--brick);color:#fff;padding:clamp(20px,3vw,36px) max(5vw,16px) clamp(16px,2vw,24px)}
+header h1{font-size:clamp(32px,5vw,48px)}
+header p{margin:.4em 0 0;max-width:60ch;opacity:.92}
+.band{padding:clamp(18px,3vw,40px) max(5vw,16px);max-width:1340px;margin:0 auto}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:stretch}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;min-height:440px;background:var(--map);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:crosshair}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.status{font-size:14px;color:var(--mut)}
+.status b{color:var(--ink)}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,select{font:inherit;font-size:16px;min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.pri{background:var(--sky);color:#fff;border-color:transparent}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.near h2{font-size:28px}
+.near .yr{color:var(--brick);font-weight:700}
+.dist{font-variant-numeric:tabular-nums;white-space:nowrap}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.stamp{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;cursor:pointer;text-align:left}
+.stamp.on{border-color:var(--sky);box-shadow:0 0 0 2px var(--sky)}
+.stamp h3{font-size:21px}
+.stamp .meta{font-size:14px;color:var(--mut);display:flex;gap:10px;flex-wrap:wrap}
+.got{display:inline-block;border:2px solid var(--brick);color:var(--brick);border-radius:999px;padding:0 10px;font-size:13px;font-weight:700;transform:rotate(-4deg)}
+.src{font-size:14px}.src a{color:var(--sky)}
+.note{font-size:13px;color:var(--mut)}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%) translateY(140%);background:var(--ink);color:var(--bg);padding:14px 18px;border-radius:14px;max-width:min(92vw,480px);transition:transform .35s;z-index:9;box-shadow:0 8px 30px #0005}
+#toast.show{transform:translateX(-50%) translateY(0)}
+@media(prefers-reduced-motion:reduce){#toast{transition:none}}
+footer{padding:24px max(5vw,16px) 40px;color:var(--mut);font-size:14px;max-width:1340px;margin:0 auto}
+</style>
+</head>
+<body>
+<header>
+  <h1>Echoes Here｜此地回聲</h1>
+  <p>走到古蹟或事件現場附近時，手機會提醒你：這裡曾經發生過什麼事。第一站：桃園市，目前收錄 13 個地點，每則故事都附上出處。</p>
+</header>
+
+<main class="band">
+  <div class="top">
+    <div class="fig" id="fig" aria-label="桃園歷史地點地圖，點一下可以把自己的位置放在那裡試試看"><svg id="map"></svg></div>
+    <section class="panel" aria-live="polite">
+      <div class="status" id="status">還沒開始定位。</div>
+      <div class="ctrl">
+        <button class="pri" id="go">開始定位與通知</button>
+        <label>提醒範圍
+          <select id="rad"><option value="200">200 公尺</option><option value="500" selected>500 公尺</option><option value="1000">1 公里</option><option value="2000">2 公里</option></select>
+        </label>
+      </div>
+      <div class="note">若瀏覽器不允許定位（例如在預覽視窗裡），可以直接點地圖任一處，假裝自己走到那裡，一樣會跳出提醒。</div>
+      <div class="near" id="near"></div>
+    </section>
+  </div>
+</main>
+
+<section class="band">
+  <h2 style="font-size:32px;margin-bottom:14px">所有地點</h2>
+  <div class="ctrl" style="margin-bottom:14px">
+    <select id="era" aria-label="依時代篩選"><option value="">全部時代</option><option>清代</option><option>日治時期</option><option>戰後</option></select>
+    <span class="status" id="count"></span>
+  </div>
+  <div class="list" id="list"></div>
+</section>
+
+<footer>
+  地點座標取自維基百科或依地址估計（標示「約略位置」者），僅供提醒用，實際位置請以現場為準。內容整理自文末各則出處，若發現錯誤歡迎回報。
+</footer>
+<div id="toast" role="status"></div>
+
+<script>
+{
+const S=[
+{id:"lee",n:"李騰芳古宅",d:"大溪區",e:"清代",y:"1859",lat:24.890722,lon:121.295167,
+ t:"大溪月眉的李家大宅，約建於 1859 年。主人李騰芳是清代舉人，宅邸已列為古蹟，2004 年起開放參觀。",
+ s:[["Wikipedia：Lee Teng-fan's Ancient Residence","https://en.wikipedia.org/wiki/Lee_Teng-fan%27s_Ancient_Residence"]]},
+{id:"daxib",n:"大溪橋",d:"大溪區",e:"日治時期",y:"1934",lat:24.884889,lon:121.283417,
+ t:"1934 年最早建成的是竹木構造的便橋，日治時期改建為長 280 公尺的吊橋，連接大溪老街和對岸。之後颱風損毀多次重建，2001 年整修成今天約 330 公尺的樣貌。",
+ s:[["Wikipedia：Daxi Bridge","https://en.wikipedia.org/wiki/Daxi_Bridge"]]},
+{id:"cihu",n:"慈湖陵寢",d:"大溪區",e:"戰後",y:"1975",lat:24.8435,lon:121.2905,ap:1,
+ t:"1962 年蔣中正把這片湖改名「慈湖」，1964 年在此興建防空設施與辦公室，作為「國光計畫」的秘密指揮所。1975 年 4 月 5 日蔣中正過世後，遺體暫厝於此，至今未正式下葬。",
+ s:[["Wikipedia：Cihu Mausoleum","https://en.wikipedia.org/wiki/Cihu_Mausoleum"]]},
+{id:"shimen",n:"石門水庫",d:"大溪區、龍潭區",e:"戰後",y:"1964",lat:24.81056,lon:121.24417,
+ t:"1955 年 7 月動工，花了約九年，1964 年 6 月 14 日完工啟用。水庫提供桃園農田灌溉、台北盆地防洪、發電，以及北台灣三百多萬人的用水。",
+ s:[["Wikipedia：Shihmen Dam","https://en.wikipedia.org/wiki/Shihmen_Dam"]]},
+{id:"stj",n:"龍潭聖蹟亭",d:"龍潭區",e:"清代",y:"1875",lat:24.866506,lon:121.207744,
+ t:"1875 年建造、1925 年重建的敬字亭。從前的人相信寫了字的紙不能隨便丟，要拿到這裡焚燒以表敬意，龍潭至今仍有「送聖蹟」的祭典。現為市定古蹟。",
+ s:[["Spectral Codex：龍潭聖蹟亭","https://spectralcodex.com/longtan-ritual-paper-incinerator/"],["微笑台灣：敬字惜紙，龍潭送聖蹟","https://smiletaiwan.cw.com.tw/article/746"]]},
+{id:"zl",n:"中壢事件",d:"中壢區",e:"戰後",y:"1977",lat:24.954089,lon:121.22225,
+ t:"1977 年 11 月 19 日桃園縣長選舉當天，民眾懷疑投票所作票，聚集在中壢警察分局前抗議，當晚分局遭到焚毀，兩名青年中槍身亡。這是 1940 年代後台灣第一次大規模群眾抗議，許信良最後當選縣長。",
+ s:[["Wikipedia：Zhongli incident","https://en.wikipedia.org/wiki/Zhongli_incident"],["報導者：中壢事件 40 年","https://twreporter.org/a/zhongli-incident-40-years-english"]]},
+{id:"anping",n:"安平鎮之役（乙未保台紀念公園）",d:"平鎮區",e:"清代",y:"1895",lat:24.909,lon:121.214,ap:1,
+ t:"1895 年日軍接收台灣，6 月從台北南下新竹時，在平鎮、湖口、楊梅一帶遭到義軍激烈抵抗，平鎮義勇首領胡嘉猷是其中一位領袖。2021 年 11 月在平鎮開放乙未保台紀念公園，地下有乙未記憶展示空間。",
+ s:[["Taipei Times：Taiwan in Time, June 16 to 22","https://www.taipeitimes.com/News/feat/archives/2025/06/15/2003838632"],["桃園市客家事務局：乙未保台紀念公園","https://www.hakka.tycg.gov.tw/cp.aspx?n=15947"]]},
+{id:"shrine",n:"桃園忠烈祠（原桃園神社）",d:"桃園區",e:"日治時期",y:"1938",lat:25.006278,lon:121.325278,
+ t:"1938 年日本人建造的桃園神社，戰後改為忠烈祠，1950 年起稱桃園縣忠烈祠，正殿供奉鄭成功像。",
+ s:[["Wikipedia：Taoyuan Martyrs' Shrine","https://en.wikipedia.org/wiki/Taoyuan_Martyrs%27_Shrine"]]},
+{id:"jingfu",n:"景福宮與大廟口派出所",d:"桃園區",e:"清代",y:"1745",lat:24.9934,lon:121.3133,ap:1,
+ t:"在地人稱「大廟」，主祀開漳聖王，相傳創建於清乾隆十年（1745），漳州移民圍繞廟宇聚居，桃園街就從這裡發展起來。旁邊的大廟口派出所是日治時期建築，二樓曾是保甲聯合事務所，2017 年登錄為歷史建築。",
+ s:[["公視新聞：景福宮旁保存日治派出所","https://news.pts.org.tw/article/428822"],["鏡週刊：景福宮 1745 年創建","https://www.mirrormedia.mg/story/20261027food001"]]},
+{id:"fj",n:"新屋范姜祖堂",d:"新屋區",e:"清代",y:"1854",lat:24.9728,lon:121.105,ap:1,
+ t:"范文質為感念繼父姜同英，讓五個兒子改複姓「范姜」。范姜五兄弟從廣東來台開墾新屋、楊梅、觀音一帶，祖堂建於 1854 年，是北台灣規模完整的家族祠堂，新屋也是全台唯一「范姜」姓聚居地。",
+ s:[["微笑台灣：當新屋成古宅","https://smiletaiwan.cw.com.tw/article/768"]]},
+{id:"bsj",n:"白沙岬燈塔",d:"觀音區",e:"日治時期",y:"1901",lat:25.041333,lon:121.076222,
+ t:"日治時期台灣第三座燈塔，1901 年設立，原高 38 公尺。二戰時上半部被炸毀，戰後修復為 27.7 公尺，2013 年開放遊客參觀。",
+ s:[["Wikipedia：Baishajia Lighthouse","https://en.wikipedia.org/wiki/Baishajia_Lighthouse"]]},
+{id:"ci676",n:"華航 676 號班機空難",d:"大園區",e:"戰後",y:"1998",lat:25.089512,lon:121.228268,
+ t:"1998 年 2 月 16 日晚間，從峇里島返台的華航 676 號班機在中正機場（今桃園機場）重飛失敗，墜毀在機場旁大園的民宅區，共 202 人罹難，其中 6 人是地面居民。",
+ s:[["DBpedia：China Airlines Flight 676","https://dbpedia.org/page/China_Airlines_Flight_676"],["Aviation Safety Network","https://aviation-safety.net/wikibase/324023"]]},
+{id:"rca",n:"RCA 桃園廠污染事件",d:"桃園區",e:"戰後",y:"1970",lat:24.985,lon:121.3,ap:1,
+ t:"美商 RCA 於 1970 年在桃園設廠生產電視零件，使用三氯乙烯等致癌溶劑並傾倒廢料，污染土壤與地下水。超過 1,300 名前員工罹癌，2018 年最高法院判決 RCA 須賠償 262 名員工與家屬約新台幣 5.6 億元。",
+ s:[["Taipei Times：RCA 判決","https://www.taipeitimes.com/News/taiwan/archives/2018/08/17/2003698671"],["環境資訊中心：RCA 案","https://e-info.org.tw/node/108432"]]}
+];
+const $=q=>document.querySelector(q),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let me=null,sel=null,watch=null,notified=new Set(),visited=new Set(store.get("tyh-visited",[]));
+const rad=()=>+$("#rad").value;
+$("#rad").value=store.get("tyh-rad","500");
+function dist(a,b,c,d){const R=6371e3,r=Math.PI/180,x=(c-a)*r,y=(d-b)*r,h=Math.sin(x/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+const fmt=m=>m<1000?Math.round(m)+" 公尺":(m/1000).toFixed(1)+" 公里";
+const B={la0:24.79,la1:25.11,lo0:121.04,lo1:121.36},K=Math.cos(24.95*Math.PI/180);
+let P;
+function proj(W,H){const sw=(B.lo1-B.lo0)*K,sh=B.la1-B.la0,s=Math.min((W-40)/sw,(H-40)/sh),ox=(W-sw*s)/2,oy=(H-sh*s)/2;
+ return{x:lo=>ox+(lo-B.lo0)*K*s,y:la=>oy+(B.la1-la)*s,lo:x=>B.lo0+(x-ox)/s/K,la:y=>B.la1-(y-oy)/s,m:s/111320}}
+const svg=$("#map"),fig=$("#fig");
+function draw(){const W=fig.clientWidth,H=fig.clientHeight;P=proj(W,H);let g="";
+ for(let la=24.8;la<=25.1;la+=.05)g+=`<line x1="0" x2="${W}" y1="${P.y(la)}" y2="${P.y(la)}" stroke="var(--line)"/>`;
+ for(let lo=121.05;lo<=121.35;lo+=.05)g+=`<line y1="0" y2="${H}" x1="${P.x(lo)}" x2="${P.x(lo)}" stroke="var(--line)"/>`;
+ g+=`<text x="14" y="26" fill="var(--mut)" font-size="13">台灣海峽方向 ↖</text><text x="${W-14}" y="${H-14}" text-anchor="end" fill="var(--mut)" font-size="13">↘ 往新竹、復興山區</text>`;
+ const r=rad()*P.m;
+ for(const p of S){const x=P.x(p.lon),y=P.y(p.lat),on=sel===p.id,v=visited.has(p.id);
+  g+=`<circle cx="${x}" cy="${y}" r="${Math.max(r,6)}" fill="var(--sky)" fill-opacity=".08" stroke="var(--sky)" stroke-opacity=".35"/>`;
+  g+=`<g data-id="${p.id}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="${on?11:8}" fill="${v?"var(--brick)":"var(--card)"}" stroke="var(--brick)" stroke-width="3"/>`;
+  if(W>520||on)g+=`<text x="${x+13}" y="${y+5}" font-size="${on?15:13}" font-weight="${on?700:400}" fill="var(--ink)" paint-order="stroke" stroke="var(--map)" stroke-width="4">${esc(p.n.replace(/（.*）/,""))}</text>`;
+  g+="</g>"}
+ if(me){const x=P.x(me.lon),y=P.y(me.lat);g+=`<circle cx="${x}" cy="${y}" r="16" fill="var(--sky)" opacity=".25"/><circle cx="${x}" cy="${y}" r="7" fill="var(--sky)" stroke="#fff" stroke-width="2"/><text x="${x}" y="${y-14}" text-anchor="middle" font-size="13" font-weight="700" fill="var(--sky)" paint-order="stroke" stroke="var(--map)" stroke-width="4">你在這裡</text>`}
+ svg.innerHTML=g}
+const ro=new ResizeObserver(draw);ro.observe(fig);
+function srcHtml(p){return `<div class="src">出處：${p.s.map(s=>`<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join("、")}</div>`}
+function gmap(p){return `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lon}`}
+function nearHtml(){let p=sel?S.find(x=>x.id===sel):null,label="你選的地點";
+ if(!p&&me){p=[...S].sort((a,b)=>dist(me.lat,me.lon,a.lat,a.lon)-dist(me.lat,me.lon,b.lat,b.lon))[0];label="離你最近"}
+ if(!p){$("#near").innerHTML=`<p class="note">點地圖上的紅圈或下面的卡片，就能看到那裡的故事。</p>`;return}
+ const d=me?`<span class="dist">距離 ${fmt(dist(me.lat,me.lon,p.lat,p.lon))}</span>`:"";
+ $("#near").innerHTML=`<div class="status">${label} ${d}</div><h2>${esc(p.n)}</h2><div><span class="yr">${esc(p.y)}</span> · ${esc(p.d)} · ${esc(p.e)}${visited.has(p.id)?' <span class="got">已走訪</span>':""}</div><p style="margin:.2em 0">${esc(p.t)}</p>${srcHtml(p)}<div class="ctrl"><a href="${gmap(p)}" target="_blank" rel="noopener" style="color:var(--sky)">在 Google 地圖開啟</a>${p.ap?'<span class="note">（約略位置）</span>':""}</div>`}
+function listHtml(){const e=$("#era").value;let a=S.filter(p=>!e||p.e===e);
+ if(me)a=[...a].sort((x,y)=>dist(me.lat,me.lon,x.lat,x.lon)-dist(me.lat,me.lon,y.lat,y.lon));
+ $("#count").textContent=`${a.length} 個地點，已走訪 ${visited.size} 個`;
+ $("#list").innerHTML=a.map(p=>`<button class="stamp${sel===p.id?" on":""}" data-id="${p.id}"><div class="meta"><span>${esc(p.y)}</span><span>${esc(p.d)}</span><span>${esc(p.e)}</span>${me?`<span class="dist">${fmt(dist(me.lat,me.lon,p.lat,p.lon))}</span>`:""}</div><h3>${esc(p.n)}</h3>${visited.has(p.id)?'<span class="got" style="align-self:flex-start">已走訪</span>':""}<span style="font-size:15px;color:var(--mut)">${esc(p.t.slice(0,54))}…</span></button>`).join("")}
+function render(){draw();nearHtml();listHtml()}
+function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove("show"),7000)}
+function check(){if(!me)return;for(const p of S){const d=dist(me.lat,me.lon,p.lat,p.lon);
+ if(d<=rad()){if(!notified.has(p.id)){notified.add(p.id);visited.add(p.id);store.set("tyh-visited",[...visited]);sel=p.id;
+   const msg=`你在${p.n}附近（${fmt(d)}）：${p.y} 年，${p.t.slice(0,40)}…`;toast(msg);
+   try{if(window.Notification&&Notification.permission==="granted")new Notification(`附近的歷史：${p.n}`,{body:`${p.y}｜${p.t.slice(0,80)}…`,tag:p.id})}catch(e){}
+   try{navigator.vibrate&&navigator.vibrate([120,60,120])}catch(e){}}}
+ else if(d>rad()*1.5)notified.delete(p.id)}}
+function setMe(lat,lon,how){me={lat,lon};$("#status").innerHTML=`<b>${how}</b> · ${lat.toFixed(4)}, ${lon.toFixed(4)}`;check();render()}
+$("#go").addEventListener("click",async()=>{
+ try{if(window.Notification&&Notification.permission==="default")await Notification.requestPermission()}catch(e){}
+ if(!navigator.geolocation){$("#status").textContent="這個瀏覽器不支援定位，請點地圖模擬位置。";return}
+ $("#status").textContent="正在取得位置…";
+ if(watch!==null)navigator.geolocation.clearWatch(watch);
+ watch=navigator.geolocation.watchPosition(p=>setMe(p.coords.latitude,p.coords.longitude,"即時定位中"),
+  e=>{$("#status").textContent="無法取得定位（"+(e.code===1?"權限被拒或預覽視窗不允許":"訊號問題")+"）。可以點地圖模擬位置。"},{enableHighAccuracy:true,maximumAge:15000,timeout:20000});
+ $("#go").textContent="定位中";});
+fig.addEventListener("click",ev=>{const g=ev.target.closest("[data-id]");if(g){sel=g.dataset.id;render();return}
+ const r=fig.getBoundingClientRect();setMe(P.la(ev.clientY-r.top),P.lo(ev.clientX-r.left),"模擬位置")});
+$("#list").addEventListener("click",ev=>{const b=ev.target.closest("[data-id]");if(!b)return;sel=b.dataset.id;render();fig.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"start"})});
+$("#rad").addEventListener("change",()=>{store.set("tyh-rad",$("#rad").value);notified.clear();check();render()});
+$("#era").addEventListener("change",listHtml);
+render();
+}
+</script>
+</body>
+</html>
