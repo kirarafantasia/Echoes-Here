@@ -1,0 +1,20 @@
+[
+{"i":"en15039","n":"Iona","lat":56.33,"lon":-6.41,"c":"史","q":"Q610","d":"Island off the west coast of Scotland","k":["island"]},
+{"i":"en158049","n":"Staffa","lat":56.43611,"lon":-6.34028,"c":"史","q":"Q250117","d":"Island of the Inner Hebrides in Argyll and Bute, Scotland","k":["island"]},
+{"i":"en522284","n":"Treshnish Isles","lat":56.497,"lon":-6.418,"c":"史","q":"Q1329507","d":"Archipelago in the Inner Hebrides, Scotland","k":["archipelago"]},
+{"i":"en641900","n":"Bay at the Back of the Ocean","lat":56.3261,"lon":-6.432,"c":"史","q":"Q3633025","d":"Bay on Iona, Argyll and Bute, Scotland","k":["bay"]},
+{"i":"en663609","n":"Gometra","lat":56.49111,"lon":-6.28694,"c":"史","q":"Q2746323","d":"Island in the Inner Hebrides of Scotland","k":["island","mountain"]},
+{"i":"en677054","n":"Fingal's Cave","lat":56.43389,"lon":-6.33611,"c":"史","q":"Q403134","d":"Sea cave in Scotland","k":["sea cave","show cave"]},
+{"i":"en924514","n":"Erraid","lat":56.29306,"lon":-6.36667,"c":"史","q":"Q3057404","d":"Tidal island to the west of Mull in the Inner Hebrides of Scotland","k":["intentional community","tidal island"]},
+{"i":"en1308993","n":"Kintra","lat":56.343,"lon":-6.349,"c":"史","q":"Q6414403","d":"Settlement on the Isle of Mull, Scotland","k":["village"]},
+{"i":"en1309062","n":"Fionnphort","lat":56.325,"lon":-6.365,"c":"史","q":"Q3776813","d":"Village in Scotland","k":["village"]},
+{"i":"en2314489","n":"Little Colonsay","lat":56.44737,"lon":-6.26122,"c":"史","q":"Q2746317","d":"Uninhabited island west of the island of the Isle of Mull in Scotland","k":["island"]},
+{"i":"en5536600","n":"Lunga, Treshnish Isles","lat":56.49083,"lon":-6.42167,"c":"史","q":"Q3058378","d":"Island in Scotland","k":["island"]},
+{"i":"en8430158","n":"Knocknafenaig","lat":56.29778,"lon":-6.255,"c":"史","q":"Q6422897","d":"Human settlement in Scotland","k":["former settlement"]},
+{"i":"en10795916","n":"Bac Mòr","lat":56.46028,"lon":-6.47528,"c":"史","q":"Q35378","d":"Island in Argyll and Bute, Scotland","k":["island"]},
+{"i":"en10815109","n":"Bac Beag","lat":56.451,"lon":-6.483,"c":"史","q":"Q35370","d":"Island in the Inner Hebrides, Scotland","k":["island"]},
+{"i":"en12789636","n":"Aridhglas","lat":56.32,"lon":-6.35,"c":"史","q":"Q4790323","d":"Hamlet near Fionnphort on Isle of Mull, Scotland","k":["village"]},
+{"i":"en21825961","n":"Camas Tuath","lat":56.33861,"lon":-6.28778,"c":"史","q":"Q3776721","d":"Inlet bay in Ross of Mull","k":["bay"]},
+{"i":"en23493385","n":"Bishop's House, Iona","lat":56.3325,"lon":-6.39139,"c":"史","q":"Q4917421","k":["house"]},
+{"i":"en49091674","n":"Suidhe","lat":56.31676,"lon":-6.25328,"c":"史","q":"Q24993541","d":"Human settlement in Scotland","k":["former settlement"]}
+]

@@ -1,0 +1,20 @@
+[
+{"i":"en338824","n":"Rannoch Moor","lat":56.65411,"lon":-4.59373,"c":"史","q":"Q1773123","d":"Boggy moorland and protected area in northern Scotland","k":["territory"]},
+{"i":"en1947500","n":"Loch Lyon","lat":56.5408,"lon":-4.568,"c":"史","q":"Q3257705","d":"Freshwater loch, reservoir in Glen Lyon, Perth","k":["lake","reservoir"]},
+{"i":"en3042038","n":"Leum Uilleim","lat":56.73855,"lon":-4.7319,"c":"史","q":"Q3397076","k":["mountain"]},
+{"i":"en3062610","n":"Meall Buidhe (Corbett)","lat":56.56958,"lon":-4.5634,"c":"史","q":"Q6803526","k":["mountain"]},
+{"i":"en6372029","n":"Beinn Dorain","lat":56.50237,"lon":-4.72301,"c":"史","q":"Q3500856","d":"Mountain in the Bridge of Orchy hills of Argyll and Bute, Scotland","k":["mountain"]},
+{"i":"en7551115","n":"Beinn an Dòthaidh","lat":56.5295,"lon":-4.7152,"c":"史","q":"Q4881355","d":"Mountain in the Bridge of Orchy hills of Argyll and Bute, Scotland","k":["mountain"]},
+{"i":"en11711440","n":"Beinn Achaladair","lat":56.55189,"lon":-4.69453,"c":"史","q":"Q3397457","d":"Mountain in Scotland","k":["mountain"]},
+{"i":"en17691205","n":"Beinn a' Chreachain","lat":56.56008,"lon":-4.64756,"c":"史","q":"Q4881349","d":"Scottish mountain, with a conical top, to the north-west of Loch Lyon","k":["mountain"]},
+{"i":"en17691363","n":"Beinn Heasgarnich","lat":56.5102,"lon":-4.57914,"c":"史","q":"Q3404889","d":"Scottish mountain","k":["mountain"]},
+{"i":"en30469683","n":"Beinn Mhanach","lat":56.53333,"lon":-4.63333,"c":"史","q":"Q4881335","d":"Mountain on the northern side of Loch Lyon in the west highlands of Scotland","k":["mountain"]},
+{"i":"en43020039","n":"Corrour Old Lodge","lat":56.7475,"lon":-4.605,"c":"史"},
+{"i":"en54053075","n":"Gorton railway station (Scotland)","lat":56.59564,"lon":-4.61738,"c":"史","q":"Q30608385","y":1894,"d":"Closed railway station in Argyll and Bute, Scotland","k":["railway station"]},
+{"i":"en57467638","n":"The Heart Stone","lat":56.6865,"lon":-4.5378,"c":"史","q":"Q54869852","d":"Human settlement in Scotland","k":["glacial erratic"]},
+{"i":"en57597024","n":"Loch Laidon","lat":56.655,"lon":-4.6418,"c":"史","q":"Q1571461","d":"Freshwater loch","k":["lake"]},
+{"i":"en57770316","n":"Lochan Sròn Smeur","lat":56.7117,"lon":-4.5361,"c":"史","q":"Q17609635","d":"Freshwater loch","k":["lake"]},
+{"i":"en57772072","n":"Loch Eigheach","lat":56.6797,"lon":-4.5325,"c":"史","q":"Q1867221","d":"Freshwater loch","k":["lake"]},
+{"i":"en60119435","n":"The Soldiers' Trenches, Moor of Rannoch","lat":56.634,"lon":-4.574,"c":"史","q":"Q65079561","d":"Drainage ditches in Scotland","k":["group"]},
+{"i":"en60988931","n":"Stob na Cruaiche","lat":56.677,"lon":-4.672,"c":"史","q":"Q20598838","k":["mountain"]}
+]
