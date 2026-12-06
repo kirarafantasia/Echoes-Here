@@ -63,7 +63,9 @@ def geo_box(wiki, s, w, n, e, pages, depth=0):
                 busy += 1
                 if busy > 10: raise RuntimeError(j["error"])
                 print("  busy", code, busy, file=sys.stderr); time.sleep(10 * busy); continue
-            if j["error"].get("code") == "toobig" and depth < 12:   # 有些維基的面積上限比較小：切四等分再查
+            if j["error"].get("code") == "toobig" and depth >= 4:   # 切到很小還說太大：記下來跳過，不要讓整次更新失敗
+                print("  skip toobig", wiki, base["ggsbbox"], file=sys.stderr); return
+            if j["error"].get("code") == "toobig":   # 有些維基的面積上限比較小：切四等分再查
                 mla, mlo = (s + n) / 2, (w + e) / 2
                 for bs, bw, bn, be in ((s, w, mla, mlo), (s, mlo, mla, e), (mla, w, n, mlo), (mla, mlo, n, e)):
                     geo_box(wiki, bs, bw, bn, be, pages, depth + 1)
