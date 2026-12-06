@@ -58,6 +58,11 @@ def geo_box(wiki, s, w, n, e, pages, depth=0):
         j = get(f"https://{wiki}.wikipedia.org/w/api.php?" + urllib.parse.urlencode({**base, **cont}))
         if "error" in j:
             if j["error"].get("code") == "maxlag": time.sleep(5); continue
+            if j["error"].get("code") == "toobig" and depth < 12:   # 有些維基的面積上限比較小：切四等分再查
+                mla, mlo = (s + n) / 2, (w + e) / 2
+                for bs, bw, bn, be in ((s, w, mla, mlo), (s, mlo, mla, e), (mla, w, n, mlo), (mla, mlo, n, e)):
+                    geo_box(wiki, bs, bw, bn, be, pages, depth + 1)
+                return
             raise RuntimeError(j["error"])
         for p in j.get("query", {}).get("pages", []):
             g = got.setdefault(p["pageid"], {})
