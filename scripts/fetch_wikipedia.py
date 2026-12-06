@@ -13,13 +13,28 @@ OUT = "data/wp"
 
 REGIONS = {
     # 範圍刻意抓寬一點，再用 Wikidata 的國家（P17）把鄰國條目濾掉
-    "tw": {"wiki": "zh", "country": "Q865", "lang": ["zh-tw", "zh-hant", "zh", "en"],
+    # label：用中文（繁體優先）標籤當名稱，沒有才用條目標題
+    "tw": {"wiki": "zh", "country": "Q865", "label": True, "lang": ["zh-tw", "zh-hant", "zh", "en"],
            "boxes": [(21.85, 119.25, 25.35, 122.05),   # 台灣本島、澎湖、綠島、蘭嶼
                      (24.35, 118.10, 24.55, 118.50),   # 金門
                      (25.90, 119.85, 26.40, 120.55),   # 馬祖
                      (20.65, 116.65, 20.75, 116.80)]}, # 東沙
     "uk": {"wiki": "en", "country": "Q145", "lang": ["en"],
            "boxes": [(49.85, -8.70, 60.90, 1.80)]},
+    "jp": {"wiki": "ja", "country": "Q17", "label": True, "lang": ["zh-tw", "zh-hant", "zh", "ja"],
+           "boxes": [(41.30, 139.30, 45.60, 145.90),   # 北海道
+                     (37.70, 139.40, 41.60, 142.20),   # 東北
+                     (34.40, 135.00, 37.90, 141.00),   # 關東、中部、近畿東部
+                     (32.70, 131.00, 35.80, 135.50),   # 中國、四國、近畿西部
+                     (31.00, 129.10, 34.80, 132.10),   # 九州、壹岐、對馬
+                     (30.20, 129.50, 31.00, 131.10),   # 種子島、屋久島、甑島
+                     (33.00, 139.10, 34.50, 140.00),   # 伊豆諸島
+                     (26.00, 126.60, 28.60, 130.10),   # 沖繩、奄美
+                     (24.00, 122.90, 25.00, 125.50),   # 先島諸島
+                     (26.50, 142.00, 27.80, 142.30)]}, # 小笠原
+    "kr": {"wiki": "ko", "country": "Q884", "label": True, "lang": ["zh-tw", "zh-hant", "zh", "ko"],
+           "boxes": [(33.10, 124.60, 38.70, 130.00),   # 本土與濟州
+                     (37.20, 130.70, 37.60, 132.00)]}, # 鬱陵島一帶
 }
 
 def get(url, data=None, tries=6, accept="application/json"):
@@ -153,7 +168,7 @@ def main(regs):
             y = next((i["y"][k] for k in ("pt", "st", "inc", "op") if k in i["y"]), None)
             en = [tl.get(t, ("", ""))[0] for t in i["ty"]]
             ev = any(EVENT.search(t) for t in en) and not any(SKIP.search(t) for t in en)
-            x = {"i": f"{wiki}{pid}", "n": i["l"] if reg == "tw" and i["l"] else p["t"], "lat": p["lat"], "lon": p["lon"],
+            x = {"i": f"{wiki}{pid}", "n": i["l"] if cfg.get("label") and i["l"] else p["t"], "lat": p["lat"], "lon": p["lon"],
                  "c": "聞" if ev and (y or 0) >= 1900 else "史"}
             if x["n"] != p["t"]: x["t"] = p["t"]
             if p["q"]: x["q"] = p["q"]
