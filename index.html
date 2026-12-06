@@ -63,14 +63,14 @@ footer{padding:24px max(5vw,16px) 40px;color:var(--mut);font-size:14px;max-width
 <body>
 <header>
   <h1>Echoes Here｜此地回聲</h1>
-  <p>走到古蹟或過去新聞事件的現場附近時，手機會提醒你這裡曾經發生過什麼事。歷史和新聞事件可以分開選要不要推播。目前有台灣和英國：<span id="tot"></span>。精選地點附上整理過的故事，其他地點來自維基數據（Wikidata）與維基百科上所有帶座標的條目，每則都附出處。</p>
+  <p>走到古蹟或過去新聞事件的現場附近時，手機會提醒你這裡曾經發生過什麼事。歷史和新聞事件可以分開選要不要推播。目前有中華民國和英國：<span id="tot"></span>。精選地點附上整理過的故事，其他地點來自維基數據（Wikidata）與維基百科上所有帶座標的條目，每則都附出處。</p>
 </header>
 
 <main class="band">
   <div class="top">
     <div><div class="fig" id="fig" aria-label="歷史地點地圖，點一下可以把自己的位置放在那裡試試看"><div id="lmap"></div><svg id="map"></svg></div><div class="mapnote" id="mapnote"></div><div class="mapnote" id="wstat"></div></div>
     <section class="panel" aria-live="polite">
-      <label>地區 <select id="reg"><option value="tw">台灣</option><option value="uk">英國</option></select></label>
+      <label>地區 <select id="reg"><option value="tw">中華民國</option><option value="uk">英國</option></select></label>
       <div class="status" id="status">還沒開始定位。</div>
       <div class="ctrl">
         <button class="pri" id="go">開始定位與通知</button>
@@ -104,7 +104,7 @@ footer{padding:24px max(5vw,16px) 40px;color:var(--mut);font-size:14px;max-width
 </section>
 
 <footer>
-  地點座標取自維基百科或依地址估計（標示「約略位置」者），僅供提醒用，實際位置請以現場為準。維基資料每週從 Wikidata 自動更新（台灣與英國的文化資產，以及有座標的歷史與新聞事件）；維基百科條目每週從中文維基（台灣）與英文維基（英國）所有帶座標的條目更新，並用 Wikidata 補上年份，摘要來自維基百科，依 CC BY-SA 授權。地圖底圖 © OpenStreetMap 貢獻者。內容整理自文末各則出處，若發現錯誤歡迎回報。
+  地點座標取自維基百科或依地址估計（標示「約略位置」者），僅供提醒用，實際位置請以現場為準。維基資料每週從 Wikidata 自動更新（中華民國與英國的文化資產，以及有座標的歷史與新聞事件）；維基百科條目每週從中文維基（中華民國）與英文維基（英國）所有帶座標的條目更新，並用 Wikidata 補上年份，摘要來自維基百科，依 CC BY-SA 授權。地圖底圖 © OpenStreetMap 貢獻者。內容整理自文末各則出處，若發現錯誤歡迎回報。
 </footer>
 <div id="toast" role="status"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -280,7 +280,7 @@ async function loadReg(r){if(loaded[r]!==undefined)return;loaded[r]=null;$("#wst
  wstat();eras();buildW();check();render()}
 function wstat(){const n=loaded[reg];$("#wstat").textContent=n===null?"正在載入維基資料…":n?`另外載入維基資料 ${n.toLocaleString()} 筆，地圖放大後會分開顯示。`:n===0?"維基資料載不到（在預覽視窗或離線時會這樣），先顯示精選地點。":"";
  const W=WP[reg];if(W&&W.idx&&$("#useP").checked)$("#wstat").textContent+=` 維基百科條目共 ${W.idx.total.toLocaleString()} 筆，地圖放大到城鎮或開始定位後，才載入附近的（目前 ${W.n.toLocaleString()} 筆）。`;
- const c=r=>S.filter(p=>p.r===r&&!p.wp).length+(WP[r]&&WP[r].idx?WP[r].idx.total:0);$("#tot").textContent=`台灣 ${c("tw").toLocaleString()} 個、英國 ${c("uk").toLocaleString()} 個地點`}
+ const c=r=>S.filter(p=>p.r===r&&!p.wp).length+(WP[r]&&WP[r].idx?WP[r].idx.total:0);$("#tot").textContent=`中華民國 ${c("tw").toLocaleString()} 個、英國 ${c("uk").toLocaleString()} 個地點`}
 function buildW(){if(!useL||!LM)return;for(const k in WG)LM.removeLayer(WG[k]);
  if(!$("#useW").checked||!loaded[reg])return;
  if(!WG[reg]){const g=window.L.markerClusterGroup?L.markerClusterGroup({chunkedLoading:true,showCoverageOnHover:false,maxClusterRadius:45,disableClusteringAtZoom:16}):L.layerGroup();
