@@ -1,0 +1,15 @@
+[
+{"i":"en1158989","n":"Islay Airport","lat":55.68333,"lon":-6.25972,"c":"史","q":"Q1345758","y":1940,"d":"Airport in Argyll and Bute, Scotland","k":["airport","commercial traffic aerodrome"]},
+{"i":"en2011688","n":"Port Charlotte, Islay","lat":55.739,"lon":-6.378,"c":"史","q":"Q51915","d":"Human settlement in Scotland","k":["village"]},
+{"i":"en2660346","n":"Portnahaven","lat":55.68,"lon":-6.5,"c":"史","q":"Q1002832","d":"Human settlement in Scotland","k":["village"]},
+{"i":"en2660505","n":"The Oa","lat":55.61667,"lon":-6.28333,"c":"史","q":"Q1325866","d":"Peninsula in the southwest of Islay, Argyll and Bute, Scotland","k":["nature reserve","peninsula"]},
+{"i":"en3037183","n":"A847 road","lat":55.74677,"lon":-6.37357,"c":"史","q":"Q4649642","d":"Road in Scotland","k":["A road"]},
+{"i":"en3037315","n":"Easter Ellister","lat":55.69305,"lon":-6.45574,"c":"史","q":"Q5329881","d":"Village on Islay, Argyll and Bute, Scotland","k":["village"]},
+{"i":"en13779819","n":"Port Charlotte distillery","lat":55.73972,"lon":-6.37833,"c":"史","q":"Q51918","y":1829,"d":"Scotch whisky distillery on Islay, Scotland","k":["whisky distillery"]},
+{"i":"en22871248","n":"Machrie golf course","lat":55.662,"lon":-6.256,"c":"史","q":"Q6723853","d":"Golf course in Argyll and Bute, Scotland","k":["golf course"]},
+{"i":"en24567249","n":"Nerabus","lat":55.709,"lon":-6.419,"c":"史","q":"Q6995868","d":"Hamlet on the Isle of Islay, Scotland","k":["village"]},
+{"i":"en28843933","n":"Eas Mòr, lower","lat":55.60946,"lon":-6.32864,"c":"史","q":"Q5327412","k":["waterfall"]},
+{"i":"en28843936","n":"Eas Mòr, upper","lat":55.6075,"lon":-6.30777,"c":"史","q":"Q13157282","k":["waterfall"]},
+{"i":"en30056920","n":"River Laggan","lat":55.71361,"lon":-6.31194,"c":"史","q":"Q1800359","d":"River on Islay, Argyll and Bute, Scotland","k":["river"]},
+{"i":"en60164548","n":"Eilean na Muice Duibhe","lat":55.72222,"lon":-6.25556,"c":"史","q":"Q65080857","d":"Protected wetland in Islay, western Scotland","k":["bog"]}
+]

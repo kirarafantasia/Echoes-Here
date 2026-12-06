@@ -83,6 +83,8 @@ def finish(items):
 REGIONS = {
     "tw": {"country": "Q865", "wiki": "zh", "boxes": [((118, 21), (123, 27))]},
     "uk": {"country": "Q145", "wiki": "en", "boxes": [((-9, la), (2.5, la + 1)) for la in range(49, 61)]},
+    "jp": {"country": "Q17", "wiki": "ja", "boxes": [((122, la), (154, la + 1)) for la in range(20, 46)]},
+    "kr": {"country": "Q884", "wiki": "ko", "boxes": [((124, 33), (132, 35.5)), ((124, 35.5), (132, 39))]},
 }
 import os; os.makedirs("data", exist_ok=True)
 summary = {}
