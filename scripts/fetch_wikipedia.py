@@ -53,11 +53,16 @@ def geo_box(wiki, s, w, n, e, pages, depth=0):
             "ggsbbox": f"{n}|{w}|{s}|{e}", "ggslimit": "500", "ggsnamespace": "0",
             "prop": "coordinates|pageprops|description", "coprimary": "primary", "colimit": "max",
             "ppprop": "wikibase_item|disambiguation", "maxlag": "5"}
-    got, cont = {}, {}
+    got, cont, busy = {}, {}, 0
     while True:
+        time.sleep(0.1)   # 對維基百科客氣一點，也減少 429
         j = get(f"https://{wiki}.wikipedia.org/w/api.php?" + urllib.parse.urlencode({**base, **cont}))
         if "error" in j:
-            if j["error"].get("code") == "maxlag": time.sleep(5); continue
+            code = j["error"].get("code", "")
+            if code == "maxlag" or "busy" in code or code in ("ratelimited", "internal_api_error_DBQueryError"):
+                busy += 1
+                if busy > 10: raise RuntimeError(j["error"])
+                print("  busy", code, busy, file=sys.stderr); time.sleep(10 * busy); continue
             if j["error"].get("code") == "toobig" and depth < 12:   # 有些維基的面積上限比較小：切四等分再查
                 mla, mlo = (s + n) / 2, (w + e) / 2
                 for bs, bw, bn, be in ((s, w, mla, mlo), (s, mlo, mla, e), (mla, w, n, mlo), (mla, mlo, n, e)):
