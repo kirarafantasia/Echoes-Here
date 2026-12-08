@@ -283,7 +283,7 @@ async function loadReg(r){if(loaded[r]!==undefined)return;loaded[r]=null;$("#wst
  wstat();eras();buildW();check();render()}
 function wstat(){const n=loaded[reg];$("#wstat").textContent=n===null?"正在載入維基資料…":n?`另外載入維基資料 ${n.toLocaleString()} 筆，地圖放大後會分開顯示。`:n===0?"維基資料載不到（在預覽視窗或離線時會這樣），先顯示精選地點。":"";
  const W=WP[reg];if(W&&W.idx&&$("#useP").checked)$("#wstat").textContent+=` 維基百科條目共 ${W.idx.total.toLocaleString()} 筆，地圖放大到城鎮或開始定位後，才載入附近的（目前 ${W.n.toLocaleString()} 筆）。`;
- const c=r=>S.filter(p=>p.r===r&&!p.wp).length+(WP[r]&&WP[r].idx?WP[r].idx.total:0);$("#tot").textContent=Object.entries(RN).map(([r,n])=>`${n} ${c(r).toLocaleString()} 個`).join("、")+"地點"}
+ const c=r=>S.filter(p=>p.r===r&&!p.wd).length+((SUM.wd[r]||{}).total||0)+((SUM.wp[r]||{}).kept||0);$("#tot").textContent=Object.entries(RN).map(([r,n])=>`${n} ${c(r).toLocaleString()} 個`).join("、")+"地點"}
 function buildW(){if(!useL||!LM)return;for(const k in WG)LM.removeLayer(WG[k]);
  if(!$("#useW").checked||!loaded[reg])return;
  if(!WG[reg]){const g=window.L.markerClusterGroup?L.markerClusterGroup({chunkedLoading:true,showCoverageOnHover:false,maxClusterRadius:45,disableClusteringAtZoom:16}):L.layerGroup();
@@ -292,7 +292,7 @@ function buildW(){if(!useL||!LM)return;for(const k in WG)LM.removeLayer(WG[k]);
   WG[reg]=g}
  LM.addLayer(WG[reg])}
 /* 維基百科條目：資料切成圖塊，只載入地圖看得到的範圍與你身邊的 */
-const WP={};
+const WP={},SUM={wd:{},wp:{}};
 async function loadIdx(r){if(WP[r])return;const W=WP[r]={idx:null,got:new Set(),n:0,g:null};
  try{const res=await fetch(`data/wp/${r}/index.json`,{cache:"no-cache"});if(res.ok)W.idx=await res.json()}catch(e){}
  wstat();needTiles()}
@@ -386,6 +386,7 @@ for(const k of ["pushH","pushN"])$("#"+k).addEventListener("change",e=>store.set
 $("#useP").checked=store.get("eh-useP",true);$("#pushP").checked=store.get("eh-pushP",false);
 $("#useP").addEventListener("change",e=>{store.set("eh-useP",e.target.checked);notified.clear();showWP();needTiles();wstat();eras();render()});
 $("#pushP").addEventListener("change",e=>store.set("eh-pushP",e.target.checked));
+Promise.all([fetch("data/summary.json").then(r=>r.json()).then(j=>SUM.wd=j),fetch("data/wp/summary.json").then(r=>r.json()).then(j=>SUM.wp=j)].map(p=>p.catch(()=>{}))).then(wstat);
 initL();render();loadReg(reg);loadIdx(reg);
 }
 </script>
