@@ -191,5 +191,6 @@
 {"i":"en74370516","n":"Corn Exchange, Stamford","lat":52.6531,"lon":-0.4789,"c":"史","q":"Q30768393","d":"Commercial building in Stamford, Lincolnshire, England","k":["corn exchange","movie theater"]},
 {"i":"en75654713","n":"Norman Cross, Cambridgeshire","lat":52.5038,"lon":-0.2908,"c":"史","q":"Q124024970","d":"Hamlet in Cambridgeshire","k":["hamlet"]},
 {"i":"en76391959","n":"Murder of Bernadette Walker","lat":52.62075,"lon":-0.26974,"c":"史","q":"Q125293526","y":2020,"d":"2020 murder in Peterborough, England","k":["murder"]},
-{"i":"en82399219","n":"Baston Fen","lat":52.74389,"lon":-0.30528,"c":"史","q":"Q138194260","d":"Nature reserve in Lincolnshire, England","k":["nature reserve"]}
+{"i":"en82399219","n":"Baston Fen","lat":52.74389,"lon":-0.30528,"c":"史","q":"Q138194260","d":"Nature reserve in Lincolnshire, England","k":["nature reserve"]},
+{"i":"en84993184","n":"St Kyneburgha's Church, Castor","lat":52.57315,"lon":-0.34185,"c":"史","q":"Q17528616","y":1150,"d":"Church in Castor, Cambridgeshire","k":["church building"]}
 ]

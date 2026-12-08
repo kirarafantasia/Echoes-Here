@@ -102,5 +102,6 @@
 {"i":"en78738080","n":"Inchdairnie distillery","lat":56.1812,"lon":-3.2165,"c":"史","q":"Q131735895","y":2015,"d":"Distillery in Glenrothes, Scotland","k":["distillery"]},
 {"i":"en79010227","n":"Buckhaven Lifeboat Station","lat":56.16717,"lon":-3.03683,"c":"史","q":"Q131918262","d":"Former RNLI lifeboat station in Fife, Scotland","k":["lifeboat station"]},
 {"i":"en80325707","n":"Thornton Marshalling Yard","lat":56.1599,"lon":-3.193,"c":"史","q":"Q114019138","d":"Former railway yard in Scotland","k":["signal box"]},
-{"i":"en82987188","n":"River Leven Suspension Bridge","lat":56.20144,"lon":-3.1923,"c":"史","q":"Q139471871","y":1995,"d":"Bridge in Fife, Scotland","k":["road bridge"]}
+{"i":"en82987188","n":"River Leven Suspension Bridge","lat":56.20144,"lon":-3.1923,"c":"史","q":"Q139471871","y":1995,"d":"Bridge in Fife, Scotland","k":["road bridge"]},
+{"i":"en84998664","n":"Feuars Arms","lat":56.1209,"lon":-3.1462,"c":"史","q":"Q17572164","d":"Listed pub in Kirkcaldy, Fife, Scotland","k":["pub"]}
 ]

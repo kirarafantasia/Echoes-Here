@@ -17,7 +17,7 @@
 {"i":"en1547511","n":"Byard's Leap","lat":53.03273,"lon":-0.52515,"c":"史","q":"Q611992","d":"Hamlet in the North Kesteven district of Lincolnshire, England","k":["village"]},
 {"i":"en1571411","n":"Eagle, Lincolnshire","lat":53.1939,"lon":-0.68878,"c":"史","q":"Q5324985","d":"Village in the North Kesteven district of Lincolnshire, England","k":["civil parish","village"]},
 {"i":"en1675442","n":"Aubourn","lat":53.1524,"lon":-0.62265,"c":"史","q":"Q4819064","d":"Village in Lincolnshire, England","k":["village"]},
-{"i":"en1730114","n":"Lincoln Cliff","lat":53.2,"lon":-0.53,"c":"史","q":"Q6550549","d":"Portion of escarpment in central Lincolnshire, England"},
+{"i":"en1730114","n":"Lincoln Cliff","lat":53.2,"lon":-0.53,"c":"史","q":"Q6550549","d":"Portion of escarpment in central Lincolnshire, England","k":["escarpment"]},
 {"i":"en1821448","n":"Lincoln (constituency)","lat":53.23,"lon":-0.54,"c":"史","q":"Q1077604","y":1885,"d":"Parliamentary constituency in the United Kingdom, 1885 onwards","k":["constituency of the House of Commons"]},
 {"i":"en2354086","n":"Frieston","lat":53.01777,"lon":-0.60299,"c":"史","q":"Q5504469","d":"Village in South Kesteven, Lincolnshire, England","k":["village"]},
 {"i":"en2604624","n":"Sincil Bank","lat":53.21833,"lon":-0.54083,"c":"史","q":"Q619105","y":1895,"d":"Football stadium in Lincoln, England","k":["association football venue"]},

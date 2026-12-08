@@ -27,7 +27,7 @@
 {"i":"en1780289","n":"Wantage (constituency)","lat":51.6,"lon":-1.43,"c":"史","q":"Q875011","y":1983,"d":"UK Parliament constituency (1983–2024)","k":["constituency of the House of Commons"]},
 {"i":"en1783882","n":"Abingdon Town F.C.","lat":51.66545,"lon":-1.27946,"c":"史","q":"Q4667846","y":1870,"d":"Association football club in England","k":["association football club"]},
 {"i":"en1783896","n":"Abingdon United F.C.","lat":51.68134,"lon":-1.27472,"c":"史","q":"Q4667851","y":1946,"d":"Association football club in England","k":["association football club"]},
-{"i":"en1921333","n":"KARMEN","lat":51.57167,"lon":-1.32,"c":"史","q":"Q16938387","d":"Accelerator neutrino experiment"},
+{"i":"en1921333","n":"KARMEN","lat":51.57167,"lon":-1.32,"c":"史","q":"Q16938387","d":"Accelerator neutrino experiment","k":["experiment"]},
 {"i":"en1926054","n":"Catmore","lat":51.519,"lon":-1.348,"c":"史","q":"Q1920160","d":"Village in Berkshire, England","k":["civil parish","village"]},
 {"i":"en1929626","n":"East Ilsley","lat":51.515,"lon":-1.254,"c":"史","q":"Q2509971","d":"Village in England","k":["civil parish","village"]},
 {"i":"en1929649","n":"West Ilsley","lat":51.54,"lon":-1.319,"c":"史","q":"Q981109","d":"Village and civil parish in Berkshire, England","k":["civil parish","village"]},

@@ -86,7 +86,7 @@
 {"i":"en52653822","n":"Cwmhiraeth","lat":52.015,"lon":-4.421,"c":"史","q":"Q20598301","d":"Hamlet in Carmarthenshire, Wales","k":["hamlet"]},
 {"i":"en57561694","n":"Pen-y-wenallt","lat":52.047,"lon":-4.499,"c":"史","q":"Q55629414","d":"Hamlet in Ceredigion, Wales","k":["hamlet"]},
 {"i":"en58282748","n":"Llanllwchaiarn, Ceredigion","lat":52.193,"lon":-4.353,"c":"史","q":"Q24662184","d":"Community in Ceredigion, Wales","k":["community"]},
-{"i":"en59349839","n":"Skanda Vale Hospice","lat":52.0145,"lon":-4.3687,"c":"史","q":"Q60762090","d":"Volunteer-based hospice in Carmarthenshire, Wales"},
+{"i":"en59349839","n":"Skanda Vale Hospice","lat":52.0145,"lon":-4.3687,"c":"史","q":"Q60762090","d":"Volunteer-based hospice in Carmarthenshire, Wales","k":["hospice"]},
 {"i":"en60093294","n":"Aberaeron Hospital","lat":52.2425,"lon":-4.2584,"c":"史","q":"Q65078580","y":1838,"d":"Hospital in Wales","k":["hospital"]},
 {"i":"en70548644","n":"Llwyncelyn, Ceredigion","lat":52.21259,"lon":-4.28305,"c":"史","q":"Q13129726","d":"Village in Ceredigion, Wales","k":["village"]},
 {"i":"en70625346","n":"Pencader railway station","lat":52.001,"lon":-4.2674,"c":"史","q":"Q111936795","y":1864,"d":"Disused railway station in Pencader, Carmarthenshire","k":["railway station"]},

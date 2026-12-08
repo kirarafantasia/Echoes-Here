@@ -487,7 +487,7 @@
 {"i":"en57880038","n":"Easthall","lat":55.86221,"lon":-4.12645,"c":"史","q":"Q55610440","d":"Neighbourhood in Glasgow, Scotland","k":["neighborhood"]},
 {"i":"en58482794","n":"Robroyston railway station","lat":55.88758,"lon":-4.17229,"c":"史","q":"Q56755068","y":2019,"d":"Railway station in Glasgow, Scotland","k":["railway station"]},
 {"i":"en58646680","n":"Cambuslang Park","lat":55.8112,"lon":-4.1617,"c":"史","q":"Q125590649","d":"Park in Cambuslang, Scotland","k":["park"]},
-{"i":"en59658887","n":"Glasgow Humane Society","lat":55.84942,"lon":-4.23875,"c":"史","q":"Q60771078","d":"Search and rescue service in Glasgow, Scotland"},
+{"i":"en59658887","n":"Glasgow Humane Society","lat":55.84942,"lon":-4.23875,"c":"史","q":"Q60771078","d":"Search and rescue service in Glasgow, Scotland","k":["charitable organization"]},
 {"i":"en59987890","n":"John Bosco Secondary School","lat":55.84094,"lon":-4.24275,"c":"史","q":"Q65073933","d":"Catholic school in Glasgow, Scotland (1975–1997)","k":["school"]},
 {"i":"en60608108","n":"Kirklands Hospital","lat":55.81174,"lon":-4.06423,"c":"史","q":"Q65065832","d":"Mental health hospital in South Lanarkshire, Scotland","k":["hospital"]},
 {"i":"en60901091","n":"Torrance railway station","lat":55.94,"lon":-4.2115,"c":"史","q":"Q64216409","d":"Former railway station in Scotland","k":["railway station"]},

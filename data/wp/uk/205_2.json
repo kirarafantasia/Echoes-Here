@@ -305,7 +305,7 @@
 {"i":"en63283285","n":"Sheerness Dockyard railway station","lat":51.43812,"lon":0.74958,"c":"史","q":"Q96405508","y":1860,"d":"Former railway station in England","k":["railway station"]},
 {"i":"en65303116","n":"Maidstone Invicta Rowing Club","lat":51.27887,"lon":0.51678,"c":"史","q":"Q99472198","d":"British rowing club","k":["rowing club"]},
 {"i":"en67435898","n":"Kitchener Barracks","lat":51.3889,"lon":0.5268,"c":"史","q":"Q133895956","k":["barracks","military base"]},
-{"i":"en71717677","n":"Bredgar Hoard","lat":51.312,"lon":0.694,"c":"史","q":"Q114152576","d":"Roman coin hoard","k":["coin hoard"]},
+{"i":"en71717677","n":"Bredgar Hoard","lat":51.312,"lon":0.694,"c":"史","q":"Q114152576","y":40,"d":"Roman coin hoard","k":["coin hoard"]},
 {"i":"en73082983","n":"Maidstone Law Courts","lat":51.271,"lon":0.5187,"c":"史","q":"Q116839904","d":"Judicial building in Maistone, England","k":["court"]},
 {"i":"en76224373","n":"Iwade Speedway","lat":51.39,"lon":0.72889,"c":"史","q":"Q124881714","d":"Stadium in Kent, England","k":["sports venue"]},
 {"i":"en79493387","n":"Medway Park Sports Centre","lat":51.39014,"lon":0.54142,"c":"史","q":"Q133878278","d":"Sports venue in Gillingham, Kent, England","k":["sports venue"]},

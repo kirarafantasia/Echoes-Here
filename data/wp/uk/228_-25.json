@@ -30,5 +30,5 @@
 {"i":"en80064855","n":"Loch Slapin","lat":57.17422,"lon":-6.01911,"c":"史","q":"Q3123496","d":"Sea loch in Highland, Scotland","k":["inlet"]},
 {"i":"en84797585","n":"Loch na Cuilce","lat":57.19722,"lon":-6.15833,"c":"史","q":"Q20618182","d":"Sea loch on the Isle of Skye, Scotland","k":["lake"]},
 {"i":"en84806217","n":"Loch Scavaig","lat":57.175,"lon":-6.14167,"c":"史","q":"Q2192683","d":"Sea loch on the Isle of Skye, Scotland","k":["bay"]},
-{"i":"en84806714","n":"Sgùrr na Strì","lat":57.19861,"lon":-6.14056,"c":"史","d":"Mountain on the Isle of Skye, Scotland"}
+{"i":"en84806714","n":"Sgùrr na Strì","lat":57.19861,"lon":-6.14056,"c":"史","q":"Q142408361","d":"Mountain on the Isle of Skye, Scotland","k":["hill"]}
 ]

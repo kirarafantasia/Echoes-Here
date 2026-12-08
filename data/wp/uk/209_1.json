@@ -91,7 +91,7 @@
 {"i":"en62669325","n":"Princess of Wales Hospital, Ely","lat":52.4132,"lon":0.2755,"c":"史","q":"Q85794544","y":1939,"d":"Hospital in Cambridgeshire, England","k":["airbase","hospital"]},
 {"i":"en64999033","n":"Isle of Ely Rowing Club","lat":52.39959,"lon":0.2871,"c":"史","q":"Q98805095","d":"British rowing club","k":["rowing club"]},
 {"i":"en66229186","n":"The Boat Race 2021","lat":52.40944,"lon":0.30028,"c":"史","q":"Q104829644","y":2021,"d":"Cambridge University vs Oxford University rowing race","k":["sports competition"]},
-{"i":"en66459989","n":"The Rosery, Exning, Suffolk","lat":52.2651,"lon":0.3745,"c":"史","q":"Q105320783","d":"Building in Exning, Suffolk, England","k":["building"]},
+{"i":"en66459989","n":"The Rosery","lat":52.2651,"lon":0.3745,"c":"史","q":"Q105320783","d":"Building in Exning, Suffolk, England","k":["hotel"]},
 {"i":"en68233726","n":"Sextry Barn, Ely","lat":52.3985,"lon":0.259,"c":"史","q":"Q107694378","k":["building"]},
 {"i":"en68260442","n":"RAF Hospital Ely","lat":52.413,"lon":0.274,"c":"史","q":"Q109297332","d":"Former Royal Air Force hospital in Cambridgeshire, England","k":["hospital"]}
 ]

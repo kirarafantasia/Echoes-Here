@@ -417,7 +417,7 @@
 {"i":"en41248598","n":"Lidstone","lat":51.9197,"lon":-1.4852,"c":"史","q":"Q16247054","d":"Hamlet in Oxfordshire, England","k":["hamlet"]},
 {"i":"en42492459","n":"Einstein's Blackboard","lat":51.75443,"lon":-1.25519,"c":"史","q":"Q16385576","d":"Blackboard used by Albert Einstein on 16 May 1931 lectures at the University of Oxford","k":["blackboard"]},
 {"i":"en42877507","n":"Grove Walk","lat":51.75064,"lon":-1.25302,"c":"史","q":"Q16993419","d":"Footpath in Oxford, England","k":["footpath"]},
-{"i":"en42891849","n":"International Migration Institute","lat":51.75662,"lon":-1.25586,"c":"史","q":"Q18351855"},
+{"i":"en42891849","n":"International Migration Institute","lat":51.75662,"lon":-1.25586,"c":"史","q":"Q18351855","k":["organization"]},
 {"i":"en42946346","n":"Nether Worton","lat":51.96,"lon":-1.38,"c":"史","q":"Q18161543","d":"Hamlet in Oxfordshire, England","k":["village"]},
 {"i":"en43588767","n":"Ducker & Son","lat":51.75361,"lon":-1.25642,"c":"史","q":"Q18150872","d":"Shoe shop in Oxford, England","k":["shop"]},
 {"i":"en43963666","n":"Carfax College","lat":51.75342,"lon":-1.26612,"c":"史","q":"Q18159750","y":2008,"d":"Private day school in Oxford, England","k":["boarding school","independent school"]},

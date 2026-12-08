@@ -156,7 +156,7 @@
 {"i":"en10701580","n":"Sutton Weaver","lat":53.31,"lon":-2.685,"c":"史","q":"Q7650181","d":"Village in Cheshire, England","k":["civil parish","village"]},
 {"i":"en11170731","n":"Thelwall Viaduct","lat":53.3906,"lon":-2.5059,"c":"史","q":"Q7781123","y":1963,"d":"Bridge in United Kingdom","k":["road bridge","viaduct"]},
 {"i":"en11220268","n":"ALICE (accelerator)","lat":53.34306,"lon":-2.64056,"c":"史","q":"Q4652373","d":"Particle accelerator at Daresbury Laboratory","k":["particle accelerator"]},
-{"i":"en11409762","n":"EMMA (accelerator)","lat":53.34306,"lon":-2.64056,"c":"史","q":"Q5323598","d":"Particle accelerator at Daresbury Laboratory"},
+{"i":"en11409762","n":"EMMA (accelerator)","lat":53.34306,"lon":-2.64056,"c":"史","q":"Q5323598","d":"Particle accelerator at Daresbury Laboratory","k":["particle accelerator"]},
 {"i":"en11419295","n":"St Cuthbert's Catholic High School","lat":53.443,"lon":-2.701,"c":"史","q":"Q7592899","y":1957,"d":"Voluntary aided school in Sutton, Merseyside, England","k":["Catholic school","community college"]},
 {"i":"en11905756","n":"Marbury Country Park","lat":53.28,"lon":-2.527,"c":"史","q":"Q6755295","d":"Country park in Cheshire, England","k":["country park"]},
 {"i":"en12058261","n":"Highfield Moss","lat":53.45472,"lon":-2.58472,"c":"史","q":"Q136439229","d":"Nature reserve in Greater Manchester, England","k":["nature reserve"]},

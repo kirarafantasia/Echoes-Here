@@ -74,5 +74,5 @@
 {"i":"en75644628","n":"Cowside","lat":54.126,"lon":-2.143,"c":"史","q":"Q125843231","d":"Valley in North Yorkshire, England","k":["valley"]},
 {"i":"en76089935","n":"Skirethorns","lat":54.07,"lon":-2.034,"c":"史","q":"Q124616426","d":"Hamlet in North Yorkshire, England","k":["hamlet"]},
 {"i":"en82067987","n":"Cool Scar Quarry","lat":54.1049,"lon":-2.051,"c":"史","q":"Q140068393","d":"Quarry in North Yorkshire, England"},
-{"i":"en84824229","n":"Eshton Tarn","lat":54.014,"lon":-2.127,"c":"史","d":"Lake in North Yorkshire, England"}
+{"i":"en84824229","n":"Eshton Tarn","lat":54.014,"lon":-2.127,"c":"史","q":"Q142398947","d":"Lake in North Yorkshire, England","k":["lake"]}
 ]

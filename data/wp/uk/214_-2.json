@@ -32,7 +32,7 @@
 {"i":"en3539964","n":"Swanland","lat":53.7399,"lon":-0.4905,"c":"史","q":"Q985737","d":"Village and civil parish in the East Riding of Yorkshire, England","k":["civil parish","village"]},
 {"i":"en3618598","n":"South Humberside","lat":53.6,"lon":-0.5,"c":"史","q":"Q7567511","k":["postal counties of the United Kingdom"]},
 {"i":"en3749761","n":"Elsham, Lincolnshire","lat":53.59737,"lon":-0.44072,"c":"史","q":"Q5367550","d":"Village and civil parish in North Lincolnshire, England","k":["civil parish","village"]},
-{"i":"en3857066","n":"North Riding of Lindsey","lat":53.5,"lon":-0.3,"c":"史","q":"Q7056494"},
+{"i":"en3857066","n":"North Riding of Lindsey","lat":53.5,"lon":-0.3,"c":"史","q":"Q7056494","k":["historical administrative division"]},
 {"i":"en3866458","n":"Glanford Brigg Rural District","lat":53.6,"lon":-0.5,"c":"史","q":"Q5566627","d":"Former local government area in the UK","k":["rural district"]},
 {"i":"en3866538","n":"Caistor Rural District","lat":53.5,"lon":-0.3,"c":"史","q":"Q5017851","d":"Former local government area in the UK","k":["rural district"]},
 {"i":"en3932910","n":"Barton Town F.C.","lat":53.68972,"lon":-0.43417,"c":"史","q":"Q4865694","y":1995,"d":"Association football club in England","k":["association football club"]},

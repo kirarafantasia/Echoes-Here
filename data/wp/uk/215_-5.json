@@ -149,7 +149,6 @@
 {"i":"en19427007","n":"Rufforth Circuit","lat":53.9492,"lon":-1.1848,"c":"史","q":"Q7377939","d":"Motor racing circuit in North Yorkshire, England","k":["motorsport racing track"]},
 {"i":"en19536626","n":"Fulford Golf Club","lat":53.94,"lon":-1.054,"c":"史","q":"Q2095382","d":"Golf club in North Yorkshire, England","k":["golf club","golf course"]},
 {"i":"en19620059","n":"Hambleton Junction","lat":53.7767,"lon":-1.1539,"c":"史","q":"Q5644234","d":"Railway junction near Selby, England","k":["railway junction"]},
-{"i":"en19653708","n":"Selby Coalfield","lat":53.78004,"lon":-1.20709,"c":"史","q":"Q7447556","d":"Mine complex based around Selby, North Yorkshire, England","k":["coal basin"]},
 {"i":"en20178265","n":"Walker Iron Foundry","lat":53.95737,"lon":-1.07464,"c":"史","q":"Q7962278","y":1837,"d":"Manufacturing company in York, England","k":["iron foundry"]},
 {"i":"en21150848","n":"Manor Church of England Academy","lat":53.9706,"lon":-1.13268,"c":"史","q":"Q6751308","y":1812,"d":"Secondary school in York, England","k":["academy school","secondary school"]},
 {"i":"en21706354","n":"Joseph Rowntree School","lat":53.99821,"lon":-1.07055,"c":"史","q":"Q6286682","y":1942,"d":"Voluntary controlled school in York, North Yorkshire, England","k":["secondary school","voluntary controlled school"]},
@@ -353,5 +352,5 @@
 {"i":"en84409321","n":"Severus Hill","lat":53.95972,"lon":-1.1175,"c":"史","q":"Q141777413","d":"Hill in York, England","k":["hill"]},
 {"i":"en84489199","n":"Tankard Inn","lat":53.9553,"lon":-1.1939,"c":"史","q":"Q122750638","d":"Pub in North Yorkshire, England","k":["pub"]},
 {"i":"en84506057","n":"The Victoria Vaults","lat":53.9538,"lon":-1.0873,"c":"史","q":"Q136758402","d":"Former pub and music venue in York, England","k":["pub"]},
-{"i":"en84985438","n":"York Baptist Church","lat":53.9561,"lon":-1.08958,"c":"史","d":"Building in York, England"}
+{"i":"en84985438","n":"York Baptist Church","lat":53.9561,"lon":-1.08958,"c":"史","q":"Q26548261","d":"Building in York, England","k":["Protestant church building"]}
 ]

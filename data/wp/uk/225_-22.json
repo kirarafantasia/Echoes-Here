@@ -8,7 +8,7 @@
 {"i":"en5408007","n":"Lorne, Scotland","lat":56.41667,"lon":-5.46667,"c":"史","q":"Q6681413","d":"Ancient Scottish province","k":["region"]},
 {"i":"en6576873","n":"Connel","lat":56.4544,"lon":-5.386,"c":"史","q":"Q5161721","d":"Human settlement in Scotland","k":["village"]},
 {"i":"en6576907","n":"Dalavich","lat":56.26139,"lon":-5.28611,"c":"史","q":"Q5210233","d":"Human settlement in Scotland","k":["village"]},
-{"i":"en6577027","n":"Kilmelford","lat":56.265,"lon":-5.48028,"c":"史","q":"Q10947543","d":"Human settlement in Scotland","k":["village"]},
+{"i":"en6577027","n":"Kilmelford","lat":56.265,"lon":-5.48028,"c":"史","q":"Q10947543","d":"Village in Argyll and Bute, Scotland","k":["village"]},
 {"i":"en6970854","n":"Oban Airport","lat":56.46361,"lon":-5.4,"c":"史","q":"Q2902212","y":1938,"d":"Airport in Argyll and Bute, Scotland","k":["airport","commercial traffic aerodrome"]},
 {"i":"en7110395","n":"North Connel railway station","lat":56.4584,"lon":-5.3924,"c":"史","q":"Q7054905","y":1904,"d":"Disused railway station in Scotland","k":["railway station"]},
 {"i":"en7110422","n":"Benderloch railway station","lat":56.4891,"lon":-5.4055,"c":"史","q":"Q4887055","y":1903,"d":"Railway station in Argyll and Bute, Scotland","k":["railway station"]},
@@ -31,5 +31,6 @@
 {"i":"en47295755","n":"Fearnoch","lat":56.43861,"lon":-5.30444,"c":"史","q":"Q20712985","d":"Village in Argyll and Bute, Scotland","k":["village"]},
 {"i":"en70097085","n":"Pennyfuir Cemetery","lat":56.4287,"lon":-5.4616,"c":"史","q":"Q110948936","d":"Cemetery in Oban, Scotland","k":["cemetery"]},
 {"i":"en75803035","n":"Kilmelfort Hydro-Electric Scheme","lat":56.2732,"lon":-5.4895,"c":"史","q":"Q116975203","d":"Power station near Kilmelford, Scotland","k":["hydroelectric power station"]},
-{"i":"en77533550","n":"Oban Lifeboat Station","lat":56.41103,"lon":-5.47958,"c":"史","q":"Q108283768","d":"RNLI Lifeboat station in Argyll and Bute, Scotland","k":["lifeboat station"]}
+{"i":"en77533550","n":"Oban Lifeboat Station","lat":56.41103,"lon":-5.47958,"c":"史","q":"Q108283768","d":"RNLI Lifeboat station in Argyll and Bute, Scotland","k":["lifeboat station"]},
+{"i":"en84996791","n":"Cuilfail Hotel","lat":56.2615,"lon":-5.4746,"c":"史","q":"Q142407218","d":"Pub and hotel in Kilmelford, Scotland","k":["hotel","pub"]}
 ]

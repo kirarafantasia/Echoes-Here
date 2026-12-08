@@ -35,5 +35,6 @@
 {"i":"en60685866","n":"Stob a' Choin","lat":56.3104,"lon":-4.561,"c":"史","q":"Q20598586","d":"Mountain in Stirling, Scotland","k":["mountain"]},
 {"i":"en60967129","n":"Meall Mor (Loch Katrine)","lat":56.301,"lon":-4.613,"c":"史","q":"Q20598369","d":"Mountain in the Grampian Mountains of Scotland","k":["mountain"]},
 {"i":"en61079881","n":"Beinn a' Chòin","lat":56.2811,"lon":-4.6599,"c":"史","q":"Q20580790","d":"Mountain in Scotland","k":["mountain"]},
-{"i":"en69810709","n":"Clach nam Breatann","lat":56.3575,"lon":-4.69312,"c":"史","q":"Q100272685","k":["boundary marker"]}
+{"i":"en69810709","n":"Clach nam Breatann","lat":56.3575,"lon":-4.69312,"c":"史","q":"Q100272685","k":["boundary marker"]},
+{"i":"en84992190","n":"Loch Dochart Castle","lat":56.397,"lon":-4.5842,"c":"史","q":"Q56661783","d":"Ruined castle in Stirling, Scotland","k":["castle"]}
 ]

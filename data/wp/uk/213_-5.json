@@ -146,7 +146,7 @@
 {"i":"en53685611","n":"Manton Colliery","lat":53.3,"lon":-1.07,"c":"史","q":"Q30621815","k":["mine"]},
 {"i":"en53739555","n":"Cadeby Main Colliery","lat":53.49,"lon":-1.2278,"c":"史","q":"Q30622004","d":"Coal mine in South Yorkshire, England","k":["mine"]},
 {"i":"en54325100","n":"Oldcotes Dyke","lat":53.38165,"lon":-1.06282,"c":"史","q":"Q30645763","d":"River in England","k":["river"]},
-{"i":"en57262748","n":"Macalloy","lat":53.3735,"lon":-1.2231,"c":"史","q":"Q54817943","d":"UK based construction component manufacturer"},
+{"i":"en57262748","n":"Macalloy","lat":53.3735,"lon":-1.2231,"c":"史","q":"Q54817943","d":"UK based construction component manufacturer","k":["company"]},
 {"i":"en57869293","n":"Doncaster Sheffield Airport railway station","lat":53.47778,"lon":-1.01861,"c":"史","q":"Q55639594","d":"Proposed railway station in England","k":["airport railway station","proposed railway station"]},
 {"i":"en58492000","n":"Tickhill Road Hospital","lat":53.4983,"lon":-1.1493,"c":"史","q":"Q30293053","y":1928,"d":"Hospital in South Yorkshire, England","k":["hospital","medical organization"]},
 {"i":"en61824799","n":"Carr, South Yorkshire","lat":53.407,"lon":-1.233,"c":"史","q":"Q68573808","d":"Hamlet in South Yorkshire, England","k":["hamlet"]},

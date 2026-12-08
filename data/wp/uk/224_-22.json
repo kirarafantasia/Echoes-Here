@@ -31,5 +31,6 @@
 {"i":"en63102738","n":"Mid Argyll Community Hospital","lat":56.0402,"lon":-5.4229,"c":"史","q":"Q85785321","y":1897,"d":"Hospital in Lochgilphead, Scotland","k":["hospital"]},
 {"i":"en75843929","n":"Loch Gair Hydro-Electric Scheme","lat":56.0656,"lon":-5.336,"c":"史","q":"Q124394791","d":"Power station near Lochgilphead, Scotland","k":["hydro-electric power scheme"]},
 {"i":"en79739856","n":"Eredine","lat":56.23278,"lon":-5.27778,"c":"史","q":"Q133848246","d":"Human settlement in Scotland","k":["hamlet"]},
-{"i":"en79970029","n":"Kilmartin Museum","lat":56.1334,"lon":-5.4867,"c":"史","q":"Q113363741","y":1997,"d":"Archaeological museum in Scotland","k":["museum"]}
+{"i":"en79970029","n":"Kilmartin Museum","lat":56.1334,"lon":-5.4867,"c":"史","q":"Q113363741","y":1997,"d":"Archaeological museum in Scotland","k":["museum"]},
+{"i":"en84992326","n":"The Comm","lat":56.0366,"lon":-5.4326,"c":"史","q":"Q77773765","d":"Listed pub in Lochgilphead, Scotland","k":["pub"]}
 ]

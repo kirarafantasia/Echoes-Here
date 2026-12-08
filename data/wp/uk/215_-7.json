@@ -516,7 +516,7 @@
 {"i":"en66444671","n":"Gildersome West railway station","lat":53.7507,"lon":-1.6328,"c":"史","q":"Q105320080","y":1856,"d":"Disused railway station in Gildersome, West Yorkshire","k":["railway station"]},
 {"i":"en67123312","n":"Gildersome East railway station","lat":53.7503,"lon":-1.6329,"c":"史","q":"Q106298342","y":1900,"d":"Disused railway station in Gildersome, West Yorkshire","k":["railway station"]},
 {"i":"en67944286","n":"Richmond Hill Tunnel","lat":53.795,"lon":-1.522,"c":"史","q":"Q109905803","d":"Railway tunnel in Leeds, England","k":["railway tunnel"]},
-{"i":"en68451232","n":"The Harrogate Club","lat":53.9914,"lon":-1.5332,"c":"史","q":"Q108365696","d":"Private members' club in North Yorkshire, England"},
+{"i":"en68451232","n":"The Harrogate Club","lat":53.9914,"lon":-1.5332,"c":"史","q":"Q108365696","d":"Private members' club in North Yorkshire, England","k":["club"]},
 {"i":"en68462998","n":"Crimple railway station","lat":53.9699,"lon":-1.509,"c":"史","q":"Q108292986","y":1867,"d":"Short-lived railway station in Crimple, Harrogate","k":["railway station"]},
 {"i":"en68865236","n":"Guiseley Theatre","lat":53.872,"lon":-1.7071,"c":"史","q":"Q31676141","d":"Municipal building in Guiseley, West Yorkshire, England","k":["city hall","theatre building"]},
 {"i":"en69689862","n":"AW Hainsworth","lat":53.80666,"lon":-1.66642,"c":"史","q":"Q110443257","d":"English textile manufacturing company","k":["business"]},

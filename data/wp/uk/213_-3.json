@@ -18,7 +18,7 @@
 {"i":"en3306456","n":"Broadholme","lat":53.25775,"lon":-0.6635,"c":"史","q":"Q4972202","d":"Village and civil parish in the West Lindsey district of Lincolnshire, England","k":["civil parish","village"]},
 {"i":"en3312582","n":"Broxholme","lat":53.29314,"lon":-0.63687,"c":"史","q":"Q4976933","d":"Village and civil parish in the West Lindsey district of Lincolnshire, England","k":["civil parish","village"]},
 {"i":"en3701735","n":"Glentworth, Lincolnshire","lat":53.38511,"lon":-0.57675,"c":"史","q":"Q5569369","d":"Village and civil parish in the West Lindsey district of Lincolnshire, England","k":["civil parish","village"]},
-{"i":"en3856954","n":"West Riding of Lindsey","lat":53.4,"lon":-0.7,"c":"史","q":"Q7986358"},
+{"i":"en3856954","n":"West Riding of Lindsey","lat":53.4,"lon":-0.7,"c":"史","q":"Q7986358","k":["historical administrative division"]},
 {"i":"en3857353","n":"Kirton in Lindsey","lat":53.48,"lon":-0.59,"c":"史","q":"Q2338783","d":"Town and civil parish in the North Lincolnshire district, of Lincolnshire, England","k":["civil parish","town"]},
 {"i":"en3857492","n":"Spital-in-the-Street","lat":53.40504,"lon":-0.54838,"c":"史","q":"Q7578270","d":"Small hamlet in the West Lindsey district of Lincolnshire, England","k":["hamlet"]},
 {"i":"en3866502","n":"Gainsborough Rural District","lat":53.4,"lon":-0.72,"c":"史","q":"Q5517300","d":"Former local government area in the UK","k":["rural district"]},

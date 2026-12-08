@@ -104,5 +104,5 @@
 {"i":"en79825253","n":"Queen's Hall, Dunoon","lat":55.94753,"lon":-4.92393,"c":"史","q":"Q134445805","d":"Building in Dunoon, Scotland","k":["building"]},
 {"i":"en81600866","n":"Balgaidh Burn","lat":55.94094,"lon":-4.98241,"c":"史","q":"Q137168300","d":"River near Dunoon, Scotland","k":["river"]},
 {"i":"en82289281","n":"Isle of Cumbrae distillery","lat":55.7528,"lon":-4.9296,"c":"史","q":"Q138303972","y":2019,"d":"Gin distillery in Millport, Scotland","k":["distillery"]},
-{"i":"en83806817","n":"SS Wallachia","lat":55.86167,"lon":-4.95306,"c":"史","q":"Q141287044","d":"Steamship wrecked in 1895"}
+{"i":"en83806817","n":"SS Wallachia","lat":55.86167,"lon":-4.95306,"c":"史","q":"Q141287044","d":"Steamship wrecked in 1895","k":["cargo ship","steamship"]}
 ]

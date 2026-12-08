@@ -313,7 +313,7 @@
 {"i":"en74240415","n":"Stainland and District","lat":53.66667,"lon":-1.86667,"c":"史","q":"Q107313446","y":2017,"d":"Human settlement in England","k":["civil parish"]},
 {"i":"en74940214","n":"Wheatley Viaduct","lat":53.739,"lon":-1.898,"c":"史","q":"Q116671724","y":1890,"d":"Railway viaduct in West Yorkshire, England","k":["railway viaduct"]},
 {"i":"en76600632","n":"Savile Park, Halifax","lat":53.71083,"lon":-1.87278,"c":"史","q":"Q125454489","d":"Open space in West Yorkshire, England","k":["urban park"]},
-{"i":"en76618973","n":"Overgate Hospice","lat":53.68403,"lon":-1.85503,"c":"史","q":"Q125701322","d":"Hospice and charitable organisation"},
+{"i":"en76618973","n":"Overgate Hospice","lat":53.68403,"lon":-1.85503,"c":"史","q":"Q125701322","d":"Hospice and charitable organisation","k":["charitable organization"]},
 {"i":"en78202453","n":"Blackmoorfoot Reservoir","lat":53.61,"lon":-1.852,"c":"史","q":"Q24661244","d":"Reservoir in Yorkshire, England","k":["reservoir"]},
 {"i":"en81452014","n":"Coley, West Yorkshire","lat":53.7389,"lon":-1.813,"c":"史","q":"Q130677753","d":"Village in West Yorkshire, England","k":["village"]},
 {"i":"en81471676","n":"Hipperholme and Lightcliffe","lat":53.72873,"lon":-1.79787,"c":"史","q":"Q136785996","d":"Electoral ward in Calderdale, West Yorkshire, England","k":["ward or electoral division of the United Kingdom"]},
