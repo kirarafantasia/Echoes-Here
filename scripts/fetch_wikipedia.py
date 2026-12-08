@@ -49,6 +49,7 @@ def get(url, data=None, tries=6, accept="application/json"):
 
 # ---------- 1. 維基百科 GeoData：用小格子掃，滿 500 筆就切四等分 ----------
 def geo_box(wiki, s, w, n, e, pages, depth=0):
+    if n - s < 1e-5 or e - w < 1e-5: return   # 寬或高是 0 的格子，GeoData 會當成繞地球一圈
     base = {"action": "query", "format": "json", "formatversion": "2", "generator": "geosearch",
             "ggsbbox": f"{n}|{w}|{s}|{e}", "ggslimit": "500", "ggsnamespace": "0",
             "prop": "coordinates|pageprops|description", "coprimary": "primary", "colimit": "max",
@@ -91,16 +92,14 @@ def geo_box(wiki, s, w, n, e, pages, depth=0):
 
 def scan(wiki, box, pages):
     s0, w0, n0, e0 = box
-    # 每格約 0.12° × 0.2°（低於 GeoData 的面積上限）
-    la = s0
-    while la < n0:
-        lo = w0; la1 = min(la + 0.12, n0)
-        while lo < e0:
-            lo1 = min(lo + 0.2, e0)
-            before = len(pages); geo_box(wiki, round(la, 4), round(lo, 4), round(la1, 4), round(lo1, 4), pages)
+    # 每格約 0.12° × 0.2°（低於 GeoData 的面積上限）。用整數格號算邊界，避免浮點誤差產生寬度 0 的格子
+    rows, cols = math.ceil((n0 - s0) / 0.12 - 1e-9), math.ceil((e0 - w0) / 0.2 - 1e-9)
+    for i in range(rows):
+        la, la1 = round(s0 + i * 0.12, 4), round(min(s0 + (i + 1) * 0.12, n0), 4)
+        for k in range(cols):
+            lo, lo1 = round(w0 + k * 0.2, 4), round(min(w0 + (k + 1) * 0.2, e0), 4)
+            before = len(pages); geo_box(wiki, la, lo, la1, lo1, pages)
             if len(pages) - before: print(f"  {wiki} {la:.2f},{lo:.2f} +{len(pages) - before} = {len(pages)}", flush=True)
-            lo = lo1
-        la = la1
 
 # ---------- 2. Wikidata：國家、年份、類型 ----------
 SPARQL = "https://query.wikidata.org/sparql"
