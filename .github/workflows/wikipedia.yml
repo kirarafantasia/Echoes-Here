@@ -1,0 +1,27 @@
+name: 從維基百科更新地點
+on:
+  schedule:
+    - cron: "41 5 * * 1"   # 每週一，在 Wikidata 更新之後
+  workflow_dispatch:
+    inputs:
+      regions: { description: "地區（空白＝全部，例如 tw 或 uk）", required: false, default: "" }
+  push:
+    paths: ["scripts/fetch_wikipedia.py", ".github/workflows/wikipedia.yml"]
+permissions:
+  contents: write
+concurrency: wikipedia
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/fetch_wikipedia.py $(echo "$REGIONS" | tr -cd 'a-z ')
+        env: { REGIONS: "${{ github.event.inputs.regions }}" }
+      - run: |
+          git config user.name "echoes-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/wp
+          git diff --cached --quiet || (git commit -q -m "更新維基百科地點 $(date -u +%F)" && git pull --rebase && git push)
