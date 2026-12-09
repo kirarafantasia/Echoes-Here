@@ -168,7 +168,7 @@
 {"i":"en7459587","n":"Kates Hill","lat":52.508,"lon":-2.074,"c":"史","q":"Q6376004","d":"Residential area in Dudley, West Midlands, England","k":["residential area"]},
 {"i":"en7469006","n":"Dudley railway station","lat":52.5146,"lon":-2.0747,"c":"史","q":"Q5312037","y":1850,"d":"Former railway station in West Midlands, England","k":["railway station"]},
 {"i":"en7777396","n":"Dudley Railway Tunnel","lat":52.50839,"lon":-2.0787,"c":"史","q":"Q5311955","d":"Railway tunnel in West Midlands, England","k":["railway tunnel"]},
-{"i":"en7824027","n":"Dudley Sports Centre","lat":52.51611,"lon":-2.07167,"c":"史","q":"Q5311983","d":"Dudley"},
+{"i":"en7824027","n":"Dudley Sports Centre","lat":52.51611,"lon":-2.07167,"c":"史","q":"Q5311983","d":"Dudley","k":["sports venue"]},
 {"i":"en8098401","n":"Brinsford Lodge","lat":52.644,"lon":-2.102,"c":"史","q":"Q4968461","y":1955,"k":["university dormitory"]},
 {"i":"en8341826","n":"Tipton Road","lat":52.51577,"lon":-2.07213,"c":"史","q":"Q7809007","d":"Cricket ground in Dudley, England","k":["sports venue"]},
 {"i":"en8532815","n":"St Thomas's Community Network","lat":52.5117,"lon":-2.0703,"c":"史","q":"Q7595545","k":["community center"]},

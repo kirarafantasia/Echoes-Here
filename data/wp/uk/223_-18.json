@@ -688,5 +688,6 @@
 {"i":"en82041107","n":"Jackton distillery","lat":55.7514,"lon":-4.2515,"c":"史","q":"Q137884342","y":2020,"d":"Whisky distillery in South Lanarkshire, Scotland","k":["whisky distillery"]},
 {"i":"en82722989","n":"Glasgow Zine Library","lat":55.83428,"lon":-4.26434,"c":"史","q":"Q134996167","d":"Zine library and archive in Glasgow","k":["zine library"]},
 {"i":"en83079194","n":"Riverside Park, Glasgow","lat":55.86417,"lon":-4.31,"c":"史","q":"Q139855731","d":"Public park in Glasgow, Scotland","k":["park"]},
-{"i":"en83770699","n":"Fereneze Braes","lat":55.79861,"lon":-4.42167,"c":"史","q":"Q141274615","d":"Hills in East Renfrewshire, Scotland","k":["mountain"]}
+{"i":"en83770699","n":"Fereneze Braes","lat":55.79861,"lon":-4.42167,"c":"史","q":"Q141274615","d":"Hills in East Renfrewshire, Scotland","k":["mountain"]},
+{"i":"en85015382","n":"The Laurieston","lat":55.8529,"lon":-4.2591,"c":"史","q":"Q77781783","d":"Listed pub in Glasgow, Scotland","k":["built structure"]}
 ]

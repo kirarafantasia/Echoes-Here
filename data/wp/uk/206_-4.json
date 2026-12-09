@@ -163,7 +163,7 @@
 {"i":"en15692921","n":"Henley Business School","lat":51.56306,"lon":-0.8825,"c":"史","q":"Q125328","y":1946,"d":"School of the University of Reading, UK","k":["business school"]},
 {"i":"en15812587","n":"Magic Roundabout (High Wycombe)","lat":51.62694,"lon":-0.75056,"c":"史","q":"Q6730824","d":"Ring junction in High Wycombe, Buckinghamshire, England,","k":["magic roundabout"]},
 {"i":"en16194019","n":"Berkshire College of Agriculture","lat":51.53,"lon":-0.8,"c":"史","q":"Q4892248","y":1949,"d":"Agricultural college in Maidenhead, United Kingdom","k":["college","further education college"]},
-{"i":"en16220636","n":"London Parachute School","lat":51.67417,"lon":-0.975,"c":"史","q":"Q6670646"},
+{"i":"en16220636","n":"London Parachute School","lat":51.67417,"lon":-0.975,"c":"史","q":"Q6670646","k":["parachute club"]},
 {"i":"en16278686","n":"Phoenix Trail","lat":51.7345,"lon":-0.918,"c":"史","q":"Q7187012","k":["rail trail"]},
 {"i":"en16487584","n":"Lewknor","lat":51.672,"lon":-0.967,"c":"史","q":"Q2311884","d":"Village in Oxfordshire, England","k":["civil parish","village"]},
 {"i":"en16504869","n":"Postcombe","lat":51.692,"lon":-0.973,"c":"史","q":"Q7234130","d":"Village in Oxfordshire, England","k":["village"]},

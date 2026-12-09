@@ -180,7 +180,7 @@
 {"i":"en30624356","n":"Roys of Wroxham","lat":52.7127,"lon":1.41,"c":"史","q":"Q7375233","y":1895,"d":"Group of department stores","k":["brick and mortar","business"]},
 {"i":"en30737293","n":"Barton House Railway","lat":52.7081,"lon":1.40908,"c":"史","q":"Q4865648","d":"Miniature railway in Wroxham","k":["rideable miniature railway"]},
 {"i":"en30864385","n":"Norwich School","lat":52.6318,"lon":1.2993,"c":"史","q":"Q3381488","y":1096,"d":"Public school in Norfolk, England","k":["independent school"]},
-{"i":"en31425776","n":"Norwich 12","lat":52.62903,"lon":1.29239,"c":"史","q":"Q7061466","d":"Heritage preservation initiative in Norwich, England"},
+{"i":"en31425776","n":"Norwich 12","lat":52.62903,"lon":1.29239,"c":"史","q":"Q7061466","d":"Heritage preservation initiative in Norwich, England","k":["project"]},
 {"i":"en31808345","n":"Norwich Electric Tramways","lat":52.62694,"lon":1.29383,"c":"史","q":"Q7061497","d":"Electric Tramways in Norwich, England","k":["tramway"]},
 {"i":"en31868552","n":"Fat Cat Brewery","lat":52.6434,"lon":1.3003,"c":"史","q":"Q5437168","y":2005,"d":"Brewery in Norwich, England","k":["business"]},
 {"i":"en32038931","n":"Wensum Local Nature Reserve","lat":52.6392,"lon":1.2649,"c":"史","q":"Q7982970","d":"Local Nature Reserve in Norwich, England","k":["nature reserve"]},

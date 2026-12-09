@@ -69,7 +69,7 @@
 {"i":"en14465964","n":"Queenwood Ladies' College","lat":50.768,"lon":0.287,"c":"史","q":"Q7271132","y":1871,"d":"School","k":["independent school"]},
 {"i":"en14785553","n":"Bexhill College","lat":50.84833,"lon":0.49167,"c":"史","q":"Q4899780","d":"Sixth form college in Bexhill-on-Sea, East Sussex, England","k":["further education college","secondary school"]},
 {"i":"en15024084","n":"Mountfield Halt railway station","lat":50.95014,"lon":0.4867,"c":"史","q":"Q6925789","y":1923,"d":"Former railway station in England","k":["railway station"]},
-{"i":"en15294885","n":"Eastbourne Theatres","lat":50.763,"lon":0.284,"c":"史","q":"Q5329825","d":"British theatre group"},
+{"i":"en15294885","n":"Eastbourne Theatres","lat":50.763,"lon":0.284,"c":"史","q":"Q5329825","d":"British theatre group","k":["organization"]},
 {"i":"en16437778","n":"Ascham St Vincent's School","lat":50.762,"lon":0.278,"c":"史","q":"Q4803876","y":1889,"d":"Preparatory school (uk) school in Eastbourne, Sussex, England","k":["school"]},
 {"i":"en17217694","n":"Holywell, Eastbourne","lat":50.75361,"lon":0.27278,"c":"史","q":"Q5887155","d":"Area of Eastbourne, East Sussex, England","k":["suburb"]},
 {"i":"en17485351","n":"Salehurst and Robertsbridge","lat":50.99,"lon":0.48,"c":"史","q":"Q2444635","d":"Civil parish in East Sussex, England","k":["civil parish"]},

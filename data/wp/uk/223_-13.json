@@ -18,7 +18,7 @@
 {"i":"en429838","n":"John Porteous (soldier)","lat":55.94753,"lon":-3.19443,"c":"史","q":"Q3182307","d":"Scottish officer (c. 1695–1736)","k":["human"]},
 {"i":"en441060","n":"Jewel and Esk College","lat":55.94308,"lon":-3.09724,"c":"史","q":"Q6189492","d":"Former further education college in Scotland","k":["college"]},
 {"i":"en489746","n":"Tweeddale","lat":55.75,"lon":-3.25,"c":"史","q":"Q3542517","d":"Scottish lieutenancy area","k":["Scottish district","lieutenancy area of Scotland"]},
-{"i":"en544035","n":"Ocean Terminal, Edinburgh","lat":55.98139,"lon":-3.17694,"c":"史","q":"Q593075","d":"Shopping mall in Scotland, UK","k":["shopping center"]},
+{"i":"en544035","n":"Ocean Terminal, Edinburgh","lat":55.98139,"lon":-3.17694,"c":"史","q":"Q593075","d":"Shopping mall in Edinburgh, Scotland","k":["shopping center"]},
 {"i":"en585984","n":"Royal Society of Edinburgh","lat":55.95359,"lon":-3.1966,"c":"史","q":"Q117467","y":1783,"d":"Scottish academy of sciences","k":["academy of sciences","national academy"]},
 {"i":"en617798","n":"Holyrood Park","lat":55.94837,"lon":-3.15885,"c":"史","q":"Q2640532","y":1541,"d":"Park in Edinburgh, Scotland","k":["archaeological site","historic landmark"]},
 {"i":"en617808","n":"Arthur's Seat","lat":55.94417,"lon":-3.16194,"c":"史","q":"Q712311","d":"Mountainous hill in Edinburgh, Scotland","k":["mountain"]},
@@ -649,5 +649,6 @@
 {"i":"en82230006","n":"Lind & Lime gin distillery","lat":55.9763,"lon":-3.1752,"c":"史","q":"Q138130570","d":"Gin distillery in Leith, Edinburgh, Scotland","k":["distillery"]},
 {"i":"en82298499","n":"Secret Garden distillery","lat":55.8845,"lon":-3.1867,"c":"史","q":"Q138535759","y":2017,"d":"Gin distillery near Edinburgh, Scotland","k":["distillery"]},
 {"i":"en83209401","n":"David Hume Institute","lat":55.95089,"lon":-3.20574,"c":"史","q":"Q140026924","d":"Independent research institute in Scotland","k":["organization"]},
-{"i":"en84989625","n":"The Central Bar, Leith","lat":55.9703,"lon":-3.1717,"c":"史","q":"Q142399090","d":"Listed pub in Edinburgh, Scotland","k":["pub"]}
+{"i":"en84989625","n":"The Central Bar, Leith","lat":55.9703,"lon":-3.1717,"c":"史","q":"Q142399090","d":"Listed pub in Edinburgh, Scotland","k":["pub"]},
+{"i":"en85012294","n":"The Kenilworth, Edinburgh","lat":55.9518,"lon":-3.2023,"c":"史","q":"Q17567453","d":"Listed pub in Scotland","k":["pub"]}
 ]

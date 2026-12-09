@@ -224,7 +224,7 @@
 {"i":"en17071545","n":"Peartree Green","lat":50.904,"lon":-1.377,"c":"史","q":"Q7158388","d":"Open space in Southampton, England","k":["neighborhood"]},
 {"i":"en17245604","n":"Mayfield Park, Southampton","lat":50.89172,"lon":-1.36419,"c":"史","q":"Q6797189","d":"Public Park in Woolston, Southampton","k":["urban park"]},
 {"i":"en17635015","n":"HMS Abatos","lat":50.893,"lon":-1.378,"c":"史","q":"Q5631181","d":"Royal Navy shore establishment","k":["naval shore establishment"]},
-{"i":"en17636217","n":"NATS Swanwick","lat":50.8868,"lon":-1.2861,"c":"史","q":"Q6669834","d":"UK air traffic control facility"},
+{"i":"en17636217","n":"NATS Swanwick","lat":50.8868,"lon":-1.2861,"c":"史","q":"Q6669834","d":"UK air traffic control facility","k":["area control center"]},
 {"i":"en17927443","n":"Applemore College","lat":50.862,"lon":-1.432,"c":"史","q":"Q4781351","y":1969,"d":"Secondary school in Hampshire, England","k":["foundation school","secondary school"]},
 {"i":"en18036586","n":"Southampton Naval Works","lat":50.89453,"lon":-1.38381,"c":"史","q":"Q137194205","d":"British ship builder","k":["company"]},
 {"i":"en18097910","n":"Baddesley Preceptory","lat":50.98745,"lon":-1.41612,"c":"史","q":"Q4840686","y":1201,"k":["monastery"]},

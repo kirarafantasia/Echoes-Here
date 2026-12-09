@@ -269,5 +269,5 @@
 {"i":"en80090493","n":"Bieldside Cairn","lat":57.1159,"lon":-2.19417,"c":"史"},
 {"i":"en84690081","n":"Loirston Loch","lat":57.10111,"lon":-2.10222,"c":"史","q":"Q116742558","d":"Lake in Aberdeen, Scotland","k":["lake"]},
 {"i":"en84941333","n":"The Blue Lamp, Aberdeen","lat":57.1512,"lon":-2.099,"c":"史","q":"Q142374277","d":"Former pub and music venue in Scotland","k":["music venue","pub"]},
-{"i":"en85009272","n":"The Grill, Aberdeen","lat":57.1448,"lon":-2.1043,"c":"史","d":"Listed pub in Scotland"}
+{"i":"en85009272","n":"The Grill, Aberdeen","lat":57.1448,"lon":-2.1043,"c":"史","q":"Q142422364","d":"Listed pub in Scotland","k":["pub","restaurant"]}
 ]

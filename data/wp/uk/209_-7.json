@@ -85,7 +85,7 @@
 {"i":"en4762829","n":"Coundon Road Stadium","lat":52.4142,"lon":-1.5243,"c":"史","q":"Q5176602","y":1921,"d":"Former rugby stadium in Coventry, England","k":["rugby league venue","rugby union venue"]},
 {"i":"en4830901","n":"Finham","lat":52.37334,"lon":-1.51435,"c":"史","q":"Q5450317","d":"Area of Coventry in West Midlands, England","k":["civil parish","suburb"]},
 {"i":"en5103025","n":"Warwick Medical School","lat":52.3744,"lon":-1.5527,"c":"史","q":"Q7971158","y":2000,"d":"British medical school of Warwick University","k":["academic institution"]},
-{"i":"en5153194","n":"Herbert Media","lat":52.4072,"lon":-1.5063,"c":"史","q":"Q5735070"},
+{"i":"en5153194","n":"Herbert Media","lat":52.4072,"lon":-1.5063,"c":"史","q":"Q5735070","k":["organizational unit"]},
 {"i":"en5361381","n":"WMG, University of Warwick","lat":52.3833,"lon":-1.561,"c":"史","q":"Q7971155","y":1980,"d":"University of Warwick department, England","k":["academic institution"]},
 {"i":"en5396527","n":"Gibbet Hill (University of Warwick)","lat":52.38,"lon":-1.56,"c":"史","q":"Q5558874","d":"Campus of the University of Warwick"},
 {"i":"en5423664","n":"Hampton-in-Arden railway station","lat":52.429,"lon":-1.7,"c":"史","q":"Q2728174","y":1884,"d":"National railway station in England","k":["railway station"]},

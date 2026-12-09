@@ -42,5 +42,5 @@
 {"i":"en59777455","n":"Drummuir Curlers' Platform railway station","lat":57.4748,"lon":-3.0701,"c":"史","q":"Q61444994","d":"Heritage railway station in Scotland","k":["railway station"]},
 {"i":"en74534711","n":"Speyside Glenlivet (ward)","lat":57.4172,"lon":-3.2448,"c":"史","q":"Q121733930","d":"Electoral ward of Moray, Scotland","k":["ward or electoral division of the United Kingdom"]},
 {"i":"en82267547","n":"Glenrinnes distillery","lat":57.3832,"lon":-3.22216,"c":"史","q":"Q138299135","d":"Gin distillery near Keith, Scotland","k":["distillery"]},
-{"i":"en85008602","n":"The Fiddichside Inn","lat":57.4908,"lon":-3.1801,"c":"史","d":"Listed pub in Craigellachie, Moray, Scotland"}
+{"i":"en85008602","n":"The Fiddichside Inn","lat":57.4908,"lon":-3.1801,"c":"史","q":"Q77780822","d":"Listed pub in Craigellachie, Moray, Scotland","k":["pub"]}
 ]

@@ -550,7 +550,7 @@
 {"i":"en31887959","n":"Turves Green","lat":52.3994,"lon":-1.9706,"c":"史","q":"Q7856531","d":"Area of Birmingham, England","k":["neighborhood"]},
 {"i":"en31952644","n":"Earlswood Town F.C.","lat":52.35727,"lon":-1.84698,"c":"史","q":"Q5326552","y":1968,"d":"Association football club in England","k":["association football club"]},
 {"i":"en32171521","n":"Birmingham OJM F.C.","lat":52.4129,"lon":-1.9367,"c":"史","q":"Q4920576","y":1996,"d":"Association football club in England","k":["association football club"]},
-{"i":"en32289190","n":"Birmingham Lesbian and Gay Community Centre","lat":52.486,"lon":-1.891,"c":"史","q":"Q4916741","d":"Former LGBT community centre in UK"},
+{"i":"en32289190","n":"Birmingham Lesbian and Gay Community Centre","lat":52.486,"lon":-1.891,"c":"史","q":"Q4916741","d":"Former LGBT community centre in UK","k":["LGBT community center"]},
 {"i":"en32387618","n":"Solihull plant","lat":52.43508,"lon":-1.77919,"c":"史","q":"Q7558105","d":"Car assembly plant in Solihull, UK","k":["assembly plant"]},
 {"i":"en32550812","n":"Harborne carnival","lat":52.4596,"lon":-1.9465,"c":"史","q":"Q5654729","k":["street party"]},
 {"i":"en32645665","n":"Queen Elizabeth Hospital Birmingham (1933–2010)","lat":52.4531,"lon":-1.9385,"c":"史","q":"Q12064751","d":"Hospital in Birmingham, England","k":["hospital"]},

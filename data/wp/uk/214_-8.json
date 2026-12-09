@@ -133,7 +133,7 @@
 {"i":"en7364336","n":"Black Chew Head","lat":53.5161,"lon":-1.9216,"c":"史","q":"Q4920526","d":"Highest point of Greater Manchester","k":["mountain"]},
 {"i":"en7379029","n":"Fixby","lat":53.67271,"lon":-1.80004,"c":"史","q":"Q5456313","d":"Suburb of Huddersfield in West Yorkshire, England","k":["suburb"]},
 {"i":"en7473913","n":"Castleshaw","lat":53.583,"lon":-1.999,"c":"史","q":"Q5050613","d":"Human settlement in England","k":["hamlet"]},
-{"i":"en7635108","n":"Huddersfield Media Centre project","lat":53.649,"lon":-1.781,"c":"史","q":"Q5928261"},
+{"i":"en7635108","n":"Huddersfield Media Centre project","lat":53.649,"lon":-1.781,"c":"史","q":"Q5928261","k":["business incubator"]},
 {"i":"en7852527","n":"Dunford Bridge railway station","lat":53.5178,"lon":-1.7628,"c":"史","q":"Q5315059","y":1845,"d":"Disused railway station in South Yorkshire, England","k":["railway station"]},
 {"i":"en8100194","n":"Kirklees EfW","lat":53.657,"lon":-1.777,"c":"史","q":"Q6415758","d":"Major English incineration plant","k":["waste-to-energy power station"]},
 {"i":"en8103815","n":"Ainley Top","lat":53.6712,"lon":-1.8285,"c":"史","q":"Q4697451","d":"Human settlement in England","k":["village"]},

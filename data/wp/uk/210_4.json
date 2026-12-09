@@ -100,7 +100,7 @@
 {"i":"en20097236","n":"East Tuddenham","lat":52.662,"lon":1.082,"c":"史","q":"Q5329566","d":"Village in Norfolk, England","k":["civil parish","village"]},
 {"i":"en20868175","n":"Kimberley, Norfolk","lat":52.59591,"lon":1.0573,"c":"史","q":"Q2622982","d":"Village in Norfolk, England","k":["civil parish","village"]},
 {"i":"en21032274","n":"RAF Mattishall","lat":52.66167,"lon":1.05917,"c":"史","q":"Q7275466","d":"Former RAF station in Norfolk, England","k":["Royal Air Force station","airbase"]},
-{"i":"en21279734","n":"UEA School of International Development","lat":52.62167,"lon":1.24167,"c":"史","q":"Q7432480"},
+{"i":"en21279734","n":"UEA School of International Development","lat":52.62167,"lon":1.24167,"c":"史","q":"Q7432480","k":["academic department"]},
 {"i":"en21983582","n":"Wymondham High Academy","lat":52.5754,"lon":1.1179,"c":"史","q":"Q8039992","y":2011,"d":"Academy in Wymondham, Norfolk, England","k":["academy school","high school"]},
 {"i":"en22912700","n":"Costessey Hall","lat":52.6565,"lon":1.197,"c":"史","q":"Q15211773","d":"Manor house in Norfolk, England","k":["castle"]},
 {"i":"en23297440","n":"Marlingford and Colton","lat":52.64171,"lon":1.13279,"c":"史","q":"Q2616857","d":"Civil parish in Norfolk, England","k":["civil parish"]},

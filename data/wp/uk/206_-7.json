@@ -19,7 +19,7 @@
 {"i":"en1926452","n":"Upper Lambourn","lat":51.52074,"lon":-1.54903,"c":"史","q":"Q7898739","d":"Village in Berkshire, England","k":["village"]},
 {"i":"en2372767","n":"Joint Services Command and Staff College","lat":51.60794,"lon":-1.63363,"c":"史","q":"Q6269376","y":1997,"d":"British military academic establishment","k":["staff college"]},
 {"i":"en2862254","n":"Defence Academy of the United Kingdom","lat":51.60299,"lon":-1.64042,"c":"史","q":"Q5251144","y":1772,"d":"UK government personnel higher education establishment","k":["military base","military school"]},
-{"i":"en2884207","n":"Advanced Research and Assessment Group","lat":51.60794,"lon":-1.63363,"c":"史","q":"Q4686265","d":"Department of the Defence Academy of the United Kingdom"},
+{"i":"en2884207","n":"Advanced Research and Assessment Group","lat":51.60794,"lon":-1.63363,"c":"史","q":"Q4686265","d":"Department of the Defence Academy of the United Kingdom","k":["department"]},
 {"i":"en2889401","n":"Whitehorse Hill","lat":51.578,"lon":-1.568,"c":"史","q":"Q99755622","d":"Hill in Oxfordshire, England","k":["hill"]},
 {"i":"en3051876","n":"Westcot","lat":51.585,"lon":-1.517,"c":"史","q":"Q7987294","d":"Hamlet in Oxfordshire, England","k":["hamlet"]},
 {"i":"en3054578","n":"Coate Water Country Park","lat":51.543,"lon":-1.746,"c":"史","q":"Q5138602","d":"Country park in Wiltshire, England","k":["country park"]},

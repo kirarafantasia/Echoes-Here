@@ -264,5 +264,5 @@
 {"i":"en84012009","n":"Sidlaw View Primary School","lat":56.4953,"lon":-2.9907,"c":"史","q":"Q141308396","d":"Primary school","k":["school"]},
 {"i":"en84012116","n":"SS Peter and Paul RC Primary School","lat":56.47328,"lon":-2.98102,"c":"史","q":"Q141452112","d":"Primary school","k":["school"]},
 {"i":"en84989908","n":"Clep Bar","lat":56.4773,"lon":-2.9686,"c":"史","q":"Q17806565","d":"Listed pub in Dundee, Scotland","k":["pub"]},
-{"i":"en85008962","n":"Frews Bar","lat":56.475,"lon":-2.9801,"c":"史","d":"Listed pub in Dundee, Scotland"}
+{"i":"en85008962","n":"Frews Bar","lat":56.475,"lon":-2.9801,"c":"史","q":"Q77780795","d":"Listed pub in Dundee, Scotland","k":["built structure"]}
 ]
