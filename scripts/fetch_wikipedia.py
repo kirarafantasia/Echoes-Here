@@ -35,6 +35,10 @@ REGIONS = {
     "kr": {"wiki": "ko", "country": "Q884", "label": True, "lang": ["zh-tw", "zh-hant", "zh", "ko"],
            "boxes": [(33.10, 124.60, 38.70, 130.00),   # 本土與濟州
                      (37.20, 130.70, 37.60, 132.00)]}, # 鬱陵島一帶
+    "nz": {"wiki": "en", "country": "Q664", "label": True, "lang": ["zh-tw", "zh-hant", "zh", "en"],
+           "boxes": [(-41.70, 172.50, -34.30, 178.70),  # 北島
+                     (-47.40, 166.30, -40.40, 174.50),  # 南島、斯圖爾特島
+                     (-44.40, -177.00, -43.60, -176.10)]}, # 查塔姆群島
 }
 
 def get(url, data=None, tries=6, accept="application/json"):

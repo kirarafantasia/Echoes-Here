@@ -63,14 +63,14 @@ footer{padding:24px max(5vw,16px) 40px;color:var(--mut);font-size:14px;max-width
 <body>
 <header>
   <h1>Echoes Here｜此地回聲</h1>
-  <p>走到古蹟或過去新聞事件的現場附近時，手機會提醒你這裡曾經發生過什麼事。歷史和新聞事件可以分開選要不要推播。目前有中華民國、英國、日本和韓國：<span id="tot"></span>。精選地點附上整理過的故事，其他地點來自維基數據（Wikidata）與維基百科上所有帶座標的條目，每則都附出處。</p>
+  <p>走到古蹟或過去新聞事件的現場附近時，手機會提醒你這裡曾經發生過什麼事。歷史和新聞事件可以分開選要不要推播。目前有中華民國、英國、日本、韓國和紐西蘭：<span id="tot"></span>。精選地點附上整理過的故事，其他地點來自維基數據（Wikidata）與維基百科上所有帶座標的條目，每則都附出處。</p>
 </header>
 
 <main class="band">
   <div class="top">
     <div><div class="fig" id="fig" aria-label="歷史地點地圖，點一下可以把自己的位置放在那裡試試看"><div id="lmap"></div><svg id="map"></svg></div><div class="mapnote" id="mapnote"></div><div class="mapnote" id="wstat"></div></div>
     <section class="panel" aria-live="polite">
-      <label>地區 <select id="reg"><option value="tw">中華民國</option><option value="uk">英國</option><option value="jp">日本</option><option value="kr">韓國</option></select></label>
+      <label>地區 <select id="reg"><option value="tw">中華民國</option><option value="uk">英國</option><option value="jp">日本</option><option value="kr">韓國</option><option value="nz">紐西蘭</option></select></label>
       <div class="status" id="status">還沒開始定位。</div>
       <div class="ctrl">
         <button class="pri" id="go">開始定位與通知</button>
@@ -104,7 +104,7 @@ footer{padding:24px max(5vw,16px) 40px;color:var(--mut);font-size:14px;max-width
 </section>
 
 <footer>
-  地點座標取自維基百科或依地址估計（標示「約略位置」者），僅供提醒用，實際位置請以現場為準。維基資料每週從 Wikidata 自動更新（中華民國、英國、日本與韓國的文化資產，以及有座標的歷史與新聞事件）；維基百科條目每週從中文維基（中華民國）、英文維基（英國）、日文維基（日本）與韓文維基（韓國）所有帶座標的條目更新，並用 Wikidata 補上年份，摘要來自維基百科，依 CC BY-SA 授權。地圖底圖 © OpenStreetMap 貢獻者。內容整理自文末各則出處，若發現錯誤歡迎回報。
+  地點座標取自維基百科或依地址估計（標示「約略位置」者），僅供提醒用，實際位置請以現場為準。維基資料每週從 Wikidata 自動更新（中華民國、英國、日本、韓國與紐西蘭的文化資產，以及有座標的歷史與新聞事件）；維基百科條目每週從中文維基（中華民國）、英文維基（英國）、日文維基（日本）、韓文維基（韓國）與英文維基（紐西蘭）所有帶座標的條目更新，並用 Wikidata 補上年份，摘要來自維基百科，依 CC BY-SA 授權。地圖底圖 © OpenStreetMap 貢獻者。內容整理自文末各則出處，若發現錯誤歡迎回報。
 </footer>
 <div id="toast" role="status"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -256,7 +256,7 @@ let reg=store.get("eh-reg","tw");$("#reg").value=reg;
 const on=p=>!p.wd||(p.wp?$("#useP").checked:$("#useW").checked);
 const RS=()=>S.filter(p=>p.r===reg&&on(p)),HEX={b:"#b5342a",g:"#c98a14",s:"#1f6fc2"};
 const svg=$("#map"),fig=$("#fig");let P,LM=null,LG=null,useL=false,tileOk=false;
-const RN={tw:"中華民國",uk:"英國",jp:"日本",kr:"韓國"},RB={tw:[21.8,118.1,26.4,122.1],uk:[49.8,-8.7,60.9,1.8],jp:[24,122.9,45.6,146],kr:[33.1,124.6,38.7,131.9]};
+const RN={tw:"中華民國",uk:"英國",jp:"日本",kr:"韓國",nz:"紐西蘭"},RB={tw:[21.8,118.1,26.4,122.1],uk:[49.8,-8.7,60.9,1.8],jp:[24,122.9,45.6,146],kr:[33.1,124.6,38.7,131.9],nz:[-47.4,166.3,-34.1,178.7]};
 const inReg=(lat,lon)=>Object.keys(RB).find(r=>{const b=RB[r];return lat>=b[0]&&lat<=b[2]&&lon>=b[1]&&lon<=b[3]});
 function bounds(){const a=S.filter(p=>p.r===reg&&!p.wd);if(!a.length){const b=RB[reg];return{la0:b[0],lo0:b[1],la1:b[2],lo1:b[3]}}let la0=Math.min(...a.map(p=>p.lat)),la1=Math.max(...a.map(p=>p.lat)),lo0=Math.min(...a.map(p=>p.lon)),lo1=Math.max(...a.map(p=>p.lon));
  const pl=(la1-la0)*.08+.01,po=(lo1-lo0)*.08+.01;return{la0:la0-pl,la1:la1+pl,lo0:lo0-po,lo1:lo1+po}}
@@ -272,7 +272,7 @@ function initL(){if(!window.L){fallback("真實地圖載入失敗，先用簡易
 function fit(){if(useL&&LM){LM.invalidateSize();const B=bounds();LM.fitBounds([[B.la0,B.lo0],[B.la1,B.lo1]])}}
 const WG={};
 function era(r,y){if(y==null)return "年代不明";if(r==="tw")return y<1895?"清代":y<1945?"日治時期":"戰後";
- if(r==="jp")return y<1603?"江戶時代以前":y<1868?"江戶時代":y<1945?"明治到二戰":"戰後";if(r==="kr")return y<1392?"高麗與更早":y<1897?"朝鮮王朝":y<1945?"大韓帝國與日治時期":"戰後";return y<500?"史前與羅馬":y<1500?"中世紀":y<1900?"近代":"現代"}
+ if(r==="jp")return y<1603?"江戶時代以前":y<1868?"江戶時代":y<1945?"明治到二戰":"戰後";if(r==="nz")return y<1642?"毛利早期":y<1840?"早期接觸":y<1907?"殖民地時期":"現代";if(r==="kr")return y<1392?"高麗與更早":y<1897?"朝鮮王朝":y<1945?"大韓帝國與日治時期":"戰後";return y<500?"史前與羅馬":y<1500?"中世紀":y<1900?"近代":"現代"}
 function wurl(l,t){return `https://${l}.wikipedia.org/wiki/${encodeURIComponent(t.replace(/ /g,"_"))}`}
 function wd(x){const s=[[`維基百科：${x.w[1]}`,wurl(x.w[0],x.w[1])]];if(x.z&&x.w[0]!=="zh")s.unshift([`中文維基：${x.z}`,wurl("zh",x.z)]);s.push([`Wikidata：${x.q}`,`https://www.wikidata.org/wiki/${x.q}`]);
  return{id:x.q,r:x.r,c:x.c,wd:1,n:x.n,y:x.y!=null?String(x.y):"",d:"維基資料",e:era(x.r,x.y),lat:x.lat,lon:x.lon,t:x.d||(x.k||[]).join("、"),s,wl:x.z?["zh",x.z]:x.w}}
