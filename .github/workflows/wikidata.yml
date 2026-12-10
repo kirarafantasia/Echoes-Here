@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "23 4 * * 1"   # 每週一
   workflow_dispatch:
+    inputs:
+      mode: { description: "main（五個精選地區）、world（其他國家）或 all", required: false, default: "all" }
   push:
     paths: ["scripts/fetch_wikidata.py", ".github/workflows/wikidata.yml"]
 permissions:
@@ -11,12 +13,13 @@ concurrency: wikidata
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: python scripts/fetch_wikidata.py
+      - run: python scripts/fetch_wikidata.py "${MODE:-all}"
+        env: { MODE: "${{ github.event.inputs.mode }}" }
       - run: |
           git config user.name "echoes-data-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
