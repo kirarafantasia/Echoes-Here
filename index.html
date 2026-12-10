@@ -278,7 +278,7 @@ function initL(){if(!window.L){fallback("真實地圖載入失敗，先用簡易
  try{fig.classList.add("leaf");LM=L.map("lmap",{zoomControl:true});
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'})
    .on("tileload",()=>{tileOk=true}).on("tileerror",()=>{if(!tileOk)fallback("地圖底圖載入失敗（可能是網路或預覽視窗擋住），先用簡易圖顯示。")}).addTo(LM);
-  LG=L.layerGroup().addTo(LM);LM.on("click",e=>setMe(e.latlng.lat,e.latlng.lng,"模擬位置"));LM.on("moveend",()=>needTiles());
+  LG=L.layerGroup().addTo(LM);LM.on("click",e=>setMe(e.latlng.lat,e.latlng.lng,"模擬位置"));LM.on("moveend",()=>{needTiles();fillW()});
   useL=true;fig.classList.add("leaf");fit()}catch(e){fallback("真實地圖載入失敗，先用簡易圖顯示地點位置。")}}
 function fit(){if(useL&&LM){LM.invalidateSize();const B=bounds();LM.fitBounds([[B.la0,B.lo0],[B.la1,B.lo1]])}}
 const WG={};
@@ -292,16 +292,25 @@ async function loadReg(r){if(loaded[r]!==undefined)return;loaded[r]=null;$("#wst
  try{const res=await fetch(`data/${r}.json`,{cache:"no-cache"});if(!res.ok)throw 0;const a=await res.json();for(const x of a)S.push(wd(x));loaded[r]=a.length}
  catch(e){loaded[r]=0}
  wstat();eras();buildW();check();render()}
-function wstat(){const n=loaded[reg];$("#wstat").textContent=n===null?"正在載入維基資料…":n?`另外載入維基資料 ${n.toLocaleString()} 筆，地圖放大後會分開顯示。`:n===0?"維基資料載不到（在預覽視窗或離線時會這樣），先顯示精選地點。":"";
+function wstat(){const n=loaded[reg];$("#wstat").textContent=n===null?"正在載入維基資料…":n?`另外載入維基資料 ${n.toLocaleString()} 筆，${n>BIG?"資料很多，地圖放大到城市才會顯示":"地圖放大後會分開顯示"}。`:n===0?"維基資料載不到（在預覽視窗或離線時會這樣），先顯示精選地點。":"";
  const W=WP[reg];if(W&&W.idx&&$("#useP").checked)$("#wstat").textContent+=` 維基百科條目共 ${W.idx.total.toLocaleString()} 筆，地圖放大到城鎮或開始定位後，才載入附近的（目前 ${W.n.toLocaleString()} 筆）。`;
- const c=r=>S.filter(p=>p.r===r&&!p.wd).length+((SUM.wd[r]||{}).total||0)+((SUM.wp[r]||{}).kept||0);const ks=Object.keys(RN);$("#tot").textContent=`${ks.length} 個國家和地區，共 ${ks.reduce((t,r)=>t+c(r),0).toLocaleString()} 個地點`}
+ const cur={};for(const p of S)if(!p.wd)cur[p.r]=(cur[p.r]||0)+1;const c=r=>(cur[r]||0)+((SUM.wd[r]||{}).total||0)+((SUM.wp[r]||{}).kept||0);const ks=Object.keys(RN);$("#tot").textContent=`${ks.length} 個國家和地區，共 ${ks.reduce((t,r)=>t+c(r),0).toLocaleString()} 個地點`}
 function mk(p){if(!p.m){p.m=L.marker([p.lat,p.lon],{icon:L.divIcon({className:"wdot"+(p.wp?" wp":"")+(p.c==="聞"?" n":""),iconSize:p.wp?[11,11]:[14,14]}),title:p.n});p.m.on("click",()=>{sel=p.id;render()})}return p.m}
+/* 維基資料圖層：點數多的國家（例如美國）只把地圖看得到的格子放進叢集，避免一次建幾萬個標記卡住 */
+const BIG=12000,WT=.5,wk=(la,lo)=>`${Math.floor(la/WT)}_${Math.floor(lo/WT)}`;
 function buildW(){if(!useL||!LM)return;for(const k in WG)LM.removeLayer(WG[k]);
  if(!$("#useW").checked||!loaded[reg])return;
  if(!WG[reg]||WG[reg].yf!==yfKey()){if(WG[reg])WG[reg].clearLayers();const g=WG[reg]||(window.L.markerClusterGroup?L.markerClusterGroup({chunkedLoading:true,showCoverageOnHover:false,maxClusterRadius:45,disableClusteringAtZoom:16}):L.layerGroup());
-  const a=[];for(const p of S)if(p.wd&&!p.wp&&p.r===reg&&yok(p))a.push(mk(p));g.addLayers?g.addLayers(a):a.forEach(m=>g.addLayer(m));
+  const a=[];for(const p of S)if(p.wd&&!p.wp&&p.r===reg&&yok(p))a.push(p);
+  g.big=a.length>BIG;g.bt={};g.done=new Set();
+  if(g.big)for(const p of a)(g.bt[wk(p.lat,p.lon)]||(g.bt[wk(p.lat,p.lon)]=[])).push(p);
+  else g.addLayers?g.addLayers(a.map(mk)):a.forEach(p=>g.addLayer(mk(p)));
   g.yf=yfKey();WG[reg]=g}
- LM.addLayer(WG[reg])}
+ LM.addLayer(WG[reg]);fillW()}
+function fillW(){const g=WG[reg];if(!g||!g.big||!useL||!LM||LM.getZoom()<8||!$("#useW").checked)return;
+ const b=LM.getBounds(),add=[];
+ for(let a=Math.floor(b.getSouth()/WT);a<=Math.floor(b.getNorth()/WT);a++)for(let o=Math.floor(b.getWest()/WT);o<=Math.floor(b.getEast()/WT);o++){const k=`${a}_${o}`;if(g.done.has(k)||!g.bt[k])continue;g.done.add(k);for(const p of g.bt[k])add.push(mk(p))}
+ if(add.length)g.addLayers(add)}
 const yfKey=()=>`${YF.a}|${YF.b}|${YF.u}`;
 /* 維基百科條目：資料切成圖塊，只載入地圖看得到的範圍與你身邊的 */
 const WP={},SUM={wd:{},wp:{}};
@@ -410,7 +419,7 @@ Promise.all([fetch("data/summary.json").then(r=>r.json()).then(j=>SUM.wd=j),fetc
 fetch("data/regions.json",{cache:"no-cache"}).then(r=>r.ok?r.json():[]).then(a=>{a=a.filter(m=>!RN[m.k]).sort((x,y)=>x.n.localeCompare(y.n,"zh-Hant"));
  for(const m of a){RN[m.k]=m.n;RB[m.k]=m.b}
  $("#regW").innerHTML=a.map(m=>`<option value="${esc(m.k)}">${esc(m.n)}</option>`).join("");
- $("#reg").value=reg;if(!$("#reg").value)setReg("tw")fit();wstat()}).catch(()=>{});
+ $("#reg").value=reg;if(!$("#reg").value)setReg("tw");fit();wstat()}).catch(()=>{});
 initL();render();loadReg(reg);loadIdx(reg);
 }
 </script>
