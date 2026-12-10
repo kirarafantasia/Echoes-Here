@@ -1,0 +1,11 @@
+[
+{"q":"Q123171178","n":"Shirley Heights, Antigua and Barbuda","en":"Shirley Heights, Antigua and Barbuda","lat":17.00255,"lon":-61.7545,"r":"ag","d":"historic military compound in Antigua","w":["en","Shirley Heights, Antigua and Barbuda"],"z":"","c":"史","k":[]},
+{"q":"Q123376524","n":"Fort Berkeley","en":"Fort Berkeley","lat":17.00444,"lon":-61.76333,"r":"ag","d":"18th-century military fort in Antigua and Barbuda","w":["en","Fort Berkeley"],"z":"","c":"史","k":[]},
+{"q":"Q123577871","n":"Fort Charlotte","en":"Fort Charlotte","lat":17.0001,"lon":-61.7606,"r":"ag","d":"historic military fort in Antigua and Barbuda","w":["en","Fort Charlotte, Antigua and Barbuda"],"z":"","c":"史","y":1745,"k":[]},
+{"q":"Q124310652","n":"Clarence House","en":"Clarence House","lat":17.01,"lon":-61.76222,"r":"ag","d":"historic house in English Harbour, Antigua","w":["en","Clarence House, English Harbour"],"z":"","c":"史","y":1804,"k":[]},
+{"q":"Q124402010","n":"Antigua Naval Dockyard and Related Archaeological Sites","en":"Antigua Naval Dockyard and Related Archaeological Sites","lat":17.00455,"lon":-61.76007,"r":"ag","d":"World Heritage Site in Antigua and Barbuda","w":["en","Antigua Naval Dockyard and Related Archaeological Sites"],"z":"","c":"史","y":1704,"k":[]},
+{"q":"Q1435206","n":"纳尔逊船坞","en":"Nelson's Dockyard","lat":17.00833,"lon":-61.76444,"r":"ag","d":"cultural heritage site and marina in Antigua","w":["en","Nelson's Dockyard"],"z":"纳尔逊船坞","c":"史","k":[]},
+{"q":"Q39091437","n":"1974 Lesser Antilles earthquake","en":"1974 Lesser Antilles earthquake","lat":17.3,"lon":-62.0,"r":"ag","d":"earthquake off the coast of Antigua, Lesser Antilles","w":["en","1974 Lesser Antilles earthquake"],"z":"","c":"聞","y":1974,"k":["disaster","earthquake"]},
+{"q":"Q5140362","n":"Codrington Lagoon","en":"Codrington Lagoon","lat":17.65,"lon":-61.83333,"r":"ag","d":"lagoon in Antigua and Barbuda","w":["en","Codrington Lagoon"],"z":"","c":"史","k":[]},
+{"q":"Q87708331","n":"2019冠状病毒病安提瓜和巴布达疫情","en":"2020 COVID-19 pandemic in Antigua and Barbuda","lat":17.11667,"lon":-61.85,"r":"ag","d":"viral pandemic in Antigua and Barbuda","w":["en","COVID-19 pandemic in Antigua and Barbuda"],"z":"2019冠状病毒病安提瓜和巴布达疫情","c":"聞","y":2020,"k":["disease outbreak"]}
+]

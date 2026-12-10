@@ -42,6 +42,7 @@ button,select{font:inherit;font-size:16px;min-height:44px;padding:8px 14px;borde
 button.pri{background:var(--sky);color:#fff;border-color:transparent}
 button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
 .near h2{font-size:28px}
+.yf{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}.yf input[type=number]{width:6.5em;min-height:40px;font:inherit;padding:4px 8px}.yf label{display:flex;align-items:center;gap:6px;min-height:40px;cursor:pointer}.yf input[type=checkbox]{width:20px;height:20px;accent-color:var(--brick)}.yf button{min-height:40px;font:inherit;padding:4px 12px;cursor:pointer}
 .tg{display:flex;gap:16px;flex-wrap:wrap}.tg label{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer}.tg input{width:22px;height:22px;accent-color:var(--brick)}
 .near .yr{color:var(--brick);font-weight:700}
 .tag{display:inline-block;font-size:13px;font-weight:700;padding:0 8px;border-radius:6px;background:var(--brick);color:#fff}.tag.tn{background:var(--gold)}
@@ -63,14 +64,14 @@ footer{padding:24px max(5vw,16px) 40px;color:var(--mut);font-size:14px;max-width
 <body>
 <header>
   <h1>Echoes Here｜此地回聲</h1>
-  <p>走到古蹟或過去新聞事件的現場附近時，手機會提醒你這裡曾經發生過什麼事。歷史和新聞事件可以分開選要不要推播。目前有中華民國、英國、日本和韓國：<span id="tot"></span>。精選地點附上整理過的故事，其他地點來自維基數據（Wikidata）與維基百科上所有帶座標的條目，每則都附出處。</p>
+  <p>走到古蹟或過去新聞事件的現場附近時，手機會提醒你這裡曾經發生過什麼事。歷史和新聞事件可以分開選要不要推播。目前有世界各國：<span id="tot"></span>。精選地點附上整理過的故事，其他地點來自維基數據（Wikidata）與維基百科上所有帶座標的條目，每則都附出處。</p>
 </header>
 
 <main class="band">
   <div class="top">
     <div><div class="fig" id="fig" aria-label="歷史地點地圖，點一下可以把自己的位置放在那裡試試看"><div id="lmap"></div><svg id="map"></svg></div><div class="mapnote" id="mapnote"></div><div class="mapnote" id="wstat"></div></div>
     <section class="panel" aria-live="polite">
-      <label>地區 <select id="reg"><option value="tw">中華民國</option><option value="uk">英國</option><option value="jp">日本</option><option value="kr">韓國</option></select></label>
+      <label>地區 <select id="reg"><optgroup label="精選地區（含維基百科所有條目）"><option value="tw">中華民國</option><option value="uk">英國</option><option value="jp">日本</option><option value="kr">韓國</option><option value="nz">紐西蘭</option></optgroup><optgroup id="regW" label="其他國家（維基資料）"></optgroup></select></label>
       <div class="status" id="status">還沒開始定位。</div>
       <div class="ctrl">
         <button class="pri" id="go">開始定位與通知</button>
@@ -84,6 +85,11 @@ footer{padding:24px max(5vw,16px) 40px;color:var(--mut);font-size:14px;max-width
         <label><input type="checkbox" id="useW" checked>包含維基資料</label>
         <label><input type="checkbox" id="useP" checked>包含維基百科條目</label>
         <label><input type="checkbox" id="pushP">推播維基百科條目</label>
+      </div>
+      <div class="yf" role="group" aria-label="依西元年份篩選">
+        <span>西元</span><input id="y0" type="number" inputmode="numeric" placeholder="最早" aria-label="最早年份"><span>年到</span><input id="y1" type="number" inputmode="numeric" placeholder="最晚" aria-label="最晚年份"><span>年</span>
+        <label><input type="checkbox" id="yU" checked>含年代不明</label>
+        <button type="button" id="yC">清除</button>
       </div>
       <div class="note">若瀏覽器不允許定位（例如在預覽視窗裡），可以直接點地圖任一處，假裝自己走到那裡，一樣會跳出提醒。</div>
       <div class="near" id="near"></div>
@@ -104,7 +110,7 @@ footer{padding:24px max(5vw,16px) 40px;color:var(--mut);font-size:14px;max-width
 </section>
 
 <footer>
-  地點座標取自維基百科或依地址估計（標示「約略位置」者），僅供提醒用，實際位置請以現場為準。維基資料每週從 Wikidata 自動更新（中華民國、英國、日本與韓國的文化資產，以及有座標的歷史與新聞事件）；維基百科條目每週從中文維基（中華民國）、英文維基（英國）、日文維基（日本）與韓文維基（韓國）所有帶座標的條目更新，並用 Wikidata 補上年份，摘要來自維基百科，依 CC BY-SA 授權。地圖底圖 © OpenStreetMap 貢獻者。內容整理自文末各則出處，若發現錯誤歡迎回報。
+  地點座標取自維基百科或依地址估計（標示「約略位置」者），僅供提醒用，實際位置請以現場為準。維基資料每週從 Wikidata 自動更新（中華民國、英國、日本、韓國與紐西蘭的文化資產，以及有座標的歷史與新聞事件；其他國家收有英文或中文維基百科條目的文化資產與事件）；維基百科條目每週從中文維基（中華民國）、英文維基（英國）、日文維基（日本）、韓文維基（韓國）與英文維基（紐西蘭）所有帶座標的條目更新，並用 Wikidata 補上年份，摘要來自維基百科，依 CC BY-SA 授權。地圖底圖 © OpenStreetMap 貢獻者。內容整理自文末各則出處，若發現錯誤歡迎回報。
 </footer>
 <div id="toast" role="status"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -253,12 +259,17 @@ function nearest(a,lat,lon){let b=null,bd=Infinity;for(const p of a){const d=dis
 function dist(a,b,c,d){const R=6371e3,r=Math.PI/180,x=(c-a)*r,y=(d-b)*r,h=Math.sin(x/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
 const fmt=m=>m<1000?Math.round(m)+" 公尺":(m/1000).toFixed(1)+" 公里";
 let reg=store.get("eh-reg","tw");$("#reg").value=reg;
-const on=p=>!p.wd||(p.wp?$("#useP").checked:$("#useW").checked);
+/* 西元年份篩選：p.yn 是從 y 取出的數字年份（「1910s」→1910，「清代」→沒有） */
+const yn=p=>{if(p.yn===undefined){const m=/^-?\d{1,4}/.exec(p.y||"");p.yn=m?+m[0]:null}return p.yn};
+const YF={a:null,b:null,u:true};
+const yok=p=>{const y=yn(p);if(y==null)return YF.u||(YF.a==null&&YF.b==null);return(YF.a==null||y>=YF.a)&&(YF.b==null||y<=YF.b)};
+const on=p=>(!p.wd||(p.wp?$("#useP").checked:$("#useW").checked))&&yok(p);
 const RS=()=>S.filter(p=>p.r===reg&&on(p)),HEX={b:"#b5342a",g:"#c98a14",s:"#1f6fc2"};
 const svg=$("#map"),fig=$("#fig");let P,LM=null,LG=null,useL=false,tileOk=false;
-const RN={tw:"中華民國",uk:"英國",jp:"日本",kr:"韓國"},RB={tw:[21.8,118.1,26.4,122.1],uk:[49.8,-8.7,60.9,1.8],jp:[24,122.9,45.6,146],kr:[33.1,124.6,38.7,131.9]};
-const inReg=(lat,lon)=>Object.keys(RB).find(r=>{const b=RB[r];return lat>=b[0]&&lat<=b[2]&&lon>=b[1]&&lon<=b[3]});
-function bounds(){const a=S.filter(p=>p.r===reg&&!p.wd);if(!a.length){const b=RB[reg];return{la0:b[0],lo0:b[1],la1:b[2],lo1:b[3]}}let la0=Math.min(...a.map(p=>p.lat)),la1=Math.max(...a.map(p=>p.lat)),lo0=Math.min(...a.map(p=>p.lon)),lo1=Math.max(...a.map(p=>p.lon));
+const RN={tw:"中華民國",uk:"英國",jp:"日本",kr:"韓國",nz:"紐西蘭"},RB={tw:[21.8,118.1,26.4,122.1],uk:[49.8,-8.7,60.9,1.8],jp:[24,122.9,45.6,146],kr:[33.1,124.6,38.7,131.9],nz:[-47.4,166.3,-34.1,178.7]};
+/* 定位時判斷在哪個國家：包含這個點的範圍裡，面積最小的那個 */
+const inReg=(lat,lon)=>{let best=null,ba=Infinity;for(const r in RB){const b=RB[r];if(lat>=b[0]&&lat<=b[2]&&lon>=b[1]&&lon<=b[3]){const a=(b[2]-b[0])*(b[3]-b[1]);if(a<ba){ba=a;best=r}}}return best};
+function bounds(){const a=S.filter(p=>p.r===reg&&!p.wd);if(!a.length){const b=RB[reg]||[-50,-170,70,170];return{la0:b[0],lo0:b[1],la1:b[2],lo1:b[3]}}let la0=Math.min(...a.map(p=>p.lat)),la1=Math.max(...a.map(p=>p.lat)),lo0=Math.min(...a.map(p=>p.lon)),lo1=Math.max(...a.map(p=>p.lon));
  const pl=(la1-la0)*.08+.01,po=(lo1-lo0)*.08+.01;return{la0:la0-pl,la1:la1+pl,lo0:lo0-po,lo1:lo1+po}}
 function proj(W,H){const B=bounds(),K=Math.cos((B.la0+B.la1)/2*Math.PI/180),sw=(B.lo1-B.lo0)*K,sh=B.la1-B.la0,s=Math.min((W-40)/sw,(H-40)/sh),ox=(W-sw*s)/2,oy=(H-sh*s)/2;
  return{x:lo=>ox+(lo-B.lo0)*K*s,y:la=>oy+(B.la1-la)*s,lo:x=>B.lo0+(x-ox)/s/K,la:y=>B.la1-(y-oy)/s,m:s/111320}}
@@ -267,12 +278,12 @@ function initL(){if(!window.L){fallback("真實地圖載入失敗，先用簡易
  try{fig.classList.add("leaf");LM=L.map("lmap",{zoomControl:true});
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'})
    .on("tileload",()=>{tileOk=true}).on("tileerror",()=>{if(!tileOk)fallback("地圖底圖載入失敗（可能是網路或預覽視窗擋住），先用簡易圖顯示。")}).addTo(LM);
-  LG=L.layerGroup().addTo(LM);LM.on("click",e=>setMe(e.latlng.lat,e.latlng.lng,"模擬位置"));LM.on("moveend",()=>needTiles());
+  LG=L.layerGroup().addTo(LM);LM.on("click",e=>setMe(e.latlng.lat,e.latlng.lng,"模擬位置"));LM.on("moveend",()=>{needTiles();fillW()});
   useL=true;fig.classList.add("leaf");fit()}catch(e){fallback("真實地圖載入失敗，先用簡易圖顯示地點位置。")}}
 function fit(){if(useL&&LM){LM.invalidateSize();const B=bounds();LM.fitBounds([[B.la0,B.lo0],[B.la1,B.lo1]])}}
 const WG={};
 function era(r,y){if(y==null)return "年代不明";if(r==="tw")return y<1895?"清代":y<1945?"日治時期":"戰後";
- if(r==="jp")return y<1603?"江戶時代以前":y<1868?"江戶時代":y<1945?"明治到二戰":"戰後";if(r==="kr")return y<1392?"高麗與更早":y<1897?"朝鮮王朝":y<1945?"大韓帝國與日治時期":"戰後";return y<500?"史前與羅馬":y<1500?"中世紀":y<1900?"近代":"現代"}
+ if(r==="jp")return y<1603?"江戶時代以前":y<1868?"江戶時代":y<1945?"明治到二戰":"戰後";if(r==="nz")return y<1642?"毛利早期":y<1840?"早期接觸":y<1907?"殖民地時期":"現代";if(r==="kr")return y<1392?"高麗與更早":y<1897?"朝鮮王朝":y<1945?"大韓帝國與日治時期":"戰後";if(r==="uk")return y<500?"史前與羅馬":y<1500?"中世紀":y<1900?"近代":"現代";return y<500?"古代":y<1500?"中世紀":y<1900?"近代":"現代"}
 function wurl(l,t){return `https://${l}.wikipedia.org/wiki/${encodeURIComponent(t.replace(/ /g,"_"))}`}
 function wd(x){const s=[[`維基百科：${x.w[1]}`,wurl(x.w[0],x.w[1])]];if(x.z&&x.w[0]!=="zh")s.unshift([`中文維基：${x.z}`,wurl("zh",x.z)]);s.push([`Wikidata：${x.q}`,`https://www.wikidata.org/wiki/${x.q}`]);
  return{id:x.q,r:x.r,c:x.c,wd:1,n:x.n,y:x.y!=null?String(x.y):"",d:"維基資料",e:era(x.r,x.y),lat:x.lat,lon:x.lon,t:x.d||(x.k||[]).join("、"),s,wl:x.z?["zh",x.z]:x.w}}
@@ -281,16 +292,26 @@ async function loadReg(r){if(loaded[r]!==undefined)return;loaded[r]=null;$("#wst
  try{const res=await fetch(`data/${r}.json`,{cache:"no-cache"});if(!res.ok)throw 0;const a=await res.json();for(const x of a)S.push(wd(x));loaded[r]=a.length}
  catch(e){loaded[r]=0}
  wstat();eras();buildW();check();render()}
-function wstat(){const n=loaded[reg];$("#wstat").textContent=n===null?"正在載入維基資料…":n?`另外載入維基資料 ${n.toLocaleString()} 筆，地圖放大後會分開顯示。`:n===0?"維基資料載不到（在預覽視窗或離線時會這樣），先顯示精選地點。":"";
+function wstat(){const n=loaded[reg];$("#wstat").textContent=n===null?"正在載入維基資料…":n?`另外載入維基資料 ${n.toLocaleString()} 筆，${n>BIG?"資料很多，地圖放大到城市才會顯示":"地圖放大後會分開顯示"}。`:n===0?"維基資料載不到（在預覽視窗或離線時會這樣），先顯示精選地點。":"";
  const W=WP[reg];if(W&&W.idx&&$("#useP").checked)$("#wstat").textContent+=` 維基百科條目共 ${W.idx.total.toLocaleString()} 筆，地圖放大到城鎮或開始定位後，才載入附近的（目前 ${W.n.toLocaleString()} 筆）。`;
- const c=r=>S.filter(p=>p.r===r&&!p.wd).length+((SUM.wd[r]||{}).total||0)+((SUM.wp[r]||{}).kept||0);$("#tot").textContent=Object.entries(RN).map(([r,n])=>`${n} ${c(r).toLocaleString()} 個`).join("、")+"地點"}
+ const cur={};for(const p of S)if(!p.wd)cur[p.r]=(cur[p.r]||0)+1;const c=r=>(cur[r]||0)+((SUM.wd[r]||{}).total||0)+((SUM.wp[r]||{}).kept||0);const ks=Object.keys(RN);$("#tot").textContent=`${ks.length} 個國家和地區，共 ${ks.reduce((t,r)=>t+c(r),0).toLocaleString()} 個地點`}
+function mk(p){if(!p.m){p.m=L.marker([p.lat,p.lon],{icon:L.divIcon({className:"wdot"+(p.wp?" wp":"")+(p.c==="聞"?" n":""),iconSize:p.wp?[11,11]:[14,14]}),title:p.n});p.m.on("click",()=>{sel=p.id;render()})}return p.m}
+/* 維基資料圖層：點數多的國家（例如美國）只把地圖看得到的格子放進叢集，避免一次建幾萬個標記卡住 */
+const BIG=12000,WT=.5,wk=(la,lo)=>`${Math.floor(la/WT)}_${Math.floor(lo/WT)}`;
 function buildW(){if(!useL||!LM)return;for(const k in WG)LM.removeLayer(WG[k]);
  if(!$("#useW").checked||!loaded[reg])return;
- if(!WG[reg]){const g=window.L.markerClusterGroup?L.markerClusterGroup({chunkedLoading:true,showCoverageOnHover:false,maxClusterRadius:45,disableClusteringAtZoom:16}):L.layerGroup();
-  for(const p of S)if(p.wd&&!p.wp&&p.r===reg){const m=L.marker([p.lat,p.lon],{icon:L.divIcon({className:"wdot"+(p.c==="聞"?" n":""),iconSize:[14,14]}),title:p.n});
-   m.on("click",e=>{sel=p.id;render()});g.addLayer(m)}
-  WG[reg]=g}
- LM.addLayer(WG[reg])}
+ if(!WG[reg]||WG[reg].yf!==yfKey()){if(WG[reg])WG[reg].clearLayers();const g=WG[reg]||(window.L.markerClusterGroup?L.markerClusterGroup({chunkedLoading:true,showCoverageOnHover:false,maxClusterRadius:45,disableClusteringAtZoom:16}):L.layerGroup());
+  const a=[];for(const p of S)if(p.wd&&!p.wp&&p.r===reg&&yok(p))a.push(p);
+  g.big=a.length>BIG;g.bt={};g.done=new Set();
+  if(g.big)for(const p of a)(g.bt[wk(p.lat,p.lon)]||(g.bt[wk(p.lat,p.lon)]=[])).push(p);
+  else g.addLayers?g.addLayers(a.map(mk)):a.forEach(p=>g.addLayer(mk(p)));
+  g.yf=yfKey();WG[reg]=g}
+ LM.addLayer(WG[reg]);fillW()}
+function fillW(){const g=WG[reg];if(!g||!g.big||!useL||!LM||LM.getZoom()<8||!$("#useW").checked)return;
+ const b=LM.getBounds(),add=[];
+ for(let a=Math.floor(b.getSouth()/WT);a<=Math.floor(b.getNorth()/WT);a++)for(let o=Math.floor(b.getWest()/WT);o<=Math.floor(b.getEast()/WT);o++){const k=`${a}_${o}`;if(g.done.has(k)||!g.bt[k])continue;g.done.add(k);for(const p of g.bt[k])add.push(mk(p))}
+ if(add.length)g.addLayers(add)}
+const yfKey=()=>`${YF.a}|${YF.b}|${YF.u}`;
 /* 維基百科條目：資料切成圖塊，只載入地圖看得到的範圍與你身邊的 */
 const WP={},SUM={wd:{},wp:{}};
 async function loadIdx(r){if(WP[r])return;const W=WP[r]={idx:null,got:new Set(),n:0,g:null};
@@ -300,6 +321,7 @@ function wpx(x,r,l){const s=[[`維基百科：${x.t||x.n}`,wurl(l,x.t||x.n)]];if
  return{id:x.i,r,c:x.c,wd:1,wp:1,n:x.n,y:x.y!=null?String(x.y):"",d:"維基百科",e:era(r,x.y),lat:x.lat,lon:x.lon,t:x.d||(x.k||[]).join("、"),s,wl:[l,x.t||x.n]}}
 function wpGroup(r){const W=WP[r];if(!W.g&&useL&&LM)W.g=window.L.markerClusterGroup?L.markerClusterGroup({chunkedLoading:true,showCoverageOnHover:false,maxClusterRadius:50,disableClusteringAtZoom:17,
   iconCreateFunction:c=>L.divIcon({html:`<div><span>${c.getChildCount()}</span></div>`,className:"marker-cluster wpc",iconSize:[36,36]})}):L.layerGroup();return W.g}
+function refilterWP(){for(const r in WP){const W=WP[r];if(!W.g)continue;W.g.clearLayers();W.g.addLayers(S.filter(p=>p.wp&&p.r===r&&yok(p)).map(mk))}}
 function showWP(){if(!useL||!LM)return;for(const r in WP)if(WP[r].g)LM.removeLayer(WP[r].g);const W=WP[reg];if(W&&$("#useP").checked&&wpGroup(reg))LM.addLayer(W.g)}
 const tk=(la,lo,T)=>`${Math.floor(la/T)}_${Math.floor(lo/T)}`;
 function needTiles(){const W=WP[reg];if(!W||!W.idx||!$("#useP").checked)return;const T=W.idx.tile,want=new Set(),add=(s,w,n,e)=>{for(let a=Math.floor(s/T);a<=Math.floor(n/T);a++)for(let o=Math.floor(w/T);o<=Math.floor(e/T);o++)want.add(`${a}_${o}`)};
@@ -309,7 +331,7 @@ function needTiles(){const W=WP[reg];if(!W||!W.idx||!$("#useP").checked)return;c
 async function loadTile(r,key){const W=WP[r];
  try{const res=await fetch(`data/wp/${r}/${key}.json`);if(!res.ok)throw 0;const a=(await res.json()).map(x=>wpx(x,r,W.idx.wiki));
   for(const p of a)S.push(p);W.n+=a.length;
-  if(useL&&LM&&wpGroup(r))W.g.addLayers(a.map(p=>{const m=L.marker([p.lat,p.lon],{icon:L.divIcon({className:"wdot wp"+(p.c==="聞"?" n":""),iconSize:[11,11]}),title:p.n});m.on("click",()=>{sel=p.id;render()});return m}));
+  if(useL&&LM&&wpGroup(r))W.g.addLayers(a.filter(yok).map(mk));
   if(r===reg)showWP()}
  catch(e){W.got.delete(key)}
  clearTimeout(loadTile.h);loadTile.h=setTimeout(()=>{wstat();eras();check();render()},150)}
@@ -386,7 +408,18 @@ for(const k of ["pushH","pushN"])$("#"+k).addEventListener("change",e=>store.set
 $("#useP").checked=store.get("eh-useP",true);$("#pushP").checked=store.get("eh-pushP",false);
 $("#useP").addEventListener("change",e=>{store.set("eh-useP",e.target.checked);notified.clear();showWP();needTiles();wstat();eras();render()});
 $("#pushP").addEventListener("change",e=>store.set("eh-pushP",e.target.checked));
+function readYF(){const v=id=>{const t=$(id).value.trim();return t===""||isNaN(+t)?null:Math.round(+t)};YF.a=v("#y0");YF.b=v("#y1");YF.u=$("#yU").checked;
+ if(YF.a!=null&&YF.b!=null&&YF.a>YF.b)[YF.a,YF.b]=[YF.b,YF.a];store.set("eh-yf",{a:YF.a,b:YF.b,u:YF.u})}
+function applyYF(){readYF();notified.clear();shown=60;buildW();refilterWP();eras();render()}
+{const f=store.get("eh-yf",{});if(f.a!=null)$("#y0").value=f.a;if(f.b!=null)$("#y1").value=f.b;$("#yU").checked=f.u!==false;readYF()}
+for(const id of ["#y0","#y1"])$(id).addEventListener("input",()=>{clearTimeout(applyYF.h);applyYF.h=setTimeout(applyYF,350)});
+$("#yU").addEventListener("change",applyYF);$("#yC").addEventListener("click",()=>{$("#y0").value="";$("#y1").value="";$("#yU").checked=true;applyYF()});
 Promise.all([fetch("data/summary.json").then(r=>r.json()).then(j=>SUM.wd=j),fetch("data/wp/summary.json").then(r=>r.json()).then(j=>SUM.wp=j)].map(p=>p.catch(()=>{}))).then(wstat);
+/* 其他國家的清單在 data/regions.json（每週和 Wikidata 一起更新） */
+fetch("data/regions.json",{cache:"no-cache"}).then(r=>r.ok?r.json():[]).then(a=>{a=a.filter(m=>!RN[m.k]).sort((x,y)=>x.n.localeCompare(y.n,"zh-Hant"));
+ for(const m of a){RN[m.k]=m.n;RB[m.k]=m.b}
+ $("#regW").innerHTML=a.map(m=>`<option value="${esc(m.k)}">${esc(m.n)}</option>`).join("");
+ $("#reg").value=reg;if(!$("#reg").value)setReg("tw");fit();wstat()}).catch(()=>{});
 initL();render();loadReg(reg);loadIdx(reg);
 }
 </script>

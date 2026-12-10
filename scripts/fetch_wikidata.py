@@ -85,17 +85,90 @@ REGIONS = {
     "uk": {"country": "Q145", "wiki": "en", "boxes": [((-9, la), (2.5, la + 1)) for la in range(49, 61)]},
     "jp": {"country": "Q17", "wiki": "ja", "boxes": [((122, la), (154, la + 1)) for la in range(20, 46)]},
     "kr": {"country": "Q884", "wiki": "ko", "boxes": [((124, 33), (132, 35.5)), ((124, 35.5), (132, 39))]},
+    "nz": {"country": "Q664", "wiki": "en", "boxes": [((166, -48), (179, -41)), ((166, -41), (179, -34)), ((-177, -45), (-176, -43))]},
 }
 import os; os.makedirs("data", exist_ok=True)
-summary = {}
-for reg, cfg in REGIONS.items():
-    items = {}
-    for sw, ne in cfg["boxes"]:
-        rows = sparql(heritage_q(cfg["country"], sw, ne, cfg["wiki"])); print(reg, "heritage", sw, len(rows)); collect(rows, reg, cfg["wiki"], "h", items); time.sleep(2)
-    rows = sparql(event_q(cfg["country"], cfg["wiki"])); print(reg, "events", len(rows)); collect(rows, reg, cfg["wiki"], "e", items)
-    out = finish(items)
+MODE = sys.argv[1] if len(sys.argv) > 1 else "all"   # main＝只更新上面五個地區、world＝只更新其他國家、all＝全部
+try: summary = json.load(open("data/summary.json"))
+except Exception: summary = {}
+
+def write(reg, out):
     with open(f"data/{reg}.json", "w", encoding="utf-8") as f:
         f.write("[\n" + ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in out) + "\n]\n")
     summary[reg] = {"total": len(out), "history": sum(x["c"] == "史" for x in out), "news": sum(x["c"] == "聞" for x in out)}
-    print(reg, summary[reg])
+
+if MODE in ("main", "all"):
+    for reg, cfg in REGIONS.items():
+        items = {}
+        for sw, ne in cfg["boxes"]:
+            rows = sparql(heritage_q(cfg["country"], sw, ne, cfg["wiki"])); print(reg, "heritage", sw, len(rows)); collect(rows, reg, cfg["wiki"], "h", items); time.sleep(2)
+        rows = sparql(event_q(cfg["country"], cfg["wiki"])); print(reg, "events", len(rows)); collect(rows, reg, cfg["wiki"], "e", items)
+        write(reg, finish(items)); print(reg, summary[reg])
+
+# ---------- 其他所有國家：用經緯度格子掃全世界，再依 Wikidata 的國家（P17）分檔 ----------
+# 只收有英文或中文維基百科條目的項目；出處是那篇條目與 Wikidata。
+HANDLED = {cfg["country"] for cfg in REGIONS.values()}
+
+def countries():
+    rows = sparql("""SELECT ?c ?iso ?zt ?zh ?en WHERE { ?c wdt:P31 wd:Q3624078; wdt:P297 ?iso.
+      FILTER NOT EXISTS{?c wdt:P576 ?end}
+      OPTIONAL{?c rdfs:label ?zt FILTER(lang(?zt)="zh-tw")} OPTIONAL{?c rdfs:label ?zh FILTER(lang(?zh)="zh-hant")}
+      OPTIONAL{?c rdfs:label ?en FILTER(lang(?en)="en")} }""")
+    out = {}
+    for r in rows:
+        q = r["c"].rsplit("/", 1)[1]
+        if q in HANDLED or q in out: continue
+        out[q] = {"k": r["iso"].lower(), "n": r.get("zt") or r.get("zh") or r.get("en") or r["iso"], "en": r.get("en", "")}
+    return out
+
+def world_q(w, s, e, n):
+    return f"""SELECT ?i ?c ?cty ?ew ?zw ?zl ?el ?zd ?ed ?inc ?t ?tyl ?h WHERE {{
+ {box((w, s), (e, n))}
+ ?i wdt:P17 ?cty.
+ {{ ?i wdt:P1435 ?h. OPTIONAL{{?i wdt:P571 ?inc}} }} UNION {{ ?i wdt:P585|wdt:P580 ?t; wdt:P31 ?ty. ?ty rdfs:label ?tyl FILTER(lang(?tyl)="en") }}
+ OPTIONAL{{?ea schema:about ?i; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?ew.}}
+ OPTIONAL{{?za schema:about ?i; schema:isPartOf <https://zh.wikipedia.org/>; schema:name ?zw.}}
+ FILTER(BOUND(?ew) || BOUND(?zw))
+ OPTIONAL{{?i rdfs:label ?zl FILTER(lang(?zl)="zh-tw")}} OPTIONAL{{?i rdfs:label ?el FILTER(lang(?el)="en")}}
+ OPTIONAL{{?i schema:description ?zd FILTER(lang(?zd)="zh-tw")}} OPTIONAL{{?i schema:description ?ed FILTER(lang(?ed)="en")}} }}"""
+
+def world_tile(w, s, e, n, rows, depth=0):
+    try:
+        got = sparql(world_q(w, s, e, n), tries=2 if depth < 4 else 4)
+    except RuntimeError:
+        if depth >= 4: print("  give up", w, s, e, n, file=sys.stderr); return
+        mw, ms = (w + e) / 2, (s + n) / 2
+        for b in ((w, s, mw, ms), (mw, s, e, ms), (w, ms, mw, n), (mw, ms, e, n)): world_tile(*b, rows, depth + 1)
+        return
+    if got: print(f"  world {w},{s} +{len(got)}", flush=True)
+    rows.extend(got); time.sleep(1)
+
+if MODE in ("world", "all"):
+    cty = countries(); print("countries", len(cty))
+    rows = []
+    for la in range(-60, 80, 10):
+        for lo in range(-180, 180, 10): world_tile(lo, la, lo + 10, la + 10, rows)
+    # 一個項目同時屬於已處理的五國之一（例如 P17 有兩個國家），就不放進其他國家
+    owners = {}
+    for r in rows: owners.setdefault(r["i"], set()).add(r["cty"].rsplit("/", 1)[1])
+    per = {}
+    for r in rows:
+        q = r["cty"].rsplit("/", 1)[1]
+        if q not in cty or owners[r["i"]] & HANDLED: continue
+        wiki, wt = ("en", r["ew"]) if r.get("ew") else ("zh", r["zw"])
+        r = dict(r, wt=wt, zt=r.get("zw", ""))
+        collect([r], cty[q]["k"], wiki, "h" if r.get("h") else "e", per.setdefault(q, {}))
+    meta = []
+    for q, c in cty.items():
+        out = finish(per.get(q, {}))
+        if not out: continue
+        write(c["k"], out)
+        la = sorted(x["lat"] for x in out); lo = sorted(x["lon"] for x in out)
+        pc = lambda a, f: a[min(len(a) - 1, int(len(a) * f))]
+        meta.append({"k": c["k"], "n": c["n"], "en": c["en"], "total": len(out),
+                     "b": [pc(la, .02), pc(lo, .02), pc(la, .98), pc(lo, .98)]})
+    meta.sort(key=lambda m: m["en"])
+    with open("data/regions.json", "w", encoding="utf-8") as f: json.dump(meta, f, ensure_ascii=False, separators=(",", ":"))
+    print("world countries with data", len(meta), "items", sum(m["total"] for m in meta))
+
 with open("data/summary.json", "w") as f: json.dump(summary, f)
