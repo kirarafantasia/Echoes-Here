@@ -243,7 +243,6 @@
 {"i":"en73957599","n":"Dussindale & Hellesdon Rovers F.C.","lat":52.67684,"lon":1.25792,"c":"史","q":"Q119449424","d":"Football club","k":["association football club"]},
 {"i":"en76454255","n":"Carrow Works","lat":52.62,"lon":1.31,"c":"史","q":"Q125170146","y":1854,"d":"Former factory in Norwich, England","k":["factory"]},
 {"i":"en79534095","n":"Bethel Hospital, Norwich","lat":52.62798,"lon":1.28955,"c":"史","q":"Q133837131","d":"Former psychiatric hospital in Norwich, England","k":["hospital"]},
-{"i":"en79549663","n":"Chapelfield Gardens","lat":52.6273,"lon":1.2873,"c":"史","q":"Q133522871","d":"Public park in Norwich, England","k":["park"]},
 {"i":"en81190807","n":"Whitefriars Bridge","lat":52.63426,"lon":1.3004,"c":"史","q":"Q136476774","d":"Bridge in Norwich, England","k":["bridge"]},
 {"i":"en81192596","n":"Carrow Bridge","lat":52.62118,"lon":1.30644,"c":"史","q":"Q136385964","d":"Bridge in Norwich, England","k":["bridge"]},
 {"i":"en81267344","n":"Chapelfield well mass grave","lat":52.62543,"lon":1.29103,"c":"史","q":"Q136541353","d":"Mass grave in Norwich, England","k":["mass grave"]},
@@ -263,5 +262,6 @@
 {"i":"en83998283","n":"Buckenham Ferry Windmill","lat":52.58639,"lon":1.47306,"c":"史","q":"Q123900796","d":"Windmill in Norfolk, England","k":["tower mill"]},
 {"i":"en84086010","n":"St Martin at Bale","lat":52.62654,"lon":1.29744,"c":"史","q":"Q141446729","d":"Demolished medieval church in Norwich, England","k":["parish church"]},
 {"i":"en84120371","n":"All Saints Fyebriggate","lat":52.63682,"lon":1.29698,"c":"史","q":"Q141488706","d":"Demolished church in Norwich, England","k":["parish church"]},
-{"i":"en84197049","n":"Dydall's Mill, Hoveton","lat":52.70167,"lon":1.44056,"c":"史","q":"Q141430531","d":"Tower mill in Hoveton, Norfolk, England","k":["tower mill"]}
+{"i":"en84197049","n":"Dydall's Mill, Hoveton","lat":52.70167,"lon":1.44056,"c":"史","q":"Q141430531","d":"Tower mill in Hoveton, Norfolk, England","k":["tower mill"]},
+{"i":"en85032126","n":"St Vedast's Church, Norwich","lat":52.62887,"lon":1.30156,"c":"史","d":"Lost church in Norwich, England"}
 ]

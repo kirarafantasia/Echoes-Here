@@ -102,7 +102,7 @@
 {"i":"en1840352","n":"Subcity Radio","lat":55.8722,"lon":-4.2888,"c":"史","q":"Q7630924","d":"Radio station in Scotland","k":["radio station"]},
 {"i":"en1864242","n":"Archdiocese of Glasgow (historic)","lat":55.866,"lon":-4.257,"c":"史","q":"Q15187215","y":1492,"d":"Diocese of the Scottish church","k":["defunct Roman Catholic diocese"]},
 {"i":"en2044421","n":"Glasgow University Library","lat":55.8733,"lon":-4.289,"c":"史","q":"Q5566950","y":1451,"d":"Library in Glasgow, Scotland","k":["library"]},
-{"i":"en2068827","n":"Drumchapel Amateur F.C.","lat":55.92556,"lon":-4.41583,"c":"史","q":"Q5309134","y":1950,"d":"Association football club in Glasgow City, Scotland","k":["association football club"]},
+{"i":"en2068827","n":"Drumchapel Amateurs F.C.","lat":55.92556,"lon":-4.41583,"c":"史","q":"Q5309134","y":1950,"d":"Association football club in Glasgow City, Scotland","k":["association football club"]},
 {"i":"en2081636","n":"Glasgow Science Centre","lat":55.85854,"lon":-4.2938,"c":"史","q":"Q1807508","y":2001,"d":"Science centre in Glasgow, Scotland","k":["museum","nonprofit organization"]},
 {"i":"en2084895","n":"Trinity High School, Renfrew","lat":55.877,"lon":-4.387,"c":"史","q":"Q7842839","d":"Roman Catholic high school in Renfrew, Scotland","k":["Catholic school","high school"]},
 {"i":"en2092837","n":"Renfrew (district)","lat":55.83333,"lon":-4.5,"c":"史","q":"Q7313155","d":"Former local government area in Scotland","k":["Scottish district"]},
@@ -512,7 +512,7 @@
 {"i":"en36627133","n":"Amaryllis (restaurant)","lat":55.88,"lon":-4.3,"c":"史","q":"Q4740363","y":2001,"d":"Restaurant in Glasgow, Scotland","k":["former restaurant","restaurant"]},
 {"i":"en36760102","n":"Westmarch, Paisley","lat":55.8529,"lon":-4.446,"c":"史","q":"Q7989066","y":1883,"d":"Former football stadium in Paisley, Scotland","k":["stadium"]},
 {"i":"en36861247","n":"10 Elmbank Gardens","lat":55.86489,"lon":-4.26993,"c":"史","q":"Q5366428","y":1973,"d":"Commercial building in Glasgow, Scotland","k":["hotel","mixed-use building"]},
-{"i":"en37026519","n":"James Watt Street fire","lat":55.8575,"lon":-4.2641,"c":"史","q":"Q6145217","d":"Factory fire in Scotland","k":["conflagration"]},
+{"i":"en37026519","n":"James Watt Street fire","lat":55.8575,"lon":-4.2641,"c":"史","q":"Q6145217","y":1968,"d":"Factory fire in Scotland","k":["conflagration"]},
 {"i":"en37091624","n":"1902 Ibrox disaster","lat":55.8534,"lon":-4.3103,"c":"史","q":"Q1656048","y":1902,"d":"Stadium structural failure in Glasgow, Scotland","k":["structural failure"]},
 {"i":"en37749507","n":"Classic Grand","lat":55.85795,"lon":-4.2573,"c":"史","q":"Q5128164","d":"Live event venue and nightclub in Glasgow, Scotland","k":["event venue","movie theater"]},
 {"i":"en37974907","n":"Shillford","lat":55.7745,"lon":-4.477,"c":"史","q":"Q7496666","d":"Human settlement in Scotland","k":["village"]},
@@ -688,6 +688,5 @@
 {"i":"en82041107","n":"Jackton distillery","lat":55.7514,"lon":-4.2515,"c":"史","q":"Q137884342","y":2020,"d":"Whisky distillery in South Lanarkshire, Scotland","k":["whisky distillery"]},
 {"i":"en82722989","n":"Glasgow Zine Library","lat":55.83428,"lon":-4.26434,"c":"史","q":"Q134996167","d":"Zine library and archive in Glasgow","k":["zine library"]},
 {"i":"en83079194","n":"Riverside Park, Glasgow","lat":55.86417,"lon":-4.31,"c":"史","q":"Q139855731","d":"Public park in Glasgow, Scotland","k":["park"]},
-{"i":"en83770699","n":"Fereneze Braes","lat":55.79861,"lon":-4.42167,"c":"史","q":"Q141274615","d":"Hills in East Renfrewshire, Scotland","k":["mountain"]},
-{"i":"en85015382","n":"The Laurieston","lat":55.8529,"lon":-4.2591,"c":"史","q":"Q77781783","d":"Listed pub in Glasgow, Scotland","k":["built structure"]}
+{"i":"en83770699","n":"Fereneze Braes","lat":55.79861,"lon":-4.42167,"c":"史","q":"Q141274615","d":"Hills in East Renfrewshire, Scotland","k":["mountain"]}
 ]

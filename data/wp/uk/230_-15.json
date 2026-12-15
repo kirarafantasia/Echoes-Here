@@ -34,5 +34,6 @@
 {"i":"en78864763","n":"River Divie","lat":57.5276,"lon":-3.6703,"c":"史","q":"Q24649327","d":"River in Moray, Scotland","k":["river"]},
 {"i":"en80417023","n":"Brodie, Moray","lat":57.59313,"lon":-3.70897,"c":"史","q":"Q135466935","d":"Human settlement in Scotland","k":["village"]},
 {"i":"en81116550","n":"Moray Inshore Rescue Organisation","lat":57.66233,"lon":-3.61972,"c":"史","q":"Q136368754","d":"Search and rescue service in Moray, Scotland","k":["organization"]},
-{"i":"en82073406","n":"Dunphail distillery","lat":57.5242,"lon":-3.6098,"c":"史","q":"Q138002430","y":2023,"d":"Whisky distillery in Forres, Scotland","k":["whisky distillery"]}
+{"i":"en82073406","n":"Dunphail distillery","lat":57.5242,"lon":-3.6098,"c":"史","q":"Q138002430","y":2023,"d":"Whisky distillery in Forres, Scotland","k":["whisky distillery"]},
+{"i":"en85039408","n":"Kilbuaick Castle","lat":57.62358,"lon":-3.51404,"c":"史","d":"Scottish castle"}
 ]

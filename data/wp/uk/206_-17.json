@@ -166,8 +166,8 @@
 {"i":"en71336000","n":"Elli (electoral ward)","lat":51.686,"lon":-4.168,"c":"史","q":"Q113395493","d":"Electoral ward in Carmarthenshire, Wales","k":["ward or electoral division of the United Kingdom"]},
 {"i":"en71364014","n":"Hengoed (Carmarthenshire electoral ward)","lat":51.699,"lon":-4.186,"c":"史","q":"Q113456695","d":"Electoral ward in Carmarthenshire, Wales","k":["ward or electoral division of the United Kingdom"]},
 {"i":"en75743524","n":"Ysgol Llangennech","lat":51.7022,"lon":-4.0783,"c":"史","q":"Q65976449","y":2017,"d":"School in Carmarthenshire, Wales","k":["Welsh-medium school","primary school"]},
-{"i":"en84725115","n":"Llanelly Queen Victoria Road railway station","lat":51.67698,"lon":-4.16932,"c":"史","d":"Disused railway station in Llanelli, Carmarthenshire"},
-{"i":"en84725316","n":"Felin Foel railway station","lat":51.69842,"lon":-4.14902,"c":"史","d":"Disused railway station in Llanelli, Carmarthenshire"},
-{"i":"en84725452","n":"Horeb railway station","lat":51.72958,"lon":-4.17555,"c":"史","d":"Disused railway station in Llanelli, Carmarthenshire"},
-{"i":"en84725866","n":"Cynheidre railway station","lat":51.74321,"lon":-4.1829,"c":"史","d":"Heritage railway station in Cynheidre, Carmarthenshire"}
+{"i":"en84725115","n":"Llanelly Queen Victoria Road railway station","lat":51.67698,"lon":-4.16932,"c":"史","q":"Q142571942","d":"Disused railway station in Llanelli, Carmarthenshire"},
+{"i":"en84725316","n":"Felin Foel railway station","lat":51.69842,"lon":-4.14902,"c":"史","q":"Q142571945","d":"Disused railway station in Llanelli, Carmarthenshire"},
+{"i":"en84725452","n":"Horeb railway station","lat":51.72958,"lon":-4.17555,"c":"史","q":"Q142571952","d":"Disused railway station in Llanelli, Carmarthenshire"},
+{"i":"en84725866","n":"Cynheidre railway station","lat":51.74321,"lon":-4.1829,"c":"史","q":"Q142571964","d":"Heritage railway station in Cynheidre, Carmarthenshire"}
 ]

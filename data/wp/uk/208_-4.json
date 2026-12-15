@@ -138,7 +138,7 @@
 {"i":"en11863554","n":"The Point, Milton Keynes","lat":52.0415,"lon":-0.7556,"c":"史","q":"Q7757591","y":1985,"d":"Former entertainment complex in England","k":["movie theater","pyramid"]},
 {"i":"en12381354","n":"St Paul's Catholic School, Milton Keynes","lat":52.02597,"lon":-0.75347,"c":"史","q":"Q7595112","y":1977,"d":"Voluntary aided school in England","k":["secondary school","voluntary aided school"]},
 {"i":"en12386835","n":"Abington Park","lat":52.2475,"lon":-0.86444,"c":"史","q":"Q4667868","y":1994,"d":"Park in the United Kingdom","k":["park"]},
-{"i":"en12448584","n":"Northamptonshire Music and Performing Arts Trust","lat":52.2442,"lon":-0.8841,"c":"史","q":"Q7057677"},
+{"i":"en12448584","n":"Northamptonshire Music and Performing Arts Trust","lat":52.2442,"lon":-0.8841,"c":"史","q":"Q7057677","k":["educational organization","music organization"]},
 {"i":"en12497659","n":"Tathall End","lat":52.1141,"lon":-0.803,"c":"史","q":"Q7688030","d":"Hamlet in Buckinghamshire, England","k":["hamlet"]},
 {"i":"en12528506","n":"Sol Northampton","lat":52.237,"lon":-0.902,"c":"史","q":"Q7555507","d":"Leisure complex in Northampton, England","k":["building"]},
 {"i":"en12763301","n":"Abington Vale","lat":52.24,"lon":-0.85,"c":"史","q":"Q4667878","d":"Human settlement in England","k":["village"]},

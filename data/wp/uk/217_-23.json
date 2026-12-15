@@ -94,5 +94,7 @@
 {"i":"en80335179","n":"Erenagh, County Down","lat":54.29444,"lon":-5.73889,"c":"史","q":"Q104363384","d":"Townland in County Down, Northern Ireland","k":["townland"]},
 {"i":"en80341762","n":"Castleskreen","lat":54.28806,"lon":-5.74944,"c":"史","q":"Q104363403","d":"Townland in County Down, Northern Ireland","k":["townland"]},
 {"i":"en80405809","n":"Ballygallum","lat":54.29417,"lon":-5.68417,"c":"史","q":"Q104362678","d":"Townland in County Down, Northern Ireland","k":["townland"]},
-{"i":"en80435752","n":"Ballynagallagh","lat":54.26056,"lon":-5.70806,"c":"史","q":"Q104363743","d":"Townland in County Down, Northern Ireland","k":["townland"]}
+{"i":"en80435752","n":"Ballynagallagh","lat":54.26056,"lon":-5.70806,"c":"史","q":"Q104363743","d":"Townland in County Down, Northern Ireland","k":["townland"]},
+{"i":"en85051599","n":"Ballygilbert, County Down","lat":54.27583,"lon":-5.67583,"c":"史","q":"Q136474368","d":"Railway station in Bright, County Down, Northern Ireland","k":["townland"]},
+{"i":"en85051864","n":"Ballylig","lat":54.25833,"lon":-5.6675,"c":"史","q":"Q104363964","d":"Townland in County Down, Northern Ireland","k":["townland"]}
 ]

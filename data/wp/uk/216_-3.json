@@ -70,6 +70,6 @@
 {"i":"en71639289","n":"Burdale, North Yorkshire","lat":54.05,"lon":-0.66667,"c":"史","q":"Q111993681","d":"Hamlet in North Yorkshire, England","k":["hamlet"]},
 {"i":"en77491101","n":"Ellerburn-cum-Farmanby","lat":54.244,"lon":-0.714,"c":"史","q":"Q129176881","d":"Former parish in North Yorkshire, England","k":["civil parish"]},
 {"i":"en77634889","n":"Ebberston and Yedingham","lat":54.2169,"lon":-0.6289,"c":"史","q":"Q19818220","d":"Human settlement in England","k":["civil parish"]},
-{"i":"en77811113","n":"Knapton, Scampston","lat":54.1702,"lon":-0.6526,"c":"史","q":"Q130320994","d":"Human settlement in England","k":["civil parish"]},
+{"i":"en77811113","n":"Knapton, Scampston","lat":54.1702,"lon":-0.6526,"c":"史","q":"Q130320994","d":"Human settlement in England","k":["civil parish","locality"]},
 {"i":"en80272241","n":"Settrington Beck","lat":54.1525,"lon":-0.7469,"c":"史","q":"Q137216319","d":"Beck in North Yorkshire, England","k":["stream"]}
 ]

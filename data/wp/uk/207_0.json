@@ -176,5 +176,6 @@
 {"i":"en70857292","n":"Spelbrook railway station","lat":51.8366,"lon":0.1578,"c":"史","q":"Q112261868","y":1841,"d":"Disused railway station in Spelbrook, Hertfordshire","k":["railway station"]},
 {"i":"en74559491","n":"Cold Christmas","lat":51.83559,"lon":0.00291,"c":"史","q":"Q5142211","d":"Hamlet in Hertfordshire, England","k":["hamlet"]},
 {"i":"en76879579","n":"Harlow Civic Centre","lat":51.7676,"lon":0.0938,"c":"史","q":"Q125876444","d":"Municipal building in Harlow, Essex, England","k":["city hall"]},
-{"i":"en79501314","n":"Rivers Nursery","lat":51.80972,"lon":0.13194,"c":"史","q":"Q133404933","y":1725,"d":"British horticultural company (1725–1987)","k":["business"]}
+{"i":"en79501314","n":"Rivers Nursery","lat":51.80972,"lon":0.13194,"c":"史","q":"Q133404933","y":1725,"d":"British horticultural company (1725–1987)","k":["business"]},
+{"i":"en82779334","n":"West Essex","lat":51.779,"lon":0.128,"c":"史","q":"Q138790268","d":"Proposed unitary authority area in England","k":["unitary authority area"]}
 ]

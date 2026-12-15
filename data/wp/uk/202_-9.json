@@ -127,6 +127,6 @@
 {"i":"en78689487","n":"Kimmeridge Lifeboat Station","lat":50.61117,"lon":-2.14153,"c":"史","q":"Q132269208","d":"Former RNLI lifeboat station in Dorset, England","k":["lifeboat station"]},
 {"i":"en83249322","n":"Otter Island (Poole)","lat":50.7245,"lon":-2.0454,"c":"史","q":"Q140077710","d":"Island in Poole Harbour, Dorset"},
 {"i":"en84146615","n":"Broad Bench","lat":50.60851,"lon":-2.14629,"c":"史","q":"Q141281193","d":"Headline in Dorset, England","k":["headland"]},
-{"i":"en84909402","n":"Imerys Pool","lat":50.70563,"lon":-2.03439,"c":"史","d":"Lagoon and former clay mine in Dorset, England"},
-{"i":"en84921981","n":"Seagull Island, Poole","lat":50.7116,"lon":-2.05079,"c":"史","d":"Marshland islets in Poole Harbour, Dorset"}
+{"i":"en84909402","n":"Imerys Pool","lat":50.70563,"lon":-2.03439,"c":"史","q":"Q142576461","d":"Lagoon and former clay mine in Dorset, England"},
+{"i":"en84921981","n":"Seagull Island, Poole","lat":50.7116,"lon":-2.05079,"c":"史","q":"Q142576954","d":"Marshland islets in Poole Harbour, Dorset"}
 ]

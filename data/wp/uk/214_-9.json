@@ -449,7 +449,7 @@
 {"i":"en59781457","n":"Smedley, Manchester","lat":53.50478,"lon":-2.22546,"c":"史","q":"Q65117688"},
 {"i":"en59941185","n":"Hill Top Colliery","lat":53.72794,"lon":-2.16729,"c":"史","q":"Q61716327","d":"Coal mine in Lancashire, England","k":["mine"]},
 {"i":"en60235859","n":"Slattocks railway station","lat":53.57097,"lon":-2.17736,"c":"史","q":"Q62091464","d":"Railway station in Castleton, Greater Manchester, England","k":["railway station"]},
-{"i":"en62691853","n":"Birch Hill Hospital","lat":53.6401,"lon":-2.1213,"c":"史","q":"Q85747341","y":1877,"d":"Health facility in Wardle, Greater Manchester, England (1877–2013)","k":["hospital"]},
+{"i":"en62691853","n":"Birch Hill Hospital","lat":53.6401,"lon":-2.1213,"c":"史","q":"Q85747341","y":1877,"d":"Hospital in Wardle, Greater Manchester, England","k":["hospital"]},
 {"i":"en63015189","n":"Springfield Park (Rochdale)","lat":53.605,"lon":-2.192,"c":"史","q":"Q85802751","d":"Park in Rochdale, United Kingdom","k":["park"]},
 {"i":"en64267396","n":"Rhodes, Greater Manchester","lat":53.5447,"lon":-2.2269,"c":"史","q":"Q28532263","d":"Human settlement in England","k":["village"]},
 {"i":"en64478086","n":"Oldham Civic Centre","lat":53.5424,"lon":-2.1165,"c":"史","q":"Q97176811","d":"Municipal building in Oldham, Greater Manchester, England","k":["city hall"]},
@@ -482,5 +482,6 @@
 {"i":"en83020879","n":"Blackley Jewish Cemetery","lat":53.52972,"lon":-2.20889,"c":"史","q":"Q139761427","d":"Jewish cemetery in Manchester","k":["cemetery"]},
 {"i":"en83242609","n":"RAF Heywood","lat":53.582,"lon":-2.245,"c":"史","q":"Q91937255","d":"Former Royal Air Force maintenance unit in Lancashire, England","k":["Royal Air Force station","logistics hub"]},
 {"i":"en84409585","n":"Northern Roots","lat":53.5307,"lon":-2.1017,"c":"史","q":"Q141777422","d":"Urban farm and eco-park in Oldham, Greater Manchester, England","k":["city farm"]},
-{"i":"en84530361","n":"Grapes Inn, Heywood","lat":53.5963,"lon":-2.2288,"c":"史","q":"Q141752056","d":"Former pub in Greater Manchester, England","k":["pub"]}
+{"i":"en84530361","n":"Grapes Inn, Heywood","lat":53.5963,"lon":-2.2288,"c":"史","q":"Q141752056","d":"Former pub in Greater Manchester, England","k":["pub"]},
+{"i":"en85035511","n":"2026 Manchester school stabbing","lat":53.52917,"lon":-2.22194,"c":"史"}
 ]

@@ -196,6 +196,7 @@
 {"i":"en6958506","n":"Josephs Well","lat":53.80103,"lon":-1.55539,"c":"史","q":"Q6288485","d":"Music venue in Leeds, England","k":["office building","venue"]},
 {"i":"en7319875","n":"Municipal Borough of Morley","lat":53.758,"lon":-1.61,"c":"史","q":"Q6936171","d":"Former local government area of Leeds, West Yorkshire, England","k":["municipal borough"]},
 {"i":"en7439783","n":"Thackley Tunnel","lat":53.84542,"lon":-1.72863,"c":"史","q":"Q7708919","d":"Railway tunnel in England","k":["railway tunnel"]},
+{"i":"en7609513","n":"Leeds United F.C.","lat":53.77778,"lon":-1.57222,"c":"史","q":"Q1128631","y":1919,"d":"Association football club in England","k":["association football club"]},
 {"i":"en7770431","n":"Aireborough Grammar School","lat":53.86778,"lon":-1.70167,"c":"史","q":"Q4698657","y":1910,"d":"Grammar school in Yeadon / Guiseley, West Yorkshire, England","k":["grammar school"]},
 {"i":"en7804698","n":"Beckett Park","lat":53.8229,"lon":-1.5916,"c":"史","q":"Q4878692","d":"Residential area and a large public park in Leeds, West Yorkshire, England","k":["residential area"]},
 {"i":"en8015932","n":"Swinsty Reservoir","lat":53.9753,"lon":-1.7017,"c":"史","q":"Q7347071","d":"Reservoir in North Yorkshire, England","k":["reservoir"]},
@@ -279,7 +280,7 @@
 {"i":"en14192381","n":"Stourton, Leeds","lat":53.77,"lon":-1.508,"c":"史","q":"Q7620597","d":"Area of Leeds, West Yorkshire, England","k":["suburb"]},
 {"i":"en14654813","n":"Thackley A.F.C.","lat":53.8475,"lon":-1.73306,"c":"史","q":"Q7708918","y":1930,"d":"Association football club in England","k":["association football club"]},
 {"i":"en15063476","n":"Brudenell Social Club","lat":53.81,"lon":-1.57,"c":"史","q":"Q15205217","y":1913,"d":"Music venue in Hyde Park, Leeds, England","k":["clubhouse"]},
-{"i":"en15144011","n":"St George's House, Harrogate","lat":53.9824,"lon":-1.5562,"c":"史","q":"Q7593177","k":["children's home","orphanage"]},
+{"i":"en15144011","n":"St George's House, Harrogate","lat":53.9824,"lon":-1.5562,"c":"史","q":"Q7593177","d":"Orphanage","k":["children's home","orphanage"]},
 {"i":"en15160572","n":"St George's Road Cricket Ground, Harrogate","lat":53.97889,"lon":-1.53972,"c":"史","q":"Q7593189","d":"Sports venue in North Yorkshire, England","k":["sports venue"]},
 {"i":"en15176874","n":"Hall Park Ground","lat":53.83593,"lon":-1.6469,"c":"史","q":"Q5642612","d":"Cricket ground in Horsforth, West Yorkshire, England","k":["sports venue"]},
 {"i":"en15193365","n":"Recreation Ground (Holbeck)","lat":53.776,"lon":-1.57,"c":"史","q":"Q7303042","d":"Cricket stadium in Leeds, West Yorkshire, England","k":["stadium"]},
@@ -548,5 +549,6 @@
 {"i":"en82771610","n":"Fearns Island","lat":53.79283,"lon":-1.53303,"c":"史","q":"Q138780724","d":"River island in Leeds, England","k":["river island"]},
 {"i":"en83260307","n":"The Bookish Type","lat":53.8011,"lon":-1.5532,"c":"史","q":"Q116186977","d":"Bookstore in Leeds, England","k":["LGBTQ+ bookshop"]},
 {"i":"en84207985","n":"Gildersome Tunnel","lat":53.7525,"lon":-1.622,"c":"史","q":"Q116745033","d":"Railway tunnel in England","k":["railway tunnel"]},
-{"i":"en84624615","n":"Chunk (collective)","lat":53.81597,"lon":-1.54672,"c":"史","d":"Musical collective and arts space in Leeds"}
+{"i":"en84624615","n":"Chunk (collective)","lat":53.81597,"lon":-1.54672,"c":"史","q":"Q142567264","d":"Musical collective and arts space in Leeds"},
+{"i":"en85046993","n":"Climate Innovation District","lat":53.78875,"lon":-1.52611,"c":"史","d":"Low-carbon mixed use development in Hunslet, Leeds, England"}
 ]

@@ -219,7 +219,7 @@
 {"i":"en15606380","n":"Loughborough Amherst School","lat":52.76,"lon":-1.208,"c":"史","q":"Q7110697","y":1850,"d":"Independent school in Loughborough, Leicestershire, England","k":["independent school"]},
 {"i":"en15711653","n":"The Screen Room","lat":52.9547,"lon":-1.1446,"c":"史","q":"Q7762706","k":["movie theater"]},
 {"i":"en15774691","n":"Woodthorpe, Leicestershire","lat":52.75111,"lon":-1.19653,"c":"史","q":"Q8033489","d":"Hamlet in Leicestershire, England","k":["village"]},
-{"i":"en15982184","n":"Engineering Subject Centre","lat":52.76145,"lon":-1.24052,"c":"史","q":"Q5377863"},
+{"i":"en15982184","n":"Engineering Subject Centre","lat":52.76145,"lon":-1.24052,"c":"史","q":"Q5377863","k":["organizational unit"]},
 {"i":"en16494306","n":"Thrumpton","lat":52.875,"lon":-1.244,"c":"史","q":"Q2578375","d":"Village and civil parish in Nottinghamshire, England","k":["civil parish","village"]},
 {"i":"en16794808","n":"Wysall","lat":52.84,"lon":-1.1,"c":"史","q":"Q2697643","d":"Village and civil parish in Nottinghamshire, England","k":["civil parish","village"]},
 {"i":"en16860630","n":"Old Basford","lat":52.98,"lon":-1.18,"c":"史","q":"Q7083438","d":"Area of Nottingham, England","k":["suburb"]},
@@ -283,7 +283,6 @@
 {"i":"en25769728","n":"Wilford Toll Bridge","lat":52.9377,"lon":-1.1546,"c":"史","q":"Q13528034","y":1906,"d":"Multi use Bridge in Nottingham, England","k":["bridge"]},
 {"i":"en25778597","n":"Nottingham Conference Centre","lat":52.9562,"lon":-1.152,"c":"史","q":"Q7063620","d":"Conference centre in England","k":["convention center"]},
 {"i":"en25792716","n":"Nottingham Magistrates' Court","lat":52.94722,"lon":-1.14944,"c":"史","q":"Q7063666","d":"Magistrates' court in Nottingham, England","k":["magistrates' court"]},
-{"i":"en25893043","n":"Leicestershire and Rutland","lat":52.7721,"lon":-1.2061,"c":"史","q":"Q140626322","d":"Proposed unitary authority area in England","k":["unitary authority area"]},
 {"i":"en26043232","n":"The Meadows, Nottingham","lat":52.941,"lon":-1.146,"c":"史","q":"Q7750788","d":"Area of Nottingham, England","k":["suburb"]},
 {"i":"en26056614","n":"High Pavement","lat":52.9508,"lon":-1.1444,"c":"史","q":"Q5756019","d":"Street in Nottingham, England","k":["street"]},
 {"i":"en26107213","n":"St Aidan's Church, Basford","lat":52.98722,"lon":-1.17917,"c":"史","q":"Q7586725","d":"Church","k":["church building"]},
@@ -508,7 +507,7 @@
 {"i":"en65709097","n":"Bluecoat Wollaton Academy","lat":52.9517,"lon":-1.1985,"c":"史","q":"Q66141247","y":2017,"d":"Academy in Nottingham, Nottinghamshire, England","k":["academy school","secondary school"]},
 {"i":"en66477539","n":"Lenton railway station","lat":52.9493,"lon":-1.17922,"c":"史","q":"Q105360119","y":1848,"d":"Railway station in Nottinghamshire, England","k":["railway station"]},
 {"i":"en67927455","n":"Nottingham Hockey Centre","lat":52.93322,"lon":-1.19565,"c":"史","q":"Q107354226","k":["venue"]},
-{"i":"en69955372","n":"Nottingham Central Library","lat":52.9495,"lon":-1.1481,"c":"史","q":"Q28920226","k":["library","public library"]},
+{"i":"en69955372","n":"Nottingham Central Library","lat":52.9495,"lon":-1.1481,"c":"史","q":"Q28920226","d":"Library in England","k":["library","public library"]},
 {"i":"en70324795","n":"GlaxoSmithKline Carbon Neutral Laboratory","lat":52.95028,"lon":-1.18278,"c":"史","q":"Q111596730","d":"Chemistry laboratory at the University of Nottingham"},
 {"i":"en70354643","n":"Beeston Town Hall","lat":52.9271,"lon":-1.2186,"c":"史","q":"Q111303467","d":"Municipal building in Beeston, Nottinghamshire, England","k":["city hall"]},
 {"i":"en73228797","n":"Waterside Bridge","lat":52.9432,"lon":-1.1254,"c":"史","q":"Q117253102","d":"Pedestrian and cycle bridge in Nottingham, England","k":["footbridge","network arch bridge"]},
@@ -523,6 +522,6 @@
 {"i":"en83227664","n":"University of Nottingham School of Veterinary Medicine and Science","lat":52.8288,"lon":-1.2491,"c":"史","q":"Q140408190","d":"Veterinary school of the University of Nottingham","k":["university"]},
 {"i":"en83708537","n":"Greater Nottingham","lat":52.9564,"lon":-1.1506,"c":"史","q":"Q140626351","d":"Proposed unitary authority area in England","k":["unitary authority area"]},
 {"i":"en84309207","n":"Castle Boulevard, Nottingham","lat":52.9474,"lon":-1.161,"c":"史","q":"Q121590730","d":"Street in Nottingham, England","k":["street"]},
-{"i":"en84481729","n":"Statue of Brian Clough, Nottingham","lat":52.95419,"lon":-1.14957,"c":"史","d":"2008 sculpture"},
+{"i":"en84481729","n":"Statue of Brian Clough, Nottingham","lat":52.95419,"lon":-1.14957,"c":"史","q":"Q142564777","d":"2008 sculpture"},
 {"i":"en84982609","n":"Beeston Library","lat":52.92739,"lon":-1.21806,"c":"史","q":"Q53150835","k":["public library"]}
 ]

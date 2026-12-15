@@ -442,10 +442,10 @@
 {"i":"en79023287","n":"St. Elizabeth's, Dundonald","lat":54.5936,"lon":-5.8059,"c":"史","q":"Q126716682","d":"Church site in Northern Ireland","k":["church building"]},
 {"i":"en79043389","n":"Ardcarn, Belfast","lat":54.59222,"lon":-5.82444,"c":"史","q":"Q132235777","d":"Housing estate in Belfast, Northern Ireland","k":["housing estate"]},
 {"i":"en79046333","n":"Moat Park","lat":54.59333,"lon":-5.80833,"c":"史","q":"Q132528540","d":"Park in Belfast, Northern Ireland","k":["park"]},
-{"i":"en80182545","n":"Ballyorgan, County Down","lat":54.59,"lon":-5.77737,"c":"史","q":"Q135069796","d":"Townland in County Down, Northern Ireland","k":["administrative territorial entity"]},
+{"i":"en80182545","n":"Ballyorgan, County Down","lat":54.59,"lon":-5.77737,"c":"史","q":"Q135069796","d":"Townland in County Down, Northern Ireland","k":["village"]},
 {"i":"en80200141","n":"Ballygolan","lat":54.65346,"lon":-5.93165,"c":"史","q":"Q104363578","d":"Townland in County Antrim, Northern Ireland","k":["townland"]},
 {"i":"en81263835","n":"Thompson Graving Dock","lat":54.61435,"lon":-5.90171,"c":"史","q":"Q126393556","y":2000,"d":"Old graving dock in Belfast, United Kingdom","k":["dry dock","graving dock"]},
 {"i":"en83203068","n":"Lesley Abbeycentre","lat":54.6559,"lon":-5.9182,"c":"史","q":"Q140001501","d":"Shopping centre in Newtownabbey, Northern Ireland","k":["shopping mall"]},
 {"i":"en83994746","n":"Belfast South and Mid Down (Assembly constituency)","lat":54.56472,"lon":-5.93778,"c":"史","q":"Q141306667","d":"Constituency in the Northern Ireland Assembly","k":["constituency of the Northern Ireland Assembly"]},
-{"i":"en84471849","n":"Museum of Orange Heritage","lat":54.5715,"lon":-5.894,"c":"史","d":"History museum / Cultural archive in Belfast and Loughgall, Northern Ireland"}
+{"i":"en84471849","n":"Museum of Orange Heritage","lat":54.5715,"lon":-5.894,"c":"史","q":"Q142564676","d":"History museum / Cultural archive in Belfast and Loughgall, Northern Ireland"}
 ]

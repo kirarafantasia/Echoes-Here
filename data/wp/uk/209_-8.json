@@ -87,7 +87,7 @@
 {"i":"en856855","n":"South Yardley","lat":52.4597,"lon":-1.8191,"c":"史","q":"Q7568981","d":"Human settlement in England","k":["suburb","ward or electoral division of the United Kingdom"]},
 {"i":"en926111","n":"Mason Science College","lat":52.48,"lon":-1.9051,"c":"史","q":"Q6783621","y":1875,"d":"College in Birmingham, England","k":["college"]},
 {"i":"en956204","n":"Capital Birmingham","lat":52.4732,"lon":-1.9194,"c":"史","q":"Q5035492","y":1995,"d":"Radio station in Birmingham, England","k":["radio station"]},
-{"i":"en956216","n":"Heart West Midlands","lat":52.47417,"lon":-1.91667,"c":"史","d":"English regional radio station"},
+{"i":"en956216","n":"Heart West Midlands","lat":52.47417,"lon":-1.91667,"c":"史","q":"Q142535181","d":"English regional radio station"},
 {"i":"en974921","n":"Kerrang! Radio","lat":52.48233,"lon":-1.90542,"c":"史","q":"Q6394349","y":2004,"d":"British digital radio station","k":["radio station"]},
 {"i":"en1008492","n":"Westside, Birmingham","lat":52.4784,"lon":-1.9119,"c":"史","q":"Q7989667","d":"District of the city centre of Birmingham, England","k":["quarter"]},
 {"i":"en1050414","n":"New Street, Birmingham","lat":52.47819,"lon":-1.89984,"c":"史","q":"Q7011971","d":"Street in Birmingham, United Kingdom","k":["street"]},
@@ -796,5 +796,5 @@
 {"i":"en83518957","n":"Birmingham New Jerusalem Temple","lat":52.48289,"lon":-1.90435,"c":"史","q":"Q140517780","d":"First New Church place of worship"},
 {"i":"en83708875","n":"North Worcestershire (district)","lat":52.3069,"lon":-1.9415,"c":"史","q":"Q140626391","d":"Future unitary authority area in England","k":["unitary authority area"]},
 {"i":"en83899164","n":"BOA Digital Technologies Academy","lat":52.485,"lon":-1.8786,"c":"史","q":"Q141303607","d":"Academy in Birmingham, England","k":["secondary school"]},
-{"i":"en84717455","n":"Ozzy the Bull","lat":52.47792,"lon":-1.89888,"c":"史","d":"Animatronic bull sculpture in Birmingham, UK"}
+{"i":"en84717455","n":"Ozzy the Bull","lat":52.47792,"lon":-1.89888,"c":"史","q":"Q142571728","d":"Animatronic bull sculpture in Birmingham, UK"}
 ]

@@ -33,7 +33,7 @@
 {"i":"en7882446","n":"Waterways Ireland","lat":54.3432,"lon":-7.6482,"c":"史","q":"Q1734583","y":1999,"d":"Irish water company","k":["government agency"]},
 {"i":"en8354771","n":"St Michael's College, Enniskillen","lat":54.349,"lon":-7.626,"c":"史","q":"Q7590686","y":1903,"d":"Grammar school in Northern Ireland","k":["grammar school"]},
 {"i":"en8796604","n":"Portora Castle","lat":54.351,"lon":-7.655,"c":"史","q":"Q7232211","d":"Ruined castle in Enniskillen, Northern Ireland","k":["castle"]},
-{"i":"en12078291","n":"The Clinton Centre","lat":54.34444,"lon":-7.63472,"c":"史","q":"Q7723418"},
+{"i":"en12078291","n":"The Clinton Centre","lat":54.34444,"lon":-7.63472,"c":"史","q":"Q7723418","k":["building"]},
 {"i":"en12100596","n":"Mount Lourdes Grammar School","lat":54.344,"lon":-7.633,"c":"史","q":"Q6921897","y":1909,"d":"Grammar school in Enniskillen, Northern Ireland","k":["grammar school"]},
 {"i":"en12278869","n":"RAF Castle Archdale","lat":54.48056,"lon":-7.72694,"c":"史","q":"Q7275221","y":1941,"d":"Former Royal Air Force station in County Fermanagh, Northern Ireland","k":["Royal Air Force station","airbase"]},
 {"i":"en14841824","n":"Enniskillen (Northern Ireland Parliament constituency)","lat":54.347,"lon":-7.64,"c":"史","q":"Q5379204","k":["constituency of the Parliament of Northern Ireland"]},

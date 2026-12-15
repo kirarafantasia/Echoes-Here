@@ -65,7 +65,7 @@
 {"i":"en10798491","n":"Preston Wynne","lat":52.11048,"lon":-2.65851,"c":"史","q":"Q975473","d":"Village in Herefordshire, United Kingdom","k":["civil parish","village"]},
 {"i":"en12248510","n":"Holme Lacy","lat":52.01667,"lon":-2.65,"c":"史","q":"Q3784267","d":"Village and civil parish in Herefordshire, England","k":["civil parish","village"]},
 {"i":"en13385450","n":"Bishop of Hereford's Bluecoat School","lat":52.05751,"lon":-2.6829,"c":"史","q":"Q4917856","y":1973,"d":"Voluntary aided comprehensive school in Hereford, Herefordshire, England","k":["secondary school","voluntary aided school"]},
-{"i":"en14092286","n":"National School of Blacksmithing","lat":52.017,"lon":-2.6556,"c":"史","q":"Q6978258"},
+{"i":"en14092286","n":"National School of Blacksmithing","lat":52.017,"lon":-2.6556,"c":"史","q":"Q6978258","k":["organizational unit"]},
 {"i":"en14161568","n":"Herefordshire and Ludlow College","lat":52.0619,"lon":-2.69816,"c":"史","q":"Q15223704","d":"General further education school in Hereford, Herefordshire, England","k":["school"]},
 {"i":"en14673818","n":"Leominster Abbey","lat":52.229,"lon":-2.735,"c":"史","q":"Q6524445","y":601,"d":"Medieval monastery and convent in Leominster, England","k":["abbey","destroyed monastery"]},
 {"i":"en15928596","n":"Widemarsh Common","lat":52.064,"lon":-2.722,"c":"史","q":"Q7998668","d":"Public open space in Hereford, England","k":["urban green space"]},

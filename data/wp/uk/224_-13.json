@@ -28,7 +28,7 @@
 {"i":"en4331005","n":"Burntisland railway station","lat":56.0573,"lon":-3.2335,"c":"史","q":"Q2099320","y":1847,"d":"Railway station in Fife, Scotland","k":["railway station"]},
 {"i":"en4331009","n":"Kinghorn railway station","lat":56.0692,"lon":-3.1743,"c":"史","q":"Q1985428","y":1847,"d":"Railway station in Fife, Scotland","k":["railway station"]},
 {"i":"en4331023","n":"Kirkcaldy railway station","lat":56.1119,"lon":-3.1671,"c":"史","q":"Q2070358","y":1847,"d":"Railway station in Fife, Scotland","k":["railway station"]},
-{"i":"en4331065","n":"Glenrothes with Thornton railway station","lat":56.1623,"lon":-3.1426,"c":"史","q":"Q1971591","y":1992,"d":"Railway station in Fife, Scotland","k":["railway station"]},
+{"i":"en4331065","n":"Thornton railway station (Fife)","lat":56.1623,"lon":-3.1426,"c":"史","q":"Q1971591","y":1992,"d":"Railway station in Fife, Scotland","k":["railway station"]},
 {"i":"en4545621","n":"Pitcoudie","lat":56.20972,"lon":-3.17417,"c":"史","q":"Q7198906","k":["human settlement"]},
 {"i":"en4781368","n":"Markinch","lat":56.20262,"lon":-3.13504,"c":"史","q":"Q3849623","d":"Human settlement in Scotland","k":["town"]},
 {"i":"en4781441","n":"Star, Fife","lat":56.2174,"lon":-3.1096,"c":"史","q":"Q7600505","d":"Village in Fife, Scotland, UK","k":["village"]},
@@ -103,6 +103,5 @@
 {"i":"en78738080","n":"Inchdairnie distillery","lat":56.1812,"lon":-3.2165,"c":"史","q":"Q131735895","y":2015,"d":"Distillery in Glenrothes, Scotland","k":["distillery"]},
 {"i":"en79010227","n":"Buckhaven Lifeboat Station","lat":56.16717,"lon":-3.03683,"c":"史","q":"Q131918262","d":"Former RNLI lifeboat station in Fife, Scotland","k":["lifeboat station"]},
 {"i":"en80325707","n":"Thornton Marshalling Yard","lat":56.1599,"lon":-3.193,"c":"史","q":"Q114019138","d":"Former railway yard in Scotland","k":["signal box"]},
-{"i":"en82987188","n":"River Leven Suspension Bridge","lat":56.20144,"lon":-3.1923,"c":"史","q":"Q139471871","y":1995,"d":"Bridge in Fife, Scotland","k":["road bridge"]},
-{"i":"en84998664","n":"Feuars Arms","lat":56.1209,"lon":-3.1462,"c":"史","q":"Q17572164","d":"Listed pub in Kirkcaldy, Fife, Scotland","k":["pub"]}
+{"i":"en82987188","n":"River Leven Suspension Bridge","lat":56.20144,"lon":-3.1923,"c":"史","q":"Q139471871","y":1995,"d":"Bridge in Fife, Scotland","k":["road bridge"]}
 ]

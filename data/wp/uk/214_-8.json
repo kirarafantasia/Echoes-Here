@@ -290,7 +290,6 @@
 {"i":"en54933325","n":"Edgerton, Huddersfield","lat":53.65467,"lon":-1.80147,"c":"史","q":"Q36957447","d":"Human settlement in England","k":["suburb"]},
 {"i":"en55076445","n":"Scar Lane drill hall, Milnsbridge","lat":53.64045,"lon":-1.83684,"c":"史","q":"Q38251934","y":1911},
 {"i":"en57236084","n":"MIAMI Facilities","lat":53.64318,"lon":-1.77959,"c":"史","q":"Q60740834","d":"English research laboratory","k":["built structure"]},
-{"i":"en58489691","n":"Shroggs Park","lat":53.73139,"lon":-1.87667,"c":"史","q":"Q60743895","d":"Park in Halifax, West Yorkshire, England","k":["park"]},
 {"i":"en60774093","n":"Winscar Reservoir","lat":53.5208,"lon":-1.7741,"c":"史","q":"Q65964350","d":"Reservoir in South Yorkshire, England","k":["reservoir"]},
 {"i":"en60806000","n":"Golcar United F.C.","lat":53.64194,"lon":-1.84389,"c":"史","q":"Q65071647","d":"Association football club","k":["association football club"]},
 {"i":"en62376082","n":"Digley Reservoir","lat":53.55972,"lon":-1.83778,"c":"史","q":"Q85845813","d":"Reservoir in West Yorkshire, England","k":["reservoir"]},
@@ -318,5 +317,5 @@
 {"i":"en81452014","n":"Coley, West Yorkshire","lat":53.7389,"lon":-1.813,"c":"史","q":"Q130677753","d":"Village in West Yorkshire, England","k":["village"]},
 {"i":"en81471676","n":"Hipperholme and Lightcliffe","lat":53.72873,"lon":-1.79787,"c":"史","q":"Q136785996","d":"Electoral ward in Calderdale, West Yorkshire, England","k":["ward or electoral division of the United Kingdom"]},
 {"i":"en81901035","n":"Boshaw Whams Reservoir","lat":53.547,"lon":-1.773,"c":"史","q":"Q137821635","d":"Reservoir in Yorkshire, England","k":["reservoir"]},
-{"i":"en83032884","n":"Luddenden Brook","lat":53.722,"lon":-1.9457,"c":"史","d":"Watercourse in West Yorkshire, England"}
+{"i":"en83032884","n":"Luddenden Brook","lat":53.722,"lon":-1.9457,"c":"史","q":"Q142564049","d":"Watercourse in West Yorkshire, England"}
 ]

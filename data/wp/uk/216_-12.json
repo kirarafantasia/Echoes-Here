@@ -214,5 +214,6 @@
 {"i":"en81002652","n":"Bay Search and Rescue","lat":54.15994,"lon":-2.96772,"c":"史","q":"Q136352204","d":"Search and rescue service in Cumbria, England"},
 {"i":"en82990006","n":"Bowerham","lat":54.041,"lon":-2.792,"c":"史","q":"Q139964462","d":"Human settlement in England"},
 {"i":"en83294889","n":"St Nicholas Arcades","lat":54.04894,"lon":-2.79913,"c":"史","q":"Q140196938","d":"Shopping mall in Lancashire, England","k":["shopping mall"]},
-{"i":"en83864752","n":"Main Street, Heysham","lat":54.0465,"lon":-2.9008,"c":"史","q":"Q141302850","d":"Street in Heysham, Lancashire, England"}
+{"i":"en83864752","n":"Main Street, Heysham","lat":54.0465,"lon":-2.9008,"c":"史","q":"Q141302850","d":"Street in Heysham, Lancashire, England"},
+{"i":"en85054956","n":"Nazareth House, Lancaster","lat":54.0364,"lon":-2.8036,"c":"史","d":"Historic site"}
 ]

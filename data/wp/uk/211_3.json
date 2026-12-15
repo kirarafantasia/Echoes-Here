@@ -107,5 +107,6 @@
 {"i":"en57650741","n":"Stiffkey Valley","lat":52.952,"lon":0.95,"c":"史","q":"Q55099519","d":"Site of Special Scientific Interest in Norfolk, England","k":["valley"]},
 {"i":"en57705677","n":"Hindringham Meadows","lat":52.9,"lon":0.92,"c":"史","q":"Q55099640","d":"Nature reserve in Norfolk, England","k":["park"]},
 {"i":"en62182575","n":"The Midden Halt railway station","lat":52.94716,"lon":0.8682,"c":"史","q":"Q85807902","d":"Railway station in Norfolk, England","k":["former railway stop"]},
-{"i":"en78792666","n":"Blakeney Lifeboat Station","lat":52.97319,"lon":0.97411,"c":"史","q":"Q131631576","d":"Former RNLI lifeboat station in Norfolk, England","k":["lifeboat station"]}
+{"i":"en78792666","n":"Blakeney Lifeboat Station","lat":52.97319,"lon":0.97411,"c":"史","q":"Q131631576","d":"Former RNLI lifeboat station in Norfolk, England","k":["lifeboat station"]},
+{"i":"en85017786","n":"Our Lady of the Annunciation Church, Walsingham","lat":52.89302,"lon":0.87214,"c":"史","q":"Q137884846","d":"Roman Catholic Church in Walsingham, Norfolk, England","k":["Catholic church building"]}
 ]

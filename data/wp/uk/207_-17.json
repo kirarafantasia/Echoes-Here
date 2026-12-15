@@ -62,7 +62,7 @@
 {"i":"en67764350","n":"Derwydd Road railway station","lat":51.842,"lon":-4.0044,"c":"史","q":"Q107175149","y":1857,"d":"Disused railway station in Derwydd, Carmarthenshire","k":["railway station"]},
 {"i":"en69689106","n":"Gwernogle","lat":51.98457,"lon":-4.13993,"c":"史","q":"Q13128837","d":"Hamlet in Carmarthenshire, Wales","k":["village"]},
 {"i":"en78732554","n":"Cilsân","lat":51.88025,"lon":-4.04209,"c":"史","q":"Q13127107","d":"Hamlet in Carmarthenshire, Wales","k":["hamlet"]},
-{"i":"en84726091","n":"Cwmblawd railway station","lat":51.77056,"lon":-4.15425,"c":"史","d":"Disused railway station in Pontyberem, Carmarthenshire"},
-{"i":"en84726205","n":"Tumble railway station","lat":51.78703,"lon":-4.11718,"c":"史","d":"Disused railway station in Tumble, Carmarthenshire"},
-{"i":"en84726677","n":"Cross Hands railway station","lat":51.79816,"lon":-4.09008,"c":"史","d":"Disused railway station in Cross Hands, Carmarthenshire"}
+{"i":"en84726091","n":"Cwmblawd railway station","lat":51.77056,"lon":-4.15425,"c":"史","q":"Q142571973","d":"Disused railway station in Pontyberem, Carmarthenshire"},
+{"i":"en84726205","n":"Tumble railway station","lat":51.78703,"lon":-4.11718,"c":"史","q":"Q142571990","d":"Disused railway station in Tumble, Carmarthenshire"},
+{"i":"en84726677","n":"Cross Hands railway station","lat":51.79816,"lon":-4.09008,"c":"史","q":"Q142572014","d":"Disused railway station in Cross Hands, Carmarthenshire"}
 ]

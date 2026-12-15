@@ -91,7 +91,7 @@
 {"i":"en25099014","n":"Holmewood House School","lat":51.12583,"lon":0.21611,"c":"史","q":"Q5883711","y":1945,"d":"Preparatory school in Langton Green, Kent, England","k":["boarding school","charitable organization"]},
 {"i":"en25208181","n":"Oliver Sutton (RAF officer)","lat":51.1,"lon":0.1325,"c":"史","q":"Q7087864","d":"British First World War flying ace","k":["human"]},
 {"i":"en27887612","n":"Bowles Rocks","lat":51.07561,"lon":0.20012,"c":"史","q":"Q4951114","d":"Climbing areas of England","k":["rock"]},
-{"i":"en28646372","n":"Princess Christian's Farm","lat":51.22875,"lon":0.24455,"c":"史","q":"Q7244580"},
+{"i":"en28646372","n":"Princess Christian's Farm","lat":51.22875,"lon":0.24455,"c":"史","q":"Q7244580","k":["care farm"]},
 {"i":"en28717457","n":"Withyham Priory","lat":51.095,"lon":0.1264,"c":"史","q":"Q8028302","k":["priory"]},
 {"i":"en29983096","n":"Brambletye School","lat":51.10971,"lon":0.01768,"c":"史","q":"Q4956131","y":1919,"d":"Preparatory day and boarding school in East Grinstead, West Sussex, England","k":["boarding school","independent school"]},
 {"i":"en30457952","n":"Penshurst Airfield","lat":51.2,"lon":0.18333,"c":"史","q":"Q7164743","y":1916,"d":"Airfield in Leigh, UK","k":["Royal Air Force station","airbase"]},

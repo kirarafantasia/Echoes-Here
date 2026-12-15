@@ -276,7 +276,7 @@
 {"i":"en18593272","n":"Harston railway station","lat":52.1338,"lon":0.0857,"c":"史","q":"Q5673991","y":1852,"d":"Disused railway station in Cambridgeshire, England","k":["railway station"]},
 {"i":"en18623890","n":"Hanley Grange","lat":52.1,"lon":0.19,"c":"史","q":"Q5648594","k":["town"]},
 {"i":"en18678212","n":"Saffron Walden railway station","lat":52.0192,"lon":0.2433,"c":"史","q":"Q7398744","y":1865,"d":"Disused railway station in Essex, England","k":["railway station"]},
-{"i":"en18692789","n":"Cambridge University Council","lat":52.20528,"lon":0.11694,"c":"史","q":"Q5025584","d":"Institution of the University of Cambridge"},
+{"i":"en18692789","n":"Cambridge University Council","lat":52.20528,"lon":0.11694,"c":"史","q":"Q5025584","d":"Institution of the University of Cambridge","k":["university council"]},
 {"i":"en18880596","n":"Hughes Hall Boat Club","lat":52.21072,"lon":0.13453,"c":"史","q":"Q15226590","d":"British rowing club","k":["rowing club"]},
 {"i":"en18994192","n":"City of Cambridge Rowing Club","lat":52.21158,"lon":0.13,"c":"史","q":"Q5123615","d":"Rowing and sculling club in Cambridge, UK","k":["rowing club"]},
 {"i":"en19313899","n":"Primavera Gallery","lat":52.20439,"lon":0.11778,"c":"史","q":"Q7243206","d":"Arts gallery in Cambridge, England","k":["shop"]},
@@ -479,5 +479,6 @@
 {"i":"en77777094","n":"Balfour Biological Laboratory for Women","lat":52.20257,"lon":0.1235,"c":"史","q":"Q65124325","y":1879,"d":"Laboratory for women students of Cambridge 1884–1914","k":["laboratory","research and education unit"]},
 {"i":"en78534900","n":"Grantchester Woodland Railway","lat":52.19473,"lon":0.09675,"c":"史","q":"Q131632145","d":"Miniature railway in Cambridgeshire, England"},
 {"i":"en80216783","n":"Latham-Scott Boathouse","lat":52.21093,"lon":0.13183,"c":"史","q":"Q135117093","d":"Boathouse in Cambridge, England","k":["boathouse"]},
-{"i":"en80283956","n":"Cambridge Community Kitchen","lat":52.20736,"lon":0.12945,"c":"史","q":"Q135268310","d":"Volunteer-run free food service in Cambridge, UK","k":["organization"]}
+{"i":"en80283956","n":"Cambridge Community Kitchen","lat":52.20736,"lon":0.12945,"c":"史","q":"Q135268310","d":"Volunteer-run free food service in Cambridge, UK","k":["organization"]},
+{"i":"en85040767","n":"Wandlebury House","lat":52.15861,"lon":0.1825,"c":"史","d":"Building"}
 ]

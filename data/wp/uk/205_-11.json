@@ -606,7 +606,7 @@
 {"i":"en84208186","n":"Canford Park","lat":51.4934,"lon":-2.6243,"c":"史","q":"Q135804549","d":"Park in Bristol, England","k":["park"]},
 {"i":"en84248324","n":"Lawford's Gate","lat":51.4565,"lon":-2.5799,"c":"史","q":"Q141611642","d":"Former defensive gate and current area of Bristol"},
 {"i":"en84380943","n":"Saint Luke's Church, Barton Hill","lat":51.4544,"lon":-2.5638,"c":"史","q":"Q141758896","d":"Church in Barton Hill, Bristol","k":["church building"]},
-{"i":"en84828149","n":"Saint Matthias–on–the–Weir, Bristol","lat":51.458,"lon":-2.5845,"c":"史","d":"Former church in Bristol, England"},
+{"i":"en84828149","n":"Saint Matthias–on–the–Weir, Bristol","lat":51.458,"lon":-2.5845,"c":"史","q":"Q142574080","d":"Former church in Bristol, England"},
 {"i":"en84981066","n":"St Paul's Church, Southville","lat":51.4451,"lon":-2.5985,"c":"史","q":"Q105091543","d":"Church in Southville, Bristol","k":["church building"]},
 {"i":"en84981400","n":"St Ewen's, Bristol","lat":51.4549,"lon":-2.5933,"c":"史","d":"Demolished church in Bristol, England"}
 ]

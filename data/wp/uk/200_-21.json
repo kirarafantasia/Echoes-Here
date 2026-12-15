@@ -234,7 +234,7 @@
 {"i":"en36415534","n":"East Kerrier Rural District","lat":50.125,"lon":-5.144,"c":"史","q":"Q5328710","y":1894,"d":"Former local government area in the UK","k":["rural district"]},
 {"i":"en36415701","n":"Redruth Rural District","lat":50.215,"lon":-5.165,"c":"史","q":"Q7306239","y":1894,"d":"Former local government area in the UK","k":["rural district"]},
 {"i":"en39426879","n":"SM UB-86","lat":50.14715,"lon":-5.05256,"c":"史","q":"Q16222810","k":["U-boat"]},
-{"i":"en39427920","n":"SM UB-97","lat":50.14764,"lon":-5.05364,"c":"史","q":"Q16222822","k":["U-boat"]},
+{"i":"en39427920","n":"SM UB-97","lat":50.14764,"lon":-5.05364,"c":"史","q":"Q16222822","d":"Naval vessel","k":["U-boat"]},
 {"i":"en39436042","n":"SM UB-106","lat":50.14567,"lon":-5.05016,"c":"史","q":"Q16222837","k":["U-boat"]},
 {"i":"en39436347","n":"SM UB-112","lat":50.14635,"lon":-5.05054,"c":"史","q":"Q16222840","k":["U-boat"]},
 {"i":"en39438771","n":"SM UB-128","lat":50.14663,"lon":-5.05154,"c":"史","q":"Q15843615","k":["U-boat"]},
