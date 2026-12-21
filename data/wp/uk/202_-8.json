@@ -154,7 +154,7 @@
 {"i":"en50499272","n":"Lansdowne, Bournemouth","lat":50.72192,"lon":-1.86644,"c":"史","q":"Q24545635","d":"Human settlement in England","k":["suburb"]},
 {"i":"en51369366","n":"1993 Bournemouth bombing","lat":50.71667,"lon":-1.86667,"c":"聞","q":"Q27628141","y":1993,"d":"Provisional IRA attack in Bournemouth, England","k":["attempted murder","bomb attack"]},
 {"i":"en51633686","n":"Poole Methodist Church","lat":50.7168,"lon":-1.98326,"c":"史","q":"Q28403279","d":"Church in Poole, England","k":["church building"]},
-{"i":"en52020165","n":"The Downstairs Club","lat":50.72261,"lon":-1.86597,"c":"史","q":"Q28457655"},
+{"i":"en52020165","n":"The Downstairs Club","lat":50.72261,"lon":-1.86597,"c":"史","q":"Q28457655","k":["music venue"]},
 {"i":"en52067381","n":"Victoria Park (Bournemouth)","lat":50.74703,"lon":-1.88675,"c":"史","q":"Q28404309","y":1890,"d":"Football ground in Bournemouth","k":["stadium"]},
 {"i":"en52227912","n":"Bournemouth Traincare Depot","lat":50.7259,"lon":-1.9085,"c":"史","q":"Q28404951","d":"Railway maintenance depot in Bournemouth, England","k":["traction maintenance depot"]},
 {"i":"en52756514","n":"Holes Bay","lat":50.73333,"lon":-2,"c":"史","q":"Q24641563","d":"Bay in Dorset, England","k":["bay"]},

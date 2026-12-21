@@ -263,5 +263,6 @@
 {"i":"en76156409","n":"Rodwell, Dorset","lat":50.61194,"lon":-2.47,"c":"史","q":"Q124650881","d":"Suburb of Weymouth, Dorset, England","k":["suburb"]},
 {"i":"en77059834","n":"Christ Church, Weymouth","lat":50.6145,"lon":-2.4542,"c":"史","q":"Q126688710","d":"Demolished church in Dorset, England","k":["church building"]},
 {"i":"en78083094","n":"Greyhound Yard","lat":50.71421,"lon":-2.4362,"c":"史","q":"Q130475729","d":"Archaeological site in England","k":["archaeological site"]},
-{"i":"en81496011","n":"Putton","lat":50.62047,"lon":-2.49756,"c":"史","q":"Q136722746","d":"Suburb of Weymouth, Dorset, England","k":["human settlement"]}
+{"i":"en81496011","n":"Putton","lat":50.62047,"lon":-2.49756,"c":"史","q":"Q136722746","d":"Suburb of Weymouth, Dorset, England","k":["human settlement"]},
+{"i":"en85071675","n":"The Shambles, English Channel","lat":50.5125,"lon":-2.33333,"c":"史","q":"Q24638531","d":"Sandbank in the English Channel off Dorset, England","k":["shoal"]}
 ]

@@ -87,5 +87,5 @@
 {"i":"en75094305","n":"Balgownie Wood","lat":56.07722,"lon":-3.62861,"c":"史","q":"Q123127073","d":"Wood in Culross, Fife, Scotland","k":["woodland"]},
 {"i":"en77928769","n":"Grangemouth Municipal Buildings","lat":56.019,"lon":-3.7213,"c":"史","q":"Q130336974","d":"Judicial building in Grangemouth, Scotland","k":["city hall"]},
 {"i":"en81451027","n":"Crombie, Fife","lat":56.04889,"lon":-3.52778,"c":"史","q":"Q3698316","d":"Human settlement in Scotland","k":["human settlement"]},
-{"i":"en81891041","n":"Ineos Grangemouth","lat":56.018,"lon":-3.698,"c":"史","q":"Q137691118","d":"Petrochemical complex in Grangemouth, Scotland"}
+{"i":"en81891041","n":"Ineos Grangemouth","lat":56.018,"lon":-3.698,"c":"史","q":"Q137691118","d":"Petrochemical complex in Grangemouth, Scotland","k":["factory"]}
 ]

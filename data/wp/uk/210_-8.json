@@ -213,7 +213,7 @@
 {"i":"en10035763","n":"Prince's Park, Burntwood","lat":52.67964,"lon":-1.89564,"c":"史","q":"Q7243738","d":"Park in Staffordshire, England","k":["park"]},
 {"i":"en10051463","n":"Hammerwich","lat":52.6667,"lon":-1.9011,"c":"史","q":"Q2380469","d":"Village in Staffordshire, England","k":["civil parish","village"]},
 {"i":"en10129341","n":"West Bromwich railway station","lat":52.517,"lon":-1.9952,"c":"史","q":"Q7984596","y":1854,"d":"Former railway station in England","k":["railway station"]},
-{"i":"en10217442","n":"Smethwick Junction","lat":52.50144,"lon":-1.98258,"c":"史","q":"Q7544489","k":["railway junction"]},
+{"i":"en10217442","n":"Smethwick Junction","lat":52.50144,"lon":-1.98258,"c":"史","q":"Q7544489","d":"British railway junction","k":["railway junction"]},
 {"i":"en10261626","n":"Tame Valley Canal","lat":52.5438,"lon":-1.94832,"c":"史","q":"Q7681111","d":"Canal in the West Midlands, England","k":["canal"]},
 {"i":"en10263072","n":"Goscote, Walsall","lat":52.61389,"lon":-1.97583,"c":"史","q":"Q5587152","d":"Suburb of Bloxwich and Walsall in West Midlands, England","k":["residential area"]},
 {"i":"en10290852","n":"Galton Junction","lat":52.5003,"lon":-1.9776,"c":"史","q":"Q5519378","k":["junction"]},

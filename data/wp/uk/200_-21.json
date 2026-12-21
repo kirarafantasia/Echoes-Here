@@ -7,7 +7,7 @@
 {"i":"en783719","n":"Carn Brea, Redruth","lat":50.222,"lon":-5.247,"c":"史","q":"Q5043749","d":"Civil parish and site in Cornwall, England","k":["civil parish"]},
 {"i":"en1084156","n":"Coombe, Kea","lat":50.22841,"lon":-5.03543,"c":"史","q":"Q5167588","d":"Village in Cornwall, England","k":["hamlet"]},
 {"i":"en1084174","n":"Coombe, Gwennap","lat":50.226,"lon":-5.138,"c":"史","q":"Q5167581","d":"Hamlet in Cornwall, England","k":["hamlet","human settlement"]},
-{"i":"en1093081","n":"Penryn Campus","lat":50.17099,"lon":-5.1233,"c":"史","q":"Q7838189","d":"University campus in Cornwall, England"},
+{"i":"en1093081","n":"Penryn Campus","lat":50.17099,"lon":-5.1233,"c":"史","q":"Q7838189","d":"University campus in Cornwall, England","k":["campus"]},
 {"i":"en1111655","n":"Carharrack","lat":50.23,"lon":-5.182,"c":"史","q":"Q733011","d":"Village and civil parish in Cornwall, England","k":["civil parish","village"]},
 {"i":"en1111694","n":"St Mawes","lat":50.158,"lon":-5.018,"c":"史","q":"Q993884","d":"Village in Cornwall, England","k":["village"]},
 {"i":"en1136508","n":"Carn Marth","lat":50.224,"lon":-5.205,"c":"史","q":"Q5043757","d":"Hill in Cornwall, England","k":["geographical feature"]},

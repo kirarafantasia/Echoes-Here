@@ -191,5 +191,6 @@
 {"i":"en66843577","n":"Order of Silence","lat":51.4373,"lon":-1.2737,"c":"史","q":"Q106610490","k":["organization"]},
 {"i":"en70240833","n":"Newbury Rural District","lat":51.3982,"lon":-1.3269,"c":"史","q":"Q111948358","d":"History of Berkshire","k":["rural district"]},
 {"i":"en70922745","n":"Combe Hill, Berkshire","lat":51.34271,"lon":-1.45212,"c":"史","q":"Q112226178","d":"Hill in Berkshire, England","k":["hill"]},
-{"i":"en80074933","n":"West Woodhay Castle","lat":51.36522,"lon":-1.44345,"c":"史","q":"Q134877621","d":"Motte-and-bailey castle in Liverpool, England","k":["motte-and-bailey castle"]}
+{"i":"en80074933","n":"West Woodhay Castle","lat":51.36522,"lon":-1.44345,"c":"史","q":"Q134877621","d":"Motte-and-bailey castle in Liverpool, England","k":["motte-and-bailey castle"]},
+{"i":"en83707498","n":"Ridgeway (district)","lat":51.4,"lon":-1.32,"c":"史","q":"Q140600729","d":"Future unitary authority area in England","k":["unitary authority area"]}
 ]

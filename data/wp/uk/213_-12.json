@@ -544,7 +544,7 @@
 {"i":"en27555025","n":"Fazakerley (ward)","lat":53.4661,"lon":-2.9247,"c":"史","q":"Q5439144","d":"Former metropolitan borough council ward in Liverpool, England","k":["former administrative territorial entity","ward or electoral division of the United Kingdom"]},
 {"i":"en27692940","n":"Everton (ward)","lat":53.4257,"lon":-2.9664,"c":"史","q":"Q5417390","d":"Council ward in Liverpool, England","k":["former administrative territorial entity","ward or electoral division of the United Kingdom"]},
 {"i":"en27693134","n":"Croxteth (Liverpool ward)","lat":53.4552,"lon":-2.8985,"c":"史","q":"Q5189626","d":"Metropolitan borough council ward in Liverpool, England","k":["ward or electoral division of the United Kingdom"]},
-{"i":"en27698677","n":"Clubmoor (ward)","lat":53.441,"lon":-2.9235,"c":"史","q":"Q5136543","d":"Metropolitan borough council ward in Liverpool, England","k":["ward or electoral division of the United Kingdom"]},
+{"i":"en27698677","n":"Clubmoor (ward)","lat":53.441,"lon":-2.9235,"c":"史","q":"Q5136543","d":"Former council ward in England","k":["ward or electoral division of the United Kingdom"]},
 {"i":"en27699747","n":"Childwall (Liverpool ward)","lat":53.40356,"lon":-2.89539,"c":"史","q":"Q5098626","d":"Metropolitan borough council ward in Liverpool, England","k":["ward or electoral division of the United Kingdom"]},
 {"i":"en27700321","n":"Belle Vale (Liverpool ward)","lat":53.3909,"lon":-2.8609,"c":"史","q":"Q4883700","d":"Metropolitan borough council ward in England","k":["ward or electoral division of the United Kingdom"]},
 {"i":"en27700664","n":"Anfield (Liverpool ward)","lat":53.4308,"lon":-2.9607,"c":"史","q":"Q4761787","d":"Metropolitan borough council ward in England","k":["ward or electoral division of the United Kingdom"]},
@@ -635,7 +635,7 @@
 {"i":"en43036623","n":"Litherland REMYCA F.C.","lat":53.47944,"lon":-2.985,"c":"史","q":"Q18126575","y":1959,"d":"Association football club in England","k":["association football club"]},
 {"i":"en43041952","n":"Liverpool Talmudical College","lat":53.394,"lon":-2.901,"c":"史","q":"Q17199029","d":"Yeshiva in Liverpool, UK","k":["yeshiva"]},
 {"i":"en43111765","n":"Ellesmere Port Catholic High School","lat":53.27085,"lon":-2.91418,"c":"史","q":"Q18159845","d":"Academy in Ellesmere Port, Cheshire, England","k":["secondary school","voluntary aided school"]},
-{"i":"en43448210","n":"Old Garston River","lat":53.34735,"lon":-2.90585,"c":"史","q":"Q18161683","k":["river"]},
+{"i":"en43448210","n":"Old Garston River","lat":53.34735,"lon":-2.90585,"c":"史","q":"Q18161683","d":"Tributary of the River Mersey","k":["river"]},
 {"i":"en43449099","n":"River Jordan, Liverpool","lat":53.369,"lon":-2.933,"c":"史","q":"Q18162053","d":"River in Liverpool, United Kingdom","k":["river"]},
 {"i":"en43471342","n":"Tue Brook","lat":53.42521,"lon":-2.93106,"c":"史","q":"Q18162907","d":"Stream in Liverpool, England","k":["stream"]},
 {"i":"en43514849","n":"Motor Museum","lat":53.3809,"lon":-2.9455,"c":"史","q":"Q18161504","d":"UK music recording studio","k":["recording studio"]},
@@ -791,6 +791,6 @@
 {"i":"en81354697","n":"Quarry, Liverpool","lat":53.40172,"lon":-2.97094,"c":"史","q":"Q136514282","y":2020,"d":"Music venue in Liverpool","k":["music venue"]},
 {"i":"en81612990","n":"Duke Street, Liverpool","lat":53.4014,"lon":-2.9832,"c":"史","q":"Q137177264","d":"Road in Liverpool, England","k":["street"]},
 {"i":"en82163285","n":"South Scotland (Liverpool ward)","lat":53.4098,"lon":-2.9776,"c":"史","q":"Q138529426","d":"Former ward in England","k":["former administrative territorial entity","ward or electoral division of the United Kingdom"]},
-{"i":"en82889336","n":"Capenhurst nuclear site","lat":53.26389,"lon":-2.95278,"c":"史","q":"Q139499989","d":"Uranium enrichment facility in Cheshire, England"},
+{"i":"en82889336","n":"Capenhurst nuclear site","lat":53.26389,"lon":-2.95278,"c":"史","q":"Q139499989","d":"Uranium enrichment facility in Cheshire, England","k":["uranium enrichment plant"]},
 {"i":"en83822116","n":"Wolstenholme Creative Space","lat":53.40217,"lon":-2.98205,"c":"史","q":"Q140772591","y":2009,"d":"Former art space in Liverpool","k":["art gallery","not-for-profit arts organization"]}
 ]

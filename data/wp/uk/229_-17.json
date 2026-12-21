@@ -63,7 +63,7 @@
 {"i":"en33643811","n":"Grant Street Park, Inverness","lat":57.4858,"lon":-4.238,"c":"史","q":"Q142582478","d":"Association football ground in Scotland"},
 {"i":"en33749738","n":"Strathnairn","lat":57.37,"lon":-4.2,"c":"史","q":"Q7622155","d":"Area of the Scottish Highlands","k":["territory"]},
 {"i":"en33750836","n":"Inverernie","lat":57.374,"lon":-4.182,"c":"史","q":"Q6060070","d":"Hamlet in Scotland","k":["hamlet"]},
-{"i":"en35449141","n":"Inverness Campus","lat":57.476,"lon":-4.182,"c":"史","q":"Q15228772"},
+{"i":"en35449141","n":"Inverness Campus","lat":57.476,"lon":-4.182,"c":"史","q":"Q15228772","k":["campus"]},
 {"i":"en35882585","n":"Invereen Stone","lat":57.3545,"lon":-4.0011,"c":"史","q":"Q6060067","d":"Pictish Stone Unearthed Near Invereen, Inverness, Scotland","k":["archaeological artefact"]},
 {"i":"en36979138","n":"Telford Street Park","lat":57.4819,"lon":-4.2468,"c":"史","q":"Q7697217","d":"Stadium in Highland, Scotland","k":["stadium"]},
 {"i":"en37010544","n":"Kingsmills Park","lat":57.4757,"lon":-4.2134,"c":"史","q":"Q6413375","d":"Football ground in Inverness, Scotland","k":["stadium"]},

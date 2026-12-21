@@ -280,7 +280,7 @@
 {"i":"en38670451","n":"Clatterbridge Hospital","lat":53.3332,"lon":-3.02419,"c":"史","q":"Q14956827","y":1830,"d":"Hospital in Merseyside, England","k":["hospital"]},
 {"i":"en38670703","n":"Arrowe Park Hospital","lat":53.36988,"lon":-3.09598,"c":"史","q":"Q14956828","y":1982,"d":"Hospital in Wirral, Merseyside, United Kingdom","k":["hospital"]},
 {"i":"en39348103","n":"Hilbre Island Lighthouse","lat":53.38311,"lon":-3.2285,"c":"史","q":"Q15224005","y":1927,"d":"Lighthouse","k":["lighthouse"]},
-{"i":"en39891658","n":"Clatterbridge Health Park","lat":53.3351,"lon":-3.0226,"c":"史","q":"Q16890414","d":"Health care campus in Merseyside, England"},
+{"i":"en39891658","n":"Clatterbridge Health Park","lat":53.3351,"lon":-3.0226,"c":"史","q":"Q16890414","d":"Health care campus in Merseyside, England","k":["campus"]},
 {"i":"en40157345","n":"Coronation Gardens, West Kirby","lat":53.3665,"lon":-3.1827,"c":"史","q":"Q15211718","y":1938,"d":"Public park in the Wirral, England","k":["park"]},
 {"i":"en40802508","n":"2014 Open Championship","lat":53.385,"lon":-3.19,"c":"史","q":"Q15734272","y":2014,"d":"2014 golf tournament held at the Royal Liverpool Golf Club, Hoylake, Wirral, England","k":["The Open Championship"]},
 {"i":"en40849835","n":"Marine Point","lat":53.44066,"lon":-3.04562,"c":"史","q":"Q16997361","d":"Shopping mall in Merseyside, England","k":["shopping center"]},

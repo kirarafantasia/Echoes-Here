@@ -116,7 +116,7 @@
 {"i":"en72690117","n":"Murder of Elizabeth McCabe","lat":56.49495,"lon":-3.04012,"c":"史","q":"Q116291223","d":"1980 murder case in Scotland","k":["homicide"]},
 {"i":"en72813050","n":"Lindores Abbey distillery","lat":56.3518,"lon":-3.2254,"c":"史","q":"Q116692697","d":"Scotch whisky distillery","k":["whisky distillery"]},
 {"i":"en83564843","n":"Liff Parish Church","lat":56.4827,"lon":-3.08437,"c":"史","q":"Q141452098","d":"Church in Angus, Scotland","k":["church building"]},
-{"i":"en83663786","n":"Kinnaird Castle, Kinnaird","lat":56.44619,"lon":-3.23239,"c":"史","q":"Q140690605","d":"Scottish castle"},
+{"i":"en83663786","n":"Kinnaird Castle, Kinnaird","lat":56.44619,"lon":-3.23239,"c":"史","q":"Q140690605","d":"Scottish castle","k":["keep"]},
 {"i":"en84008540","n":"Ardler Primary School","lat":56.48884,"lon":-3.0137,"c":"史","q":"Q141307517","d":"School in Dundee, Scotland","k":["school"]},
 {"i":"en84009387","n":"Craigowl Primary School","lat":56.4955,"lon":-3.01334,"c":"史","q":"Q141307687","d":"State primary school","k":["school"]},
 {"i":"en84012166","n":"St. Andrew's RC Primary School","lat":56.49263,"lon":-3.00438,"c":"史","q":"Q141308437","d":"Primary school","k":["school"]}

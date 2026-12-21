@@ -36,5 +36,5 @@
 {"i":"en68820399","n":"Kirkmichael, Moray","lat":57.30889,"lon":-3.41778,"c":"史","q":"Q68826163","d":"Civil parish in Moray, Scotland","k":["civil parish"]},
 {"i":"en71207067","n":"Dalmunach distillery","lat":57.45488,"lon":-3.30053,"c":"史","q":"Q25621852","y":2014,"d":"Scotch whisky distillery","k":["whisky distillery"]},
 {"i":"en77639731","n":"Inveravon, Moray","lat":57.30889,"lon":-3.41778,"c":"史","q":"Q68815705","d":"Parish in Moray, Scotland","k":["civil parish"]},
-{"i":"en85018863","n":"Castle Stripe","lat":57.40804,"lon":-3.35849,"c":"史","d":"Scottish castle"}
+{"i":"en85018863","n":"Castle Stripe","lat":57.40804,"lon":-3.35849,"c":"史","q":"Q142610704","d":"Scottish castle","k":["keep","tower house"]}
 ]

@@ -190,7 +190,7 @@
 {"i":"en44083502","n":"The Mill (building)","lat":52.0523,"lon":1.1554,"c":"史","q":"Q18393458","y":2009,"d":"Residential in Suffolk, United Kingdom","k":["building"]},
 {"i":"en44093312","n":"Endeavour House","lat":52.05405,"lon":1.14345,"c":"史","q":"Q18353553","y":2003,"d":"County building in Ipswich, Suffolk, England","k":["building"]},
 {"i":"en44253130","n":"Grafton House","lat":52.05369,"lon":1.14322,"c":"史","q":"Q18392414","d":"Office building in Ipswich, Suffolk, England","k":["office building"]},
-{"i":"en44255628","n":"Ipswich Crown Court","lat":52.0532,"lon":1.1442,"c":"史","q":"Q18385203","d":"Judicial building in Ipswich, England"},
+{"i":"en44255628","n":"Ipswich Crown Court","lat":52.0532,"lon":1.1442,"c":"史","q":"Q18385203","d":"Judicial building in Ipswich, England","k":["courthouse"]},
 {"i":"en44257274","n":"Buttermarket Centre, Ipswich","lat":52.0565,"lon":1.154,"c":"史","q":"Q18393378","d":"Shopping centre in Ipswich, England","k":["shopping center"]},
 {"i":"en44269868","n":"Sir Bobby Robson Bridge","lat":52.0529,"lon":1.141,"c":"史","q":"Q18647729","d":"Footbridge in Ipswich, England","k":["footbridge"]},
 {"i":"en44271275","n":"Ipswich Village Development","lat":52.0546,"lon":1.1442,"c":"史","q":"Q18391544","k":["human settlement"]},

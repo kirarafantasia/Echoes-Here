@@ -289,7 +289,8 @@
 {"i":"en82309688","n":"Trench Meadows","lat":53.845,"lon":-1.8025,"c":"史","q":"Q138537546","d":"Protected area in West Yorkshire, England","k":["site of special scientific interest"]},
 {"i":"en82342289","n":"Keighley Tarn","lat":53.877,"lon":-1.941,"c":"史","q":"Q139256337","d":"Upland lake in West Yorkshire, England","k":["lake"]},
 {"i":"en82465940","n":"North Beck","lat":53.8631,"lon":-1.9065,"c":"史","q":"Q140461592","d":"Watercourse in West Yorkshire, England","k":["river"]},
-{"i":"en83188969","n":"Shipley Clock Tower","lat":53.83415,"lon":-1.77739,"c":"史","q":"Q139995626","d":"Clock tower in Shipley, England"},
+{"i":"en83188969","n":"Shipley Clock Tower","lat":53.83415,"lon":-1.77739,"c":"史","q":"Q139995626","d":"Clock tower in Shipley, England","k":["clock tower"]},
 {"i":"en83259567","n":"Dowley Gap Aqueduct","lat":53.84033,"lon":-1.81536,"c":"史","q":"Q140680815","d":"Aqueduct in West Yorkshire, England","k":["bridge"]},
-{"i":"en84855033","n":"Harecroft","lat":53.8176,"lon":-1.8776,"c":"史","q":"Q142319852","d":"Hamlet in West Yorkshire, England","k":["hamlet"]}
+{"i":"en84855033","n":"Harecroft","lat":53.8176,"lon":-1.8776,"c":"史","q":"Q142319852","d":"Hamlet in West Yorkshire, England","k":["hamlet"]},
+{"i":"en85011698","n":"Lob Ghyll Viaduct","lat":53.9675,"lon":-1.8963,"c":"史","q":"Q116258676","y":1888,"d":"Railway viaduct in North Yorkshire, England","k":["railway viaduct"]}
 ]

@@ -107,7 +107,7 @@
 {"i":"en42204746","n":"Goole and District Hospital","lat":53.71656,"lon":-0.87449,"c":"史","q":"Q16966314","y":1988,"d":"Hospital in East Riding of Yorkshire, England","k":["hospital"]},
 {"i":"en42680331","n":"Thorne Colliery","lat":53.6355,"lon":-0.935,"c":"史","q":"Q17062564","d":"Former coal mine in South Yorkshire, England","k":["mine"]},
 {"i":"en53961424","n":"White Rose Project","lat":53.7423,"lon":-0.9923,"c":"史","q":"Q30673453","k":["coal-fired power station"]},
-{"i":"en57910506","n":"Siemens Goole","lat":53.6993,"lon":-0.8937,"c":"史","q":"Q55885937","d":"Rolling stock factory in the East Riding of Yorkshire, England"},
+{"i":"en57910506","n":"Siemens Goole","lat":53.6993,"lon":-0.8937,"c":"史","q":"Q55885937","d":"Rolling stock factory in the East Riding of Yorkshire, England","k":["factory"]},
 {"i":"en58550160","n":"West Park, Goole","lat":53.7108,"lon":-0.8939,"c":"史","q":"Q60744965","y":1923,"d":"Park in Goole, East Riding of Yorkshire, England","k":["urban park"]},
 {"i":"en60808855","n":"Crowle Peatland Railway","lat":53.61778,"lon":-0.85583,"c":"史","q":"Q65071801","d":"Railway museum in Crowle, England","k":["narrow-gauge railway","railway museum"]},
 {"i":"en63510942","n":"Drax Hales railway station","lat":53.72435,"lon":-0.98598,"c":"史","q":"Q96376620","y":1912,"d":"Disused railway station in North Yorkshire, England","k":["railway station"]},

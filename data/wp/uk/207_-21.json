@@ -40,7 +40,7 @@
 {"i":"en44963181","n":"Middle Mill","lat":51.88806,"lon":-5.18917,"c":"史","q":"Q25171352","d":"Village in Pembrokeshire, Wales","k":["hamlet"]},
 {"i":"en46493463","n":"Granston","lat":51.96,"lon":-5.07,"c":"史","q":"Q20007208","d":"Village and parish in Pembrokeshire, Wales","k":["hamlet"]},
 {"i":"en46512717","n":"Haroldston West","lat":51.79,"lon":-5.1,"c":"史","q":"Q20007210","d":"Parish in Pembrokeshire, Wales","k":["village"]},
-{"i":"en49988282","n":"Solva Woollen Mill","lat":51.88856,"lon":-5.19004,"c":"史","q":"Q23657117"},
+{"i":"en49988282","n":"Solva Woollen Mill","lat":51.88856,"lon":-5.19004,"c":"史","q":"Q23657117","k":["textile factory"]},
 {"i":"en55382530","n":"Cuffern Manor, Pembrokeshire","lat":51.8505,"lon":-5.059,"c":"史","q":"Q42953924","k":["country house"]},
 {"i":"en56702767","n":"Manorowen","lat":51.98,"lon":-5.01,"c":"史","q":"Q50228969","d":"Village in Pembrokeshire, Wales","k":["village"]},
 {"i":"en59836162","n":"Treffynnon, Pembrokeshire","lat":51.91667,"lon":-5.13333,"c":"史","q":"Q20601076","d":"Human settlement in Wales","k":["hamlet"]},

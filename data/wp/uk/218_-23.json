@@ -14,7 +14,7 @@
 {"i":"en2447352","n":"Bangor Castle","lat":54.6564,"lon":-5.6694,"c":"史","q":"Q4855552","d":"Municipal building in Bangor, Northern Ireland","k":["country house"]},
 {"i":"en2447604","n":"Ward Park","lat":54.659,"lon":-5.66,"c":"史","q":"Q7969060","d":"Park in Bangor, County Down, Northern Ireland","k":["park"]},
 {"i":"en2452486","n":"Tonic Cinema","lat":54.661,"lon":-5.661,"c":"史","q":"Q7821378","k":["destroyed building or structure","movie theater"]},
-{"i":"en2452723","n":"Bangor Old Custom House","lat":54.6648,"lon":-5.6674,"c":"史","q":"Q4855567","d":"17th-century building located in Bangor, Northern Ireland"},
+{"i":"en2452723","n":"Bangor Old Custom House","lat":54.6648,"lon":-5.6674,"c":"史","q":"Q4855567","d":"17th-century building located in Bangor, Northern Ireland","k":["custom house"]},
 {"i":"en2997076","n":"Helen's Bay","lat":54.67,"lon":-5.735,"c":"史","q":"Q205207","d":"Village in County Down, Northern Ireland","k":["village"]},
 {"i":"en3490834","n":"Bangor Grammar School","lat":54.64357,"lon":-5.6478,"c":"史","q":"Q4855561","y":1856,"d":"Voluntary grammar school in Bangor, Down, Northern Ireland","k":["grammar school"]},
 {"i":"en3509143","n":"Mount Stewart","lat":54.555,"lon":-5.608,"c":"史","q":"Q155885","y":2013,"d":"Historic residence in Northern Ireland","k":["art museum","historic house"]},

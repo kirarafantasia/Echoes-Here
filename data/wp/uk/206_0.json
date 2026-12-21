@@ -515,7 +515,7 @@
 {"i":"en35207176","n":"Romford Garden Suburb","lat":51.59,"lon":0.1925,"c":"史","q":"Q86116730","d":"Housing estate in London, England","k":["housing development"]},
 {"i":"en35472027","n":"Brookside Theatre","lat":51.5761,"lon":0.1853,"c":"史","q":"Q4975121","d":"Theatre in Romford, London Borough of Havering, England","k":["theatre building"]},
 {"i":"en36472708","n":"Pioneer Point","lat":51.55699,"lon":0.07059,"c":"史","q":"Q7196764","d":"Commercial in London, England","k":["building complex"]},
-{"i":"en36575338","n":"University of East London Stratford Campus","lat":51.54341,"lon":0.00961,"c":"史","q":"Q7895352","y":1900,"d":"College in London Borough of Newham, England"},
+{"i":"en36575338","n":"University of East London Stratford Campus","lat":51.54341,"lon":0.00961,"c":"史","q":"Q7895352","y":1900,"d":"College in London Borough of Newham, England","k":["campus"]},
 {"i":"en36728335","n":"Beam Park railway station","lat":51.52361,"lon":0.17028,"c":"史","q":"Q39045366","d":"Planned railway station to serve Beam Park, London","k":["proposed railway station"]},
 {"i":"en36945845","n":"British Institute of Technology, England","lat":51.54611,"lon":0.02333,"c":"史","q":"Q4970121","y":1999,"d":"Education organization in London, United Kingdom","k":["educational institution"]},
 {"i":"en36988376","n":"Thornwood, Essex","lat":51.7253,"lon":0.12612,"c":"史","q":"Q7796590","d":"Hamlet in Essex, England","k":["hamlet"]},

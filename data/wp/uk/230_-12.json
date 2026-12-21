@@ -62,5 +62,6 @@
 {"i":"en59638620","n":"Blackhillock Substation","lat":57.523,"lon":-2.948,"c":"史","q":"Q60569759","d":"Electrical substation in Scotland","k":["electrical substation"]},
 {"i":"en61599693","n":"Strathisla Mills railway station","lat":57.54687,"lon":-2.95575,"c":"史","q":"Q68377125","y":1985,"d":"Disused railway station in Keith, Moray","k":["railway station"]},
 {"i":"en62657588","n":"Daugh Castle","lat":57.5165,"lon":-2.8256,"c":"史","q":"Q79806889","k":["castle"]},
-{"i":"en76420293","n":"Buckie Lifeboat Station","lat":57.68083,"lon":-2.95278,"c":"史","q":"Q108328433","d":"RNLI lifeboat station in Moray, Scotland","k":["lifeboat station"]}
+{"i":"en76420293","n":"Buckie Lifeboat Station","lat":57.68083,"lon":-2.95278,"c":"史","q":"Q108328433","d":"RNLI lifeboat station in Moray, Scotland","k":["lifeboat station"]},
+{"i":"en85076550","n":"House of Skeith","lat":57.63016,"lon":-2.83067,"c":"史","d":"Castle in Moray, Scotland"}
 ]

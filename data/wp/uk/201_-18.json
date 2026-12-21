@@ -116,5 +116,5 @@
 {"i":"en52196903","n":"Portnadler Bay","lat":50.337,"lon":-4.464,"c":"史","q":"Q28404775","d":"Bay in Cornwall, England","k":["bay"]},
 {"i":"en59020728","n":"Looe Lifeboat Station","lat":50.352,"lon":-4.4532,"c":"史","q":"Q59155451","d":"RNLI lifeboat station in Cornwall, England","k":["lifeboat station"]},
 {"i":"en69939186","n":"St Ive and Pensilva","lat":50.48,"lon":-4.382,"c":"史","q":"Q107263902","d":"Civil parish in Cornwall, England","k":["civil parish"]},
-{"i":"en70473601","n":"Tregantle Down Battery","lat":50.3559,"lon":-4.2644,"c":"史","q":"Q111942420","d":"Former gun battery in south east Cornwall"}
+{"i":"en70473601","n":"Tregantle Down Battery","lat":50.3559,"lon":-4.2644,"c":"史","q":"Q111942420","d":"Former gun battery in south east Cornwall","k":["coastal battery"]}
 ]

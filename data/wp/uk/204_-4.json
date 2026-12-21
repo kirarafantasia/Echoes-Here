@@ -211,7 +211,7 @@
 {"i":"en61328953","n":"West Street Cemetery","lat":51.2096,"lon":-0.8105,"c":"史","q":"Q85815090","d":"Cemetery in Surrey, England","k":["cemetery"]},
 {"i":"en61361929","n":"Lynchmere Commons","lat":51.072,"lon":-0.768,"c":"史","q":"Q65963811","d":"Nature reserve in West Sussex, England","k":["nature reserve"]},
 {"i":"en61726027","n":"Green Lane Cemetery, Farnham","lat":51.2005,"lon":-0.8085,"c":"史","q":"Q85764516","d":"Cemetery in Surrey, England","k":["cemetery"]},
-{"i":"en61866831","n":"Storming of Farnham Castle","lat":51.21889,"lon":-0.80278,"c":"史","q":"Q85803611","y":1642,"d":"Storming of the First English Civil War"},
+{"i":"en61866831","n":"Storming of Farnham Castle","lat":51.21889,"lon":-0.80278,"c":"史","q":"Q85803611","y":1642,"d":"Storming of the First English Civil War","k":["battle"]},
 {"i":"en62708108","n":"Petersfield Hospital","lat":51.004,"lon":-0.9423,"c":"史","q":"Q30292859","d":"Hospital in England","k":["hospital","medical organization"]},
 {"i":"en63566745","n":"Mubarak Mosque, Tilford","lat":51.19069,"lon":-0.751,"c":"史","q":"Q96394235","y":2019,"d":"Mosque in England and headquarters of Ahmadiyya faith","k":["mosque"]},
 {"i":"en63575066","n":"Upper Hale Cemetery, Farnham","lat":51.23527,"lon":-0.80018,"c":"史","q":"Q96412864","d":"Cemetery in Surrey, England","k":["cemetery"]},

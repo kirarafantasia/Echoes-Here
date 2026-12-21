@@ -145,7 +145,7 @@
 {"i":"en68773763","n":"Painswick Stream","lat":51.7412,"lon":-2.2299,"c":"史","q":"Q108803847","d":"River in England","k":["river"]},
 {"i":"en68854882","n":"Westonbirt","lat":51.6019,"lon":-2.2225,"c":"史","q":"Q23891261","d":"Village in Gloucestershire, England","k":["village"]},
 {"i":"en69042887","n":"Nailsworth Stream","lat":51.7395,"lon":-2.2419,"c":"史","q":"Q108966819","d":"River in England","k":["river"]},
-{"i":"en69718198","n":"Dyson Institute Village","lat":51.5975,"lon":-2.1075,"c":"史","q":"Q110517296","d":"Modular student housing pods"},
+{"i":"en69718198","n":"Dyson Institute Village","lat":51.5975,"lon":-2.1075,"c":"史","q":"Q110517296","d":"Modular student housing pods","k":["dormitory"]},
 {"i":"en71577557","n":"RAF Long Newnton","lat":51.62611,"lon":-2.10444,"c":"史","q":"Q113800696","y":1940,"k":["Royal Air Force station"]},
 {"i":"en72057859","n":"Blackboy Clock","lat":51.74388,"lon":-2.21326,"c":"史","q":"Q115801627","y":1774,"d":"Clock in Stroud","k":["jacquemart"]},
 {"i":"en75010539","n":"Nailsworth Town Hall","lat":51.6927,"lon":-2.2196,"c":"史","q":"Q122978132","d":"Municipal building in Nailsworth, Gloucestershire, England","k":["city hall"]},

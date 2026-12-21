@@ -553,5 +553,6 @@
 {"i":"en80217001","n":"Cawder Golf Club","lat":55.927,"lon":-4.233,"c":"史","q":"Q135177598","d":"Scottish golf club","k":["golf course"]},
 {"i":"en81318374","n":"Cowlairs train collision","lat":55.88056,"lon":-4.23889,"c":"史","q":"Q136649944","y":1850,"d":"1850 train collision in Cowlairs, Scotland","k":["railway accident"]},
 {"i":"en81769187","n":"Shettleston Harriers","lat":55.85337,"lon":-4.22165,"c":"史","q":"Q137479175","d":"Scottish athletics club","k":["sports club"]},
-{"i":"en83772593","n":"St Peter's Cemetery, Dalbeth","lat":55.8402,"lon":-4.18556,"c":"史","q":"Q141284131","d":"Victorian cemetery in Glasgow, Scotland","k":["cemetery"]}
+{"i":"en83772593","n":"St Peter's Cemetery, Dalbeth","lat":55.8402,"lon":-4.18556,"c":"史","q":"Q141284131","d":"Victorian cemetery in Glasgow, Scotland","k":["cemetery"]},
+{"i":"en85080036","n":"The Steps Bar","lat":55.8591,"lon":-4.2486,"c":"史","d":"Listed pub in Glasgow, Scotland"}
 ]

@@ -115,7 +115,7 @@
 {"i":"en8656695","n":"Horspath","lat":51.738,"lon":-1.174,"c":"史","q":"Q2650730","d":"Village in Oxfordshire, England","k":["civil parish","village"]},
 {"i":"en8691884","n":"Roger Bannister running track","lat":51.7459,"lon":-1.2431,"c":"史","q":"Q7357835","y":1876,"d":"Athletics running track and stadium in Oxford, England","k":["sports venue"]},
 {"i":"en8772810","n":"Woodcote","lat":51.534,"lon":-1.072,"c":"史","q":"Q8032531","d":"Village in Oxfordshire, England","k":["civil parish","village"]},
-{"i":"en9273331","n":"Warneford Meadow","lat":51.74917,"lon":-1.21917,"c":"史","q":"Q7969683","d":"Grassland in Oxfordshire, England"},
+{"i":"en9273331","n":"Warneford Meadow","lat":51.74917,"lon":-1.21917,"c":"史","q":"Q7969683","d":"Grassland in Oxfordshire, England","k":["meadow"]},
 {"i":"en9423845","n":"Fulscot","lat":51.596,"lon":-1.214,"c":"史","q":"Q5508383","d":"Hamlet in Oxfordshire, England","k":["village"]},
 {"i":"en9466314","n":"North Moreton","lat":51.602,"lon":-1.192,"c":"史","q":"Q1816416","d":"Village in Oxfordshire, England","k":["civil parish","village"]},
 {"i":"en9503337","n":"Drayton St. Leonard","lat":51.663,"lon":-1.138,"c":"史","q":"Q673866","d":"Village in Oxfordshire, England","k":["civil parish","village"]},

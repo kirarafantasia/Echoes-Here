@@ -14,10 +14,10 @@
 {"i":"en9916050","n":"Bankfoot","lat":56.501,"lon":-3.516,"c":"史","q":"Q1013600","d":"Human settlement in Scotland","k":["village"]},
 {"i":"en11061700","n":"Kinnaird, Atholl","lat":56.71186,"lon":-3.70872,"c":"史","q":"Q6414015","d":"Human settlement in Scotland","k":["village"]},
 {"i":"en11082900","n":"Dalguise","lat":56.60938,"lon":-3.64543,"c":"史","q":"Q5210849","d":"Human settlement in Scotland","k":["village"]},
-{"i":"en11245230","n":"Kirkmichael, Perth and Kinross","lat":56.724,"lon":-3.505,"c":"史","q":"Q3775721","d":"Human settlement in Scotland","k":["village"]},
+{"i":"en11245230","n":"Kirkmichael, Perth and Kinross","lat":56.724,"lon":-3.505,"c":"史","q":"Q3775721","d":"Village in Perth and Kinross, Scotland","k":["village"]},
 {"i":"en13307270","n":"Birnam, Perth and Kinross","lat":56.557,"lon":-3.576,"c":"史","q":"Q4087058","d":"Human settlement in Scotland","k":["town"]},
 {"i":"en14149087","n":"River Braan","lat":56.55,"lon":-3.58333,"c":"史","q":"Q7337177","d":"River in Scotland","k":["river"]},
-{"i":"en15409741","n":"Roman Catholic Diocese of Dunkeld","lat":56.565,"lon":-3.585,"c":"史","q":"Q868567","y":1878,"d":"Roman Catholic diocese in Scotland","k":["Diocese of the Catholic Church"]},
+{"i":"en15409741","n":"Roman Catholic Diocese of Dunkeld","lat":56.565,"lon":-3.585,"c":"史","q":"Q868567","y":1878,"d":"Roman Catholic diocese in Scotland","k":["diocese of the Catholic Church"]},
 {"i":"en17185077","n":"The Old Mill Inn","lat":56.7037,"lon":-3.73421,"c":"史","q":"Q113993363","d":"Public house in Perth, Scotland","k":["pub"]},
 {"i":"en18066235","n":"Waterloo, Perth and Kinross","lat":56.5138,"lon":-3.53077,"c":"史","q":"Q7974194","d":"Human settlement in Scotland","k":["village"]},
 {"i":"en20553615","n":"Ballechin House","lat":56.66171,"lon":-3.7385,"c":"史","q":"Q4851572","d":"Estate home in Perthshire, Scotland","k":["country house"]},
@@ -53,7 +53,7 @@
 {"i":"en71842833","n":"Murthly House","lat":56.5402,"lon":-3.5105,"c":"史","q":"Q114566140","d":"Mansion in Perth and Kinross, Scotland","k":["country house"]},
 {"i":"en73147747","n":"Ballechin Wood","lat":56.67393,"lon":-3.73603,"c":"史","q":"Q117085526","k":["forest"]},
 {"i":"en73424515","n":"Hermitage Douglas-fir","lat":56.559,"lon":-3.621,"c":"史","q":"Q117705782","d":"Douglas-fir tree in Dunkeld, Scotland","k":["Pseudotsuga menziesii"]},
-{"i":"en74450290","n":"Tomb of the Wolf of Badenoch","lat":56.565,"lon":-3.58972,"c":"史","q":"Q121308056"},
+{"i":"en74450290","n":"Tomb of the Wolf of Badenoch","lat":56.565,"lon":-3.58972,"c":"史","q":"Q121308056","d":"Tomb in Perthshire, Scotland"},
 {"i":"en76800811","n":"Inchmagrannachan","lat":56.58194,"lon":-3.6275,"c":"史","q":"Q129565947","d":"Hamlet in Scotland","k":["hamlet"]},
 {"i":"en77391881","n":"Jubilee Bridge (Tay)","lat":56.5756,"lon":-3.6219,"c":"史","q":"Q124962645","d":"Road bridge in Perth and Kinross, Scotland","k":["road bridge"]}
 ]

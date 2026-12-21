@@ -76,5 +76,5 @@
 {"i":"en72951381","n":"Glenlossie distillery","lat":57.5989,"lon":-3.3183,"c":"史","q":"Q1531018","y":1876,"d":"Scottish distillery","k":["whisky distillery"]},
 {"i":"en78762422","n":"Lossiemouth Lifeboat Station","lat":57.72447,"lon":-3.28419,"c":"史","q":"Q131603435","d":"Former RNLI lifeboat station in Moray, Scotland","k":["lifeboat station"]},
 {"i":"en80501646","n":"Clackmarras","lat":57.61096,"lon":-3.26116,"c":"史","q":"Q135631086","d":"Hamlet in Moray, Scotland","k":["hamlet"]},
-{"i":"en83707510","n":"Tor Castle, Moray","lat":57.5586,"lon":-3.46354,"c":"史","q":"Q140779308","d":"Scottish castle"}
+{"i":"en83707510","n":"Tor Castle, Moray","lat":57.5586,"lon":-3.46354,"c":"史","q":"Q140779308","d":"Scottish castle","k":["castle"]}
 ]

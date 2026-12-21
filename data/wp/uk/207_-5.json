@@ -203,7 +203,7 @@
 {"i":"en63601362","n":"CS Lewis Nature Reserve","lat":51.755,"lon":-1.19,"c":"史","q":"Q89800297","d":"Nature reserve in Risinghurst, Oxfordshire, England","k":["nature reserve"]},
 {"i":"en63673009","n":"Big Data Institute","lat":51.75287,"lon":-1.21491,"c":"史","q":"Q96373527","d":"Research institute at the University of Oxford","k":["research institute"]},
 {"i":"en63676491","n":"Old Road, Oxford","lat":51.753,"lon":-1.195,"c":"史","q":"Q96397271","d":"Road in Headington, east Oxford, England","k":["road"]},
-{"i":"en63676499","n":"Old Road Campus","lat":51.75253,"lon":-1.21522,"c":"史","q":"Q44195189","d":"Oxford University Research Campus"},
+{"i":"en63676499","n":"Old Road Campus","lat":51.75253,"lon":-1.21522,"c":"史","q":"Q44195189","d":"Oxford University Research Campus","k":["campus"]},
 {"i":"en63677789","n":"Jenner Institute","lat":51.75193,"lon":-1.2163,"c":"史","q":"Q5343754","y":2005,"d":"Vaccine research institute in Oxford","k":["facility","organization"]},
 {"i":"en63678425","n":"Richard Doll Building","lat":51.75166,"lon":-1.21549,"c":"史","q":"Q96401881","k":["university building"]},
 {"i":"en64154257","n":"Ardley Trackways","lat":51.921,"lon":-1.215,"c":"史","q":"Q96000721","d":"Protected area in Oxfordshire, England","k":["paleontological site"]},

@@ -332,5 +332,5 @@
 {"i":"en74217932","n":"Newton Community Hospital","lat":53.4459,"lon":-2.635,"c":"史","q":"Q30292789","d":"Hospital in England","k":["hospital","medical organization"]},
 {"i":"en76147276","n":"Ashton-in-Makerfield Town Hall","lat":53.4873,"lon":-2.6393,"c":"史","q":"Q124624054","d":"Municipal building in Ashton-in-Makerfield, Greater Manchester, England","k":["city hall"]},
 {"i":"en78365764","n":"Compact Linear Accelerator for Research and Applications","lat":53.34293,"lon":-2.64067,"c":"史","q":"Q131465502","d":"Science facility","k":["particle accelerator"]},
-{"i":"en84943645","n":"Parr Moss rail incident","lat":53.4387,"lon":-2.682,"c":"史","d":"1833 rail accident"}
+{"i":"en84943645","n":"Parr Moss rail incident","lat":53.4387,"lon":-2.682,"c":"史","q":"Q142697343","d":"1833 rail accident","k":["railway accident"]}
 ]

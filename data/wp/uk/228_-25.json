@@ -20,13 +20,12 @@
 {"i":"en19537087","n":"Loch Coruisk","lat":57.2074,"lon":-6.169,"c":"史","q":"Q958388","d":"Freshwater loch in Highlands, Scotland","k":["lake"]},
 {"i":"en25191990","n":"Strathaird","lat":57.146,"lon":-6.104,"c":"史","q":"Q7622018","d":"Peninsula on the Isle of Skye, Scotland, UK","k":["peninsula"]},
 {"i":"en35275015","n":"High Pasture Cave","lat":57.21389,"lon":-6.01111,"c":"史","q":"Q538929","d":"Cave and archaeological site in the United Kingdom","k":["archaeological site","cave"]},
-{"i":"en39001770","n":"Scavaig River","lat":57.20083,"lon":-6.16278,"c":"史","q":"Q12068415","d":"River in Scotland","k":["river"]},
+{"i":"en39001770","n":"Scavaig River","lat":57.1981,"lon":-6.1585,"c":"史","q":"Q12068415","k":["river"]},
 {"i":"en43382243","n":"Kilmaluag Formation","lat":57.2,"lon":-6.1,"c":"史","q":"Q7107712","d":"Geologic formation in Scotland","k":["geological formation"]},
 {"i":"en60971542","n":"Garbh-bheinn (Skye)","lat":57.23311,"lon":-6.09247,"c":"史","q":"Q65044165","d":"Mountain on the Isle of Skye, Scotland","k":["mountain"]},
 {"i":"en61043788","n":"Belig","lat":57.24098,"lon":-6.07228,"c":"史","q":"Q13194542","d":"Mountain on the Isle of Skye, Scotland","k":["mountain"]},
 {"i":"en65281409","n":"Cuillin Sound","lat":57.0863,"lon":-6.222,"c":"史","q":"Q101004370","d":"Inlet in the Inner Hebrides, Scotland","k":["sound"]},
 {"i":"en66166236","n":"Sgùrr Dubh Mòr","lat":57.205,"lon":-6.21083,"c":"史","q":"Q13194813","d":"944-metre mountain in Cuillins, Scotland","k":["mountain"]},
 {"i":"en66183284","n":"Sgùrr nan Eag","lat":57.19583,"lon":-6.21139,"c":"史","q":"Q24677937","d":"Mountain in the Cuillins, Scotland","k":["mountain"]},
-{"i":"en80064855","n":"Loch Slapin","lat":57.17422,"lon":-6.01911,"c":"史","q":"Q3123496","d":"Sea loch in Highland, Scotland","k":["inlet"]},
-{"i":"en84797585","n":"Loch na Cuilce","lat":57.19722,"lon":-6.15833,"c":"史","q":"Q20618182","d":"Sea loch on the Isle of Skye, Scotland","k":["lake"]}
+{"i":"en80064855","n":"Loch Slapin","lat":57.17422,"lon":-6.01911,"c":"史","q":"Q3123496","d":"Sea loch in Highland, Scotland","k":["inlet"]}
 ]

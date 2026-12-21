@@ -111,7 +111,7 @@
 {"i":"en5287890","n":"Haslingden Grane","lat":53.701,"lon":-2.365,"c":"史","q":"Q5679322","d":"Human settlement in England","k":["hamlet"]},
 {"i":"en5383815","n":"Heaton, Greater Manchester","lat":53.581,"lon":-2.462,"c":"史","q":"Q5694404","d":"Human settlement in England","k":["suburb"]},
 {"i":"en5383952","n":"Markland Hill","lat":53.5834,"lon":-2.4764,"c":"史","q":"Q6771087","k":["suburb"]},
-{"i":"en5384160","n":"Doffcocker","lat":53.5915,"lon":-2.4697,"c":"史","q":"Q5288120","k":["neighborhood"]},
+{"i":"en5384160","n":"Doffcocker","lat":53.5915,"lon":-2.4697,"c":"史","q":"Q5288120","d":"District in England","k":["neighborhood"]},
 {"i":"en5384362","n":"Halliwell, Greater Manchester","lat":53.59,"lon":-2.447,"c":"史","q":"Q5643015","d":"Human settlement in England","k":["civil parish","suburb"]},
 {"i":"en5477592","n":"Walmersley","lat":53.6166,"lon":-2.3,"c":"史","q":"Q7963537","d":"Human settlement in England","k":["village"]},
 {"i":"en5512615","n":"Summerseat railway station","lat":53.6275,"lon":-2.3145,"c":"史","q":"Q7637658","y":1846,"d":"Heritage railway station in Greater Manchester, England","k":["railway station","station located on surface"]},
@@ -211,7 +211,7 @@
 {"i":"en12910283","n":"Bolholt","lat":53.599,"lon":-2.331,"c":"史","q":"Q4939418","d":"Area of Bury, Greater Manchester, England","k":["village"]},
 {"i":"en13076696","n":"Agecroft Power Station","lat":53.5154,"lon":-2.3009,"c":"史","q":"Q4691942","d":"Former coal-fired power station in England","k":["coal-fired power station"]},
 {"i":"en13092632","n":"Radcliffe Power Station","lat":53.55353,"lon":-2.33952,"c":"史","q":"Q7280035","d":"Former coal-fired power station","k":["coal-fired power station"]},
-{"i":"en13097351","n":"Bolton TIC","lat":53.555,"lon":-2.4232,"c":"史","q":"Q4940232"},
+{"i":"en13097351","n":"Bolton TIC","lat":53.555,"lon":-2.4232,"c":"史","q":"Q4940232","k":["educational institution"]},
 {"i":"en13110912","n":"Outwood Colliery","lat":53.54915,"lon":-2.33896,"c":"史","q":"Q7113094","k":["mine"]},
 {"i":"en13128136","n":"Ringley Road railway station","lat":53.54805,"lon":-2.34078,"c":"史","q":"Q7334921","y":1847,"d":"Former railway station in Greater Manchester, England","k":["railway station"]},
 {"i":"en13153282","n":"Horrocks Fold","lat":53.613,"lon":-2.448,"c":"史","q":"Q5905127","d":"Human settlement in England","k":["village"]},
@@ -443,7 +443,7 @@
 {"i":"en46547995","n":"Bircle","lat":53.606,"lon":-2.259,"c":"史","q":"Q19871247","d":"Human settlement in England","k":["parish"]},
 {"i":"en46563272","n":"Jericho, Bury","lat":53.6025,"lon":-2.2552,"c":"史","q":"Q19885275","d":"Human settlement in England","k":["suburb"]},
 {"i":"en47161751","n":"Darwen Cemetery","lat":53.6787,"lon":-2.46,"c":"史","q":"Q20709428","d":"Cemetery in Lancashire, England","k":["cemetery"]},
-{"i":"en47827977","n":"Sha'arei Shalom","lat":53.55288,"lon":-2.29538,"c":"史","q":"Q21062056","d":"Reform Jewish congregation"},
+{"i":"en47827977","n":"Sha'arei Shalom","lat":53.55288,"lon":-2.29538,"c":"史","q":"Q21062056","d":"Reform Jewish congregation","k":["Jewish community"]},
 {"i":"en48206119","n":"Pendlebury Children's Hospital","lat":53.5066,"lon":-2.3188,"c":"史","q":"Q60740272","y":1829,"d":"Hospital in Salford, England","k":["former hospital","hospital"]},
 {"i":"en48384711","n":"Darwen Aldridge Enterprise Studio","lat":53.6962,"lon":-2.4707,"c":"史","q":"Q23305552","y":2013,"d":"Studio school in Darwen, Lancashire, England","k":["school","secondary school"]},
 {"i":"en48575513","n":"Bolton Crook Street railway station","lat":53.5734,"lon":-2.4312,"c":"史","q":"Q23018596","y":1871,"d":"Disused railway station in Bolton, Greater Manchester","k":["railway station"]},
@@ -512,6 +512,6 @@
 {"i":"en78181109","n":"Blackburn Exchange Assembly Rooms","lat":53.74969,"lon":-2.48498,"c":"史","q":"Q133694346","d":"Historic building built in 1860","k":["building"]},
 {"i":"en80789761","n":"Bolton Market","lat":53.57639,"lon":-2.43278,"c":"史","q":"Q136085444","d":"Market in Greater Manchester, England","k":["market"]},
 {"i":"en81686766","n":"Simister Island","lat":53.54982,"lon":-2.26061,"c":"史","q":"Q137299575","d":"Motorway interchange in Greater Manchester, England"},
-{"i":"en83685835","n":"St Joseph's Convent, Salford","lat":53.5044,"lon":-2.36934,"c":"史","q":"Q140753481","d":"Former convent in Greater Manchester, England"},
-{"i":"en84945080","n":"Dixon Fold train derailment","lat":53.53131,"lon":-2.34296,"c":"史","d":"1853 rail accident in the UK"}
+{"i":"en83685835","n":"St Joseph's Convent, Salford","lat":53.5044,"lon":-2.36934,"c":"史","q":"Q140753481","d":"Former convent in Greater Manchester, England","k":["convent"]},
+{"i":"en84945080","n":"Dixon Fold train derailment","lat":53.53131,"lon":-2.34296,"c":"史","q":"Q142697690","d":"1853 rail accident in the UK"}
 ]

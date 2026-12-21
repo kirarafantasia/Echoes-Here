@@ -23,7 +23,7 @@
 {"i":"en43963586","n":"Castlesessagh","lat":54.7083,"lon":-7.5934,"c":"史","q":"Q18159556","d":"Human settlement in Northern Ireland","k":["townland"]},
 {"i":"en43963667","n":"Churchtown, County Tyrone","lat":54.7083,"lon":-7.5934,"c":"史","q":"Q18159558","d":"Townland in County Tyrone, Northern Ireland","k":["townland"]},
 {"i":"en46450614","n":"Crevenish Castle","lat":54.51176,"lon":-7.7452,"c":"史","q":"Q20712835","d":"Ruined bawn castle in County Fermanagh, Northern Ireland","k":["castle"]},
-{"i":"en53912956","n":"Kesh ambush","lat":54.522,"lon":-7.723,"c":"史","q":"Q30323844","y":1984,"d":"1984 ambush in Northern Ireland"},
+{"i":"en53912956","n":"Kesh ambush","lat":54.522,"lon":-7.723,"c":"史","q":"Q30323844","y":1984,"d":"1984 ambush in Northern Ireland","k":["ambush"]},
 {"i":"en69708420","n":"Ederney St Joseph's GAC","lat":54.53068,"lon":-7.6576,"c":"史","q":"Q110517430","d":"Fermanagh-based Gaelic games club","k":["sports club"]},
 {"i":"en71936176","n":"Derg Castle","lat":54.7071,"lon":-7.5966,"c":"史","q":"Q116158232","d":"Historic property in Northern Ireland","k":["castle"]},
 {"i":"en82073676","n":"Aghyaran","lat":54.6797,"lon":-7.70766,"c":"史","q":"Q138002493","d":"Hamlet in Northern Ireland","k":["hamlet"]}

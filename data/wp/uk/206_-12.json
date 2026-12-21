@@ -186,7 +186,7 @@
 {"i":"en60651957","n":"Le Pub","lat":51.58944,"lon":-2.99703,"c":"史","q":"Q65066899","y":1992,"d":"Music venue in Newport, Wales","k":["pub","venue"]},
 {"i":"en60652261","n":"Diverse Vinyl","lat":51.5856,"lon":-2.99555,"c":"史","q":"Q65066913","y":1988,"d":"Record store in Newport, Wales","k":["record shop","venue"]},
 {"i":"en61419913","n":"Newport City Radio","lat":51.59147,"lon":-2.99064,"c":"史","q":"Q85788838","d":"Welsh radio station","k":["radio station"]},
-{"i":"en63250455","n":"CAF Newport","lat":51.5798,"lon":-2.9098,"c":"史","q":"Q96374184","d":"Rolling stock factory in Newport, Wales"},
+{"i":"en63250455","n":"CAF Newport","lat":51.5798,"lon":-2.9098,"c":"史","q":"Q96374184","d":"Rolling stock factory in Newport, Wales","k":["factory"]},
 {"i":"en63643499","n":"Sôr Brook","lat":51.61737,"lon":-2.94165,"c":"史","q":"Q96407409","d":"Tributary of the River Usk in south Wales","k":["stream"]},
 {"i":"en63643696","n":"Olway Brook","lat":51.67668,"lon":-2.88629,"c":"史","q":"Q96397353","k":["river"]},
 {"i":"en63643832","n":"Berthin Brook","lat":51.71066,"lon":-2.90944,"c":"史","q":"Q96373448","k":["tributary"]},
@@ -201,8 +201,9 @@
 {"i":"en78422706","n":"Bitcoin buried in Newport landfill","lat":51.56389,"lon":-2.99833,"c":"史","q":"Q131405192","y":2013,"d":"Cryptocurrency buried in city in Wales","k":["data loss","missing entity"]},
 {"i":"en78437640","n":"Kemeys Inferior","lat":51.6259,"lon":-2.8905,"c":"史","q":"Q107032358","d":"Parish and hamlet in Newport, Wales","k":["human settlement"]},
 {"i":"en78731317","n":"Llanbedr, Newport","lat":51.612,"lon":-2.889,"c":"史","q":"Q107032629","d":"Hamlet in Newport, Wales","k":["suburb"]},
-{"i":"en78799975","n":"Caerleon campus","lat":51.6166,"lon":-2.9618,"c":"史","q":"Q131807940","d":"Grade II listed former university campus in Caerleon, Wales","k":["building complex"]},
+{"i":"en78799975","n":"Caerleon campus","lat":51.6166,"lon":-2.9618,"c":"史","q":"Q131807940","d":"Grade II listed former university campus in Caerleon, Wales","k":["building complex","campus"]},
 {"i":"en79582559","n":"Caerleon pipe burial","lat":51.605,"lon":-2.9475,"c":"史","q":"Q133970874","d":"Second-century Roman grave","k":["grave"]},
 {"i":"en81553761","n":"Pillgwenlly Library","lat":51.57662,"lon":-2.98962,"c":"史","q":"Q47523162","d":"Former library in Newport, Wales","k":["public library"]},
-{"i":"en84317514","n":"Corn Exchange, Newport","lat":51.5897,"lon":-2.9973,"c":"史","q":"Q141552790","d":"Agricultural Building in Newport, Wales","k":["corn exchange"]}
+{"i":"en84317514","n":"Corn Exchange, Newport","lat":51.5897,"lon":-2.9973,"c":"史","q":"Q141552790","d":"Agricultural Building in Newport, Wales","k":["corn exchange"]},
+{"i":"en85068381","n":"The Office Party (mural)","lat":51.5883,"lon":-2.9956,"c":"史","d":"Banksy artwork"}
 ]

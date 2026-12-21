@@ -351,5 +351,8 @@
 {"i":"en84356573","n":"25 Walmgate","lat":53.9572,"lon":-1.077,"c":"史","q":"Q141718592","d":"Listed pub in York, England","k":["building"]},
 {"i":"en84409321","n":"Severus Hill","lat":53.95972,"lon":-1.1175,"c":"史","q":"Q141777413","d":"Hill in York, England","k":["hill"]},
 {"i":"en84489199","n":"Tankard Inn","lat":53.9553,"lon":-1.1939,"c":"史","q":"Q122750638","d":"Pub in North Yorkshire, England","k":["pub"]},
-{"i":"en84506057","n":"The Victoria Vaults","lat":53.9538,"lon":-1.0873,"c":"史","q":"Q136758402","d":"Former pub and music venue in York, England","k":["pub"]}
+{"i":"en84506057","n":"The Victoria Vaults","lat":53.9538,"lon":-1.0873,"c":"史","q":"Q136758402","d":"Former pub and music venue in York, England","k":["pub"]},
+{"i":"en85081367","n":"The Ackhorne","lat":53.9567,"lon":-1.0871,"c":"史","d":"Pub in York, England"},
+{"i":"en85086928","n":"Three-Legged Mare","lat":53.9622,"lon":-1.0843,"c":"史","d":"Listed pub in York, England"},
+{"i":"en85087538","n":"The Hole in the Wall, York","lat":53.9626,"lon":-1.0847,"c":"史","q":"Q137163187","d":"Pub in North Yorkshire, England","k":["pub"]}
 ]

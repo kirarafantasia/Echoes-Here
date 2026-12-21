@@ -209,5 +209,6 @@
 {"i":"en76889261","n":"Troon Lifeboat Station","lat":55.5481,"lon":-4.6813,"c":"史","q":"Q108283791","d":"RNLI Lifeboat station in South Ayrshire, Scotland","k":["lifeboat station"]},
 {"i":"en77096762","n":"Ashgrove Loch","lat":55.66167,"lon":-4.74389,"c":"史","q":"Q126485083","d":"Loch in North Ayrshire, Scotland","k":["lake"]},
 {"i":"en78733051","n":"Irvine Lifeboat Station","lat":55.60469,"lon":-4.69456,"c":"史","q":"Q131572369","d":"Former RNLI lifeboat station in North Ayrshire, Scotland","k":["lifeboat station"]},
-{"i":"en80202658","n":"Dundonald Links","lat":55.58444,"lon":-4.65222,"c":"史","q":"Q2237687","d":"Scottish golf course","k":["golf course"]}
+{"i":"en80202658","n":"Dundonald Links","lat":55.58444,"lon":-4.65222,"c":"史","q":"Q2237687","d":"Scottish golf course","k":["golf course"]},
+{"i":"en85080355","n":"Volunteer Arms, Dalry","lat":55.7083,"lon":-4.7214,"c":"史","d":"Listed pub in North Ayrshire, Scotland"}
 ]
