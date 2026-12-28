@@ -36,7 +36,7 @@
 {"i":"en1337342","n":"Barlow, North Yorkshire","lat":53.75028,"lon":-1.02083,"c":"史","q":"Q2458938","d":"Village and civil parish in North Yorkshire, England","k":["civil parish","village"]},
 {"i":"en1482552","n":"Bootham","lat":53.9637,"lon":-1.0869,"c":"史","q":"Q4943904","d":"Street and area of York, England","k":["neighborhood","street"]},
 {"i":"en1544888","n":"Vanbrugh College, York","lat":53.94778,"lon":-1.05452,"c":"史","q":"Q7913999","d":"College of the University of York, England","k":["residential college"]},
-{"i":"en1608747","n":"University Radio York","lat":53.9482,"lon":-1.054,"c":"史","q":"Q7894904","d":"Radio station in York, England, England","k":["radio station"]},
+{"i":"en1608747","n":"University Radio York","lat":53.9482,"lon":-1.054,"c":"史","q":"Q7894904","d":"Radio station in York, England","k":["radio station"]},
 {"i":"en1623005","n":"Alcuin College, York","lat":53.94927,"lon":-1.04898,"c":"史","q":"Q4713385","d":"College of the University of York, England","k":["residential college"]},
 {"i":"en1623146","n":"Wentworth College, York","lat":53.94613,"lon":-1.05867,"c":"史","q":"Q7983014","d":"College of the University of York, England","k":["residential college"]},
 {"i":"en1651779","n":"Skelton, York","lat":53.9978,"lon":-1.13198,"c":"史","q":"Q4991598","d":"Village and civil parish in North Yorkshire, England","k":["civil parish","village"]},
@@ -332,7 +332,7 @@
 {"i":"en74881290","n":"Bishop Dike","lat":53.833,"lon":-1.128,"c":"史","q":"Q131611988","d":"Watercourse in North Yorkshire, England","k":["watercourse"]},
 {"i":"en75003628","n":"Vice-Chancellor's House","lat":53.94612,"lon":-1.05126,"c":"史","q":"Q123700048","d":"University building","k":["house","university building"]},
 {"i":"en75524865","n":"Grimston, York","lat":53.9557,"lon":-1.0151,"c":"史","q":"Q21002426","d":"Human settlement in England","k":["civil parish","hamlet"]},
-{"i":"en75675193","n":"York Minster fire","lat":53.962,"lon":-1.081,"c":"史","q":"Q124260407","d":"1984 fire in York Minster, England"},
+{"i":"en75675193","n":"York Minster fire","lat":53.962,"lon":-1.081,"c":"史","q":"Q124260407","d":"1984 fire in York Minster, England","k":["structure fire"]},
 {"i":"en76089785","n":"York Community Woodland","lat":53.96,"lon":-1.16,"c":"史","q":"Q130305607","d":"Woodland in Yorkshire, England","k":["woodland"]},
 {"i":"en76560814","n":"Scarborough Bridge, York","lat":53.9612,"lon":-1.0928,"c":"史","q":"Q113256217","d":"Railway bridge in Yorkshire, England","k":["railway bridge"]},
 {"i":"en76625054","n":"The Maltings, York","lat":53.9593,"lon":-1.0879,"c":"史","q":"Q125549668","d":"Pub in North Yorkshire, England","k":["pub"]},
@@ -347,12 +347,11 @@
 {"i":"en80363767","n":"Friargate Quaker Meeting House","lat":53.95693,"lon":-1.08128,"c":"史","q":"Q135427966","d":"Religious building in York, England","k":["religious building"]},
 {"i":"en80442263","n":"St Columba's United Reformed Church, York","lat":53.95544,"lon":-1.08831,"c":"史","q":"Q135359331","d":"Church in York, England","k":["church building"]},
 {"i":"en82024676","n":"Clementhorpe","lat":53.9525,"lon":-1.0823,"c":"史","q":"Q140357222","d":"Suburb and former village in York, England","k":["suburb"]},
-{"i":"en84290931","n":"The Grapes, York","lat":53.9573,"lon":-1.0821,"c":"史","q":"Q141659434","d":"Listed pub in York, England","k":["building"]},
 {"i":"en84356573","n":"25 Walmgate","lat":53.9572,"lon":-1.077,"c":"史","q":"Q141718592","d":"Listed pub in York, England","k":["building"]},
 {"i":"en84409321","n":"Severus Hill","lat":53.95972,"lon":-1.1175,"c":"史","q":"Q141777413","d":"Hill in York, England","k":["hill"]},
 {"i":"en84489199","n":"Tankard Inn","lat":53.9553,"lon":-1.1939,"c":"史","q":"Q122750638","d":"Pub in North Yorkshire, England","k":["pub"]},
 {"i":"en84506057","n":"The Victoria Vaults","lat":53.9538,"lon":-1.0873,"c":"史","q":"Q136758402","d":"Former pub and music venue in York, England","k":["pub"]},
-{"i":"en85081367","n":"The Ackhorne","lat":53.9567,"lon":-1.0871,"c":"史","d":"Pub in York, England"},
-{"i":"en85086928","n":"Three-Legged Mare","lat":53.9622,"lon":-1.0843,"c":"史","d":"Listed pub in York, England"},
-{"i":"en85087538","n":"The Hole in the Wall, York","lat":53.9626,"lon":-1.0847,"c":"史","q":"Q137163187","d":"Pub in North Yorkshire, England","k":["pub"]}
+{"i":"en85081367","n":"The Ackhorne","lat":53.9567,"lon":-1.0871,"c":"史","q":"Q137758761","d":"Pub in York, England","k":["pub"]},
+{"i":"en85087538","n":"The Hole in the Wall, York","lat":53.9626,"lon":-1.0847,"c":"史","q":"Q137163187","d":"Pub in North Yorkshire, England","k":["pub"]},
+{"i":"en85102623","n":"Rook and Gaskill","lat":53.9626,"lon":-1.0847,"c":"史","q":"Q136770886","d":"Pub in York, England","k":["pub"]}
 ]

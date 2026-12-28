@@ -51,7 +51,7 @@
 {"i":"en3726931","n":"Norton United F.C.","lat":53.05074,"lon":-2.17068,"c":"史","q":"Q5213229","y":1989,"d":"Football club","k":["association football club"]},
 {"i":"en3919732","n":"Smallthorne","lat":53.0516,"lon":-2.1733,"c":"史","q":"Q7543702","d":"Area of Stoke-on-Trent, England","k":["civil parish","suburb"]},
 {"i":"en3919775","n":"Wolstanton Rural District","lat":53.03,"lon":-2.22,"c":"史","q":"Q8030438","y":1894,"d":"Former local government area in the UK","k":["rural district"]},
-{"i":"en3936054","n":"Sutton Lane Ends","lat":53.23796,"lon":-2.10611,"c":"史","q":"Q2377069","d":"Village in Cheshire, England","k":["village"]},
+{"i":"en3936054","n":"Sutton Lane Ends","lat":53.238,"lon":-2.106,"c":"史","q":"Q2377069","d":"Village in Cheshire, England","k":["village"]},
 {"i":"en4006725","n":"Longport railway station","lat":53.042,"lon":-2.216,"c":"史","q":"Q2375819","y":1848,"d":"Railway station in Staffordshire, England","k":["railway station"]},
 {"i":"en4055958","n":"Spode Museum","lat":53.005,"lon":-2.186,"c":"史","q":"Q7578774","d":"Pottery-industry museum in Stoke-on-Trent, England","k":["industry museum"]},
 {"i":"en4196480","n":"Rudyard Lake Steam Railway","lat":53.1348,"lon":-2.0821,"c":"史","q":"Q7377723","d":"Miniature heritage railway in England","k":["rideable miniature railway"]},
@@ -243,7 +243,7 @@
 {"i":"en52991231","n":"Ball Green","lat":53.06,"lon":-2.16,"c":"史","q":"Q28530216","d":"Village in Staffordshire, England","k":["village"]},
 {"i":"en53350405","n":"Northwood, Stoke-on-Trent","lat":53.02,"lon":-2.16,"c":"史","q":"Q18088331","d":"Human settlement in England","k":["human settlement"]},
 {"i":"en53350504","n":"Norton Green, Stoke-on-Trent","lat":53.06,"lon":-2.15,"c":"史","q":"Q28859855","d":"Hamlet in Staffordshire, England","k":["hamlet"]},
-{"i":"en54150910","n":"Abbey Hulton United F.C.","lat":53.04038,"lon":-2.1486,"c":"史","q":"Q30116012","y":1947,"d":"Association football club in England","k":["association football club"]},
+{"i":"en54150910","n":"Abbey Hulton United F.C.","lat":53.04028,"lon":-2.14861,"c":"史","q":"Q30116012","y":1947,"d":"Association football club in England","k":["association football club"]},
 {"i":"en54448997","n":"Packmoor","lat":53.08,"lon":-2.21,"c":"史","q":"Q31765662","d":"Village in Staffordshire, England","k":["suburb"]},
 {"i":"en54449071","n":"Pitts Hill","lat":53.0683,"lon":-2.2003,"c":"史","q":"Q31765307","d":"Village in Staffordshire, England","k":["human settlement"]},
 {"i":"en54464738","n":"Sandyford, Staffordshire","lat":53.06,"lon":-2.22,"c":"史","q":"Q31997541","d":"Human settlement in England","k":["human settlement"]},
@@ -277,5 +277,7 @@
 {"i":"en82474071","n":"Newcastle-under-Lyme power station","lat":53.00806,"lon":-2.22694,"c":"史"},
 {"i":"en82474079","n":"Hanley power station","lat":53.01722,"lon":-2.1725,"c":"史"},
 {"i":"en83144356","n":"Holy Trinity Church, Congleton","lat":53.15337,"lon":-2.18375,"c":"史","q":"Q105093816","d":"Church in England","k":["church building"]},
-{"i":"en83708631","n":"North Staffordshire (district)","lat":53.0234,"lon":-2.1754,"c":"史","q":"Q140626367","d":"Proposed unitary authority area in England","k":["unitary authority area"]}
+{"i":"en83708631","n":"North Staffordshire (district)","lat":53.0234,"lon":-2.1754,"c":"史","q":"Q140626367","d":"Proposed unitary authority area in England","k":["unitary authority area"]},
+{"i":"en85121571","n":"Basford and Hartshill (ward)","lat":53.013,"lon":-2.20761,"c":"史","d":"Electoral ward in Staffordshire, England"},
+{"i":"en85137926","n":"Abbey Hulton (ward)","lat":53.03337,"lon":-2.13643,"c":"史","d":"Electoral ward in Staffordshire, England"}
 ]

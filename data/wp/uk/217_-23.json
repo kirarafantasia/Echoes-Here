@@ -103,7 +103,7 @@
 {"i":"en85059775","n":"Tullinespick","lat":54.25806,"lon":-5.65806,"c":"史","q":"Q104364273","d":"Townland in County Down, Northern Ireland","k":["townland"]},
 {"i":"en85059815","n":"Whigamstown","lat":54.2775,"lon":-5.69667,"c":"史","q":"Q104361466","d":"Townland in County Down, Northern Ireland","k":["townland"]},
 {"i":"en85065346","n":"Grangewalls","lat":54.28194,"lon":-5.67194,"c":"史","q":"Q104363939","d":"Townland in County Down, Northern Ireland","k":["townland"]},
-{"i":"en85065361","n":"Lisoid","lat":54.26,"lon":-5.68583,"c":"史","d":"Townland in County Down, Northern Ireland"},
+{"i":"en85065361","n":"Lisoid","lat":54.26,"lon":-5.68583,"c":"史","q":"Q104363874","d":"Townland in County Down, Northern Ireland","k":["townland"]},
 {"i":"en85065371","n":"Island Henry","lat":54.265,"lon":-5.64972,"c":"史","d":"Townland in County Down, Northern Ireland"},
 {"i":"en85065395","n":"Strand, County Down","lat":54.26722,"lon":-5.65,"c":"史","q":"Q104364241","d":"Townland in County Down, Northern Ireland","k":["townland"]}
 ]

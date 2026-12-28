@@ -257,7 +257,7 @@
 {"i":"en14650830","n":"Department of Materials Science and Metallurgy, University of Cambridge","lat":52.2036,"lon":0.1201,"c":"史","q":"Q5260390","d":"Department of the University of Cambridge","k":["academic institution"]},
 {"i":"en14806305","n":"Audley End Railway","lat":52.0193,"lon":0.2176,"c":"史","q":"Q4820054","d":"Miniature railway in Essex, England","k":["rideable miniature railway"]},
 {"i":"en15401004","n":"St John's Innovation Centre","lat":52.2351,"lon":0.1536,"c":"史","q":"Q7593599","y":1987,"d":"Business incubator in Cambridge, United Kingdom","k":["business incubator","business park"]},
-{"i":"en15408174","n":"Lauterpacht Centre for International Law","lat":52.2019,"lon":0.1038,"c":"史","q":"Q6502068","y":1985,"d":"Law faculty at the University of Cambridge","k":["organization"]},
+{"i":"en15408174","n":"Lauterpacht Centre for International Law","lat":52.2019,"lon":0.1038,"c":"史","q":"Q6502068","y":1985,"d":"Law faculty research centre at the University of Cambridge","k":["organization"]},
 {"i":"en15652990","n":"St John's College School","lat":52.20972,"lon":0.10586,"c":"史","q":"Q7593587","y":1661,"d":"Private preparatory school in Cambridge, Cambridgeshire, England","k":["boarding school","independent school"]},
 {"i":"en16882581","n":"Department of Chemical Engineering and Biotechnology, University of Cambridge","lat":52.20921,"lon":0.08582,"c":"史","q":"Q5025585","d":"Department of the University of Cambridge","k":["academic department"]},
 {"i":"en16901104","n":"Lord's Bridge railway station","lat":52.1706,"lon":0.0389,"c":"史","q":"Q15242876","y":1862,"d":"Former railway station in Cambridgeshire, England","k":["railway station"]},
@@ -480,6 +480,6 @@
 {"i":"en78534900","n":"Grantchester Woodland Railway","lat":52.19473,"lon":0.09675,"c":"史","q":"Q131632145","d":"Miniature railway in Cambridgeshire, England"},
 {"i":"en80216783","n":"Latham-Scott Boathouse","lat":52.21093,"lon":0.13183,"c":"史","q":"Q135117093","d":"Boathouse in Cambridge, England","k":["boathouse"]},
 {"i":"en80283956","n":"Cambridge Community Kitchen","lat":52.20736,"lon":0.12945,"c":"史","q":"Q135268310","d":"Volunteer-run free food service in Cambridge, UK","k":["organization"]},
-{"i":"en84760047","n":"The Temple, Abington","lat":52.12432,"lon":0.22125,"c":"史","d":"Grade II listed former gatehouse and historic site in Cambridgeshire, England"},
+{"i":"en84760047","n":"The Temple, Abington","lat":52.12432,"lon":0.22125,"c":"史","q":"Q142859439","d":"Grade II listed former gatehouse and historic site in Cambridgeshire, England","k":["building"]},
 {"i":"en85040767","n":"Wandlebury House","lat":52.15861,"lon":0.1825,"c":"史","d":"Building"}
 ]

@@ -792,5 +792,6 @@
 {"i":"en81612990","n":"Duke Street, Liverpool","lat":53.4014,"lon":-2.9832,"c":"史","q":"Q137177264","d":"Road in Liverpool, England","k":["street"]},
 {"i":"en82163285","n":"South Scotland (Liverpool ward)","lat":53.4098,"lon":-2.9776,"c":"史","q":"Q138529426","d":"Former ward in England","k":["former administrative territorial entity","ward or electoral division of the United Kingdom"]},
 {"i":"en82889336","n":"Capenhurst nuclear site","lat":53.26389,"lon":-2.95278,"c":"史","q":"Q139499989","d":"Uranium enrichment facility in Cheshire, England","k":["uranium enrichment plant"]},
-{"i":"en83822116","n":"Wolstenholme Creative Space","lat":53.40217,"lon":-2.98205,"c":"史","q":"Q140772591","y":2009,"d":"Former art space in Liverpool","k":["art gallery","not-for-profit arts organization"]}
+{"i":"en83822116","n":"Wolstenholme Creative Space","lat":53.40217,"lon":-2.98205,"c":"史","q":"Q140772591","y":2009,"d":"Former art space in Liverpool","k":["art gallery","not-for-profit arts organization"]},
+{"i":"en85146777","n":"The Belvedere, Liverpool","lat":53.4002,"lon":-2.9696,"c":"史","d":"Listed pub in Merseyside, England"}
 ]

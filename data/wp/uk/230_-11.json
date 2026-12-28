@@ -40,5 +40,6 @@
 {"i":"en65660173","n":"Macduff (Banff) railway station","lat":57.6594,"lon":-2.5061,"c":"史","q":"Q101003883","y":1860,"d":"Disused railway station in Macduff, Aberdeenshire","k":["former railway station"]},
 {"i":"en76523456","n":"Banff and Macduff Lifeboat Station","lat":57.66297,"lon":-2.51153,"c":"史","q":"Q125319367","d":"Former RNLI lifeboat station in Aberdeenshire, Scotland","k":["house"]},
 {"i":"en78391155","n":"Malvern, Portsoy","lat":57.68414,"lon":-2.69068,"c":"史","q":"Q131378643","d":"Building in Portsoy, Scotland","k":["historic site"]},
-{"i":"en79957996","n":"Links Bay","lat":57.68471,"lon":-2.68334,"c":"史","q":"Q111971331","k":["bay"]}
+{"i":"en79957996","n":"Links Bay","lat":57.68471,"lon":-2.68334,"c":"史","q":"Q111971331","k":["bay"]},
+{"i":"en85112747","n":"Rothiemay Castle","lat":57.52378,"lon":-2.74643,"c":"史","q":"Q9705682","d":"Scottish castle","k":["castle"]}
 ]

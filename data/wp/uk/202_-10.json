@@ -142,7 +142,7 @@
 {"i":"en23421954","n":"Black Head, Dorset","lat":50.6376,"lon":-2.3875,"c":"史","q":"Q4920899","d":"Headland in Dorset, England","k":["headland"]},
 {"i":"en23433624","n":"Swyre Head, Lulworth","lat":50.6238,"lon":-2.2851,"c":"史","q":"Q2373444","d":"Hill and sea cliff in Dorset, England","k":["cliff","headland"]},
 {"i":"en23535750","n":"St Oswald's Bay","lat":50.6207,"lon":-2.269,"c":"史","q":"Q7595004","d":"English natural landscape","k":["bay"]},
-{"i":"en23535787","n":"Dungy Head","lat":50.6189,"lon":-2.2611,"c":"史","q":"Q5315237","k":["promontory"]},
+{"i":"en23535787","n":"Dungy Head","lat":50.6189,"lon":-2.2611,"c":"史","q":"Q5315237","d":"Coastal promontory in Dorset, England","k":["promontory"]},
 {"i":"en23563725","n":"Balaclava Bay","lat":50.5665,"lon":-2.4267,"c":"史","q":"Q16837215","d":"Bay in Dorset, England","k":["bay"]},
 {"i":"en23596424","n":"Jordan Hill, Dorset","lat":50.639,"lon":-2.428,"c":"史","q":"Q6276610","d":"Hill in Dorset, England","k":["hill"]},
 {"i":"en23613472","n":"Furzy Cliff","lat":50.6352,"lon":-2.4275,"c":"史","q":"Q5509868","d":"Geological formation in Dorset, England","k":["cliff"]},

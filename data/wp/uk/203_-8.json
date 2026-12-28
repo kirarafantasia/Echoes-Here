@@ -103,7 +103,7 @@
 {"i":"en18802689","n":"Oak Academy","lat":50.7626,"lon":-1.9203,"c":"史","q":"Q7074174","y":2012,"d":"Academy in Bournemouth, Dorset, England","k":["academy school","secondary school"]},
 {"i":"en19540651","n":"Moyles Court School","lat":50.87584,"lon":-1.77345,"c":"史","q":"Q66225283","y":1949,"d":"School in Hampshire, England","k":["boarding school","independent school"]},
 {"i":"en19758672","n":"RAF Sopley","lat":50.779,"lon":-1.771,"c":"史","q":"Q7275573","d":"Military base in England","k":["Royal Air Force station"]},
-{"i":"en19872549","n":"Plowman's Railroad","lat":50.7798,"lon":-1.8715,"c":"史","q":"Q7205189","k":["railway company"]},
+{"i":"en19872549","n":"Plowman's Railroad","lat":50.7798,"lon":-1.8715,"c":"史","q":"Q7205189","d":"Miniature railway in Dorset, England","k":["railway company"]},
 {"i":"en20940439","n":"Bagnum","lat":50.82357,"lon":-1.75524,"c":"史","q":"Q4842049","d":"Hamlet in Hampshire, England","k":["village"]},
 {"i":"en21546490","n":"Hot Radio","lat":50.7571,"lon":-1.9238,"c":"史","q":"Q5910268","y":2008,"d":"Radio station in England","k":["radio station"]},
 {"i":"en22120824","n":"Burton, Dorset","lat":50.7525,"lon":-1.7651,"c":"史","q":"Q2080049","d":"Village in Dorset, England","k":["village"]},

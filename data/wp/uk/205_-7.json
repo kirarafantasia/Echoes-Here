@@ -106,7 +106,7 @@
 {"i":"en53800833","n":"Watts Bank","lat":51.492,"lon":-1.525,"c":"史","q":"Q48772266","d":"Nature reserve in Berkshire, England","k":["nature reserve"]},
 {"i":"en63392129","n":"Leverton, Berkshire","lat":51.428,"lon":-1.522,"c":"史","q":"Q6535321","d":"Hamlet in Berkshire, England","k":["hamlet"]},
 {"i":"en68697326","n":"Ludgershall railway station, Wiltshire","lat":51.2548,"lon":-1.6215,"c":"史","q":"Q108684979","y":1882,"d":"Former railway station in England","k":["railway station"]},
-{"i":"en69341743","n":"Hungerford police murders","lat":51.42556,"lon":-1.50111,"c":"史","q":"Q109973764","d":"Police murders in Berkshire, England"},
+{"i":"en69341743","n":"Hungerford police murders","lat":51.42556,"lon":-1.50111,"c":"史","q":"Q109973764","d":"Police murders in Berkshire, England","k":["murder"]},
 {"i":"en70233285","n":"Hungerford Rural District","lat":51.4131,"lon":-1.5114,"c":"史","q":"Q111949756","d":"History of Berkshire","k":["rural district"]},
 {"i":"en81670708","n":"Corunna Barracks","lat":51.2531,"lon":-1.6344,"c":"史","q":"Q136933284","d":"Military installation in Ludgershall, Wiltshire, England","k":["barracks"]}
 ]

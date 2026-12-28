@@ -271,7 +271,7 @@
 {"i":"en34407178","n":"Laird School of Art","lat":53.39473,"lon":-3.03341,"c":"史","q":"Q6474082","y":1871,"d":"Former art school in Birkenhead, England","k":["school"]},
 {"i":"en34566789","n":"Peerless Brewing Company","lat":53.3983,"lon":-3.0255,"c":"史","q":"Q15265817","y":2009,"d":"Brewery in Birkenhead, Wirral, England","k":["company"]},
 {"i":"en34975044","n":"SS Douglas (1889)","lat":53.38333,"lon":-3.01667,"c":"史","q":"Q7393499","d":"Isle of Man Steam Packet Company packet steamer","k":["steamship"]},
-{"i":"en35015248","n":"SS Mona (1878)","lat":53.45,"lon":-3.03333,"c":"史","q":"Q11708233","k":["steamship"]},
+{"i":"en35015248","n":"SS Mona (1878)","lat":53.45,"lon":-3.03333,"c":"史","q":"Q11708233","d":"1878 packet steamer ship","k":["steamship"]},
 {"i":"en35539361","n":"Calday Grange Grammar School","lat":53.3675,"lon":-3.163,"c":"史","q":"Q5018974","y":1636,"d":"Boys grammar school, Wirral, England","k":["academy school","boys' school"]},
 {"i":"en36347919","n":"2012 Women's British Open","lat":53.3875,"lon":-3.185,"c":"史","q":"Q4627294","y":2012,"d":"Golf tournament","k":["Women's British Open"]},
 {"i":"en37284312","n":"Radio Wirral","lat":53.41359,"lon":-3.09223,"c":"史","q":"Q4643889","d":"British local radio station","k":["radio station","venue"]},

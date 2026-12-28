@@ -33,7 +33,7 @@
 {"i":"en62916544","n":"Bridlington Hospital","lat":54.0868,"lon":-0.2159,"c":"史","q":"Q30293004","y":1989,"d":"Hospital in the East Riding of Yorkshire, England","k":["hospital","medical organization"]},
 {"i":"en62917143","n":"Lloyd Hospital","lat":54.0863,"lon":-0.202,"c":"史","q":"Q84179048","y":1868,"d":"Hospital in the East Riding of Yorkshire, England","k":["hospital"]},
 {"i":"en62917822","n":"Avenue Hospital","lat":54.0935,"lon":-0.2119,"c":"史","q":"Q84179494","y":1932,"d":"Former hospital in the East Riding of Yorkshire, England","k":["hospital"]},
-{"i":"en69227282","n":"Coastal erosion in Yorkshire","lat":54.149,"lon":-0.088,"c":"史","q":"Q124881240","d":"Erosion of the Yorkshire coastline, England"},
+{"i":"en69227282","n":"Coastal erosion in Yorkshire","lat":54.149,"lon":-0.088,"c":"史","q":"Q124881240","d":"Erosion of the Yorkshire coastline, England","k":["aspect in a geographic region"]},
 {"i":"en70678344","n":"Our Lady and St Peter's Church, Bridlington","lat":54.0863,"lon":-0.1927,"c":"史","q":"Q112039627","d":"Church in Bridlington, England","k":["Catholic church building"]},
 {"i":"en77358606","n":"Barmston Lifeboat Station","lat":54.01075,"lon":-0.21375,"c":"史","q":"Q127600534","y":1884,"d":"Former RNLI lifeboat station in the East Riding of Yorkshire, England","k":["lifeboat station"]},
 {"i":"en83649549","n":"Bridlington Harbour","lat":54.0806,"lon":-0.1892,"c":"史","q":"Q105453576","d":"Harbour in Bridlington, East Riding of Yorkshire, England","k":["harbor"]}

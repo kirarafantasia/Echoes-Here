@@ -33,5 +33,6 @@
 {"i":"en37899009","n":"Altanagh","lat":54.55869,"lon":-7.01691,"c":"史","q":"Q4736149","d":"Townland in County Tyrone, Northern Ireland","k":["townland"]},
 {"i":"en37976397","n":"Glenmacoffer","lat":54.6998,"lon":-7.1906,"c":"史","q":"Q5568603","d":"Townland in County Tyrone, Northern Ireland","k":["townland"]},
 {"i":"en52049090","n":"Ballygawley land mine attack","lat":54.52833,"lon":-7.21083,"c":"聞","q":"Q28232498","y":1983,"d":"1983 IRA attack in Northern Ireland","k":["attack"]},
-{"i":"en53844332","n":"Altnaveigh landmine attack","lat":54.52833,"lon":-7.21083,"c":"聞","q":"Q30323835","y":1981,"d":"1981 IRA attack in Northern Ireland","k":["attack"]}
+{"i":"en53844332","n":"Altnaveigh landmine attack","lat":54.52833,"lon":-7.21083,"c":"聞","q":"Q30323835","y":1981,"d":"1981 IRA attack in Northern Ireland","k":["attack"]},
+{"i":"en85112401","n":"St Columbkille's Church of Ireland, Carrickmore","lat":54.59661,"lon":-7.05142,"c":"史","d":"Church of Ireland church in County Tyrone, Northern Ireland"}
 ]

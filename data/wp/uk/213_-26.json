@@ -61,7 +61,7 @@
 {"i":"en76047963","n":"D'Olier Street (restaurant)","lat":53.34597,"lon":-6.25713,"c":"史","q":"Q124650770","d":"Restaurant in Dublin, Ireland","k":["restaurant"]},
 {"i":"en77476212","n":"The Cobblestone","lat":53.34986,"lon":-6.27782,"c":"史","q":"Q131191440","d":"Irish traditional music bar in Smithfield, Dublin","k":["venue"]},
 {"i":"en78014426","n":"Kilmainham Mills","lat":53.3416,"lon":-6.3066,"c":"史","q":"Q130542495","d":"Former mill in Dublin, Ireland","k":["watermill"]},
-{"i":"en79183997","n":"1845 Royal Canal disaster","lat":53.37976,"lon":-6.40549,"c":"史","q":"Q132745944","d":"19th-century canal accident in Ireland"},
+{"i":"en79183997","n":"1845 Royal Canal disaster","lat":53.37976,"lon":-6.40549,"c":"史","q":"Q132745944","d":"19th-century canal accident in Ireland","k":["disaster"]},
 {"i":"en79941213","n":"The Button Factory","lat":53.34492,"lon":-6.26459,"c":"史","q":"Q134581589","d":"Music venue in Dublin, Ireland","k":["arts venue"]},
 {"i":"en79963585","n":"Forbidden Fruit (festival)","lat":53.34328,"lon":-6.30021,"c":"史","q":"Q134600309","d":"Annual music festival held in Dublin, Ireland","k":["recurring event"]},
 {"i":"en80066713","n":"Church of St Michael le Pole","lat":53.3416,"lon":-6.2683,"c":"史","q":"Q134836664","d":"Former 7th century Christian church in Dublin, Ireland","k":["church building"]},
@@ -92,5 +92,6 @@
 {"i":"en84246693","n":"Rutland Fountain, Merrion Square","lat":53.34039,"lon":-6.25125,"c":"史","q":"Q141611627","d":"Fountain in Dublin, Ireland"},
 {"i":"en84605129","n":"Papal Cross, Dublin","lat":53.356,"lon":-6.3287,"c":"史","q":"Q142693142","d":"Freestanding cross in Phoenix Park"},
 {"i":"en84692739","n":"Kilbride GAA (Meath)","lat":53.45325,"lon":-6.39677,"c":"史","q":"Q141991580","d":"Gaelic football club in County Meath, Ireland","k":["gaelic games team"]},
-{"i":"en84694824","n":"Wellington Street, Dublin","lat":53.35605,"lon":-6.26787,"c":"史","q":"Q142571199","d":"Street in Dublin, Ireland"}
+{"i":"en84694824","n":"Wellington Street, Dublin","lat":53.35605,"lon":-6.26787,"c":"史","q":"Q142571199","d":"Street in Dublin, Ireland"},
+{"i":"en85111869","n":"Ballymun Library","lat":53.3904,"lon":-6.26776,"c":"史","q":"Q143185100","d":"Library in Ballymun, Dublin, Ireland"}
 ]

@@ -70,7 +70,7 @@
 {"i":"en62526206","n":"St Lawrence's Church, Dingwall","lat":57.59708,"lon":-4.42386,"c":"史","q":"Q80117727","d":"Church in Ross-Shire, Scotland","k":["church building"]},
 {"i":"en63111666","n":"Ross Memorial Hospital","lat":57.5944,"lon":-4.4176,"c":"史","q":"Q85797953","y":1873,"d":"Hospital in Highland, Scotland","k":["hospital"]},
 {"i":"en64161826","n":"River Averon","lat":57.6811,"lon":-4.2507,"c":"史","q":"Q24659669","d":"River in Scotland","k":["river"]},
-{"i":"en65741688","n":"GlenWyvis distillery","lat":57.61482,"lon":-4.45661,"c":"史","q":"Q101497153","y":2015,"k":["business"]},
+{"i":"en65741688","n":"GlenWyvis distillery","lat":57.61482,"lon":-4.45661,"c":"史","q":"Q101497153","y":2015,"d":"UK business","k":["business"]},
 {"i":"en70396247","n":"Munlochy railway station","lat":57.5495,"lon":-4.2642,"c":"史","q":"Q111914872","y":1894,"d":"Disused railway station in Munlochy, Ross and Cromarty","k":["railway station"]},
 {"i":"en70479465","n":"Redcastle railway station","lat":57.5278,"lon":-4.3691,"c":"史","q":"Q111915094","y":1894,"d":"Disused railway station in Killearnan, Ross and Cromarty","k":["railway station"]},
 {"i":"en72157806","n":"Killearnan","lat":57.51306,"lon":-4.37796,"c":"史","q":"Q65515923","d":"Civil parish in the Black Isle, Ross and Cromarty, Scotland","k":["civil parish"]},

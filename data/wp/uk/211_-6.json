@@ -129,7 +129,7 @@
 {"i":"en6017714","n":"Draycott, Derbyshire","lat":52.89442,"lon":-1.34147,"c":"史","q":"Q5306084","d":"Village in England","k":["village"]},
 {"i":"en6018559","n":"Draycott and Church Wilne","lat":52.896,"lon":-1.346,"c":"史","q":"Q2345100","d":"Civil parish in England","k":["civil parish"]},
 {"i":"en6021478","n":"Derby bus station","lat":52.9211,"lon":-1.47344,"c":"史","q":"Q5261527","d":"Bus station in Derby, England","k":["bus station"]},
-{"i":"en6055937","n":"Melbourne line","lat":52.829,"lon":-1.415,"c":"史","q":"Q6811825","y":1868,"d":"Rail line in Derbyshire, Leicestershire","k":["railway line"]},
+{"i":"en6055937","n":"Melbourne line","lat":52.829,"lon":-1.415,"c":"史","q":"Q6811825","y":1868,"d":"Former railway line in England","k":["railway line"]},
 {"i":"en6327981","n":"Osgathorpe","lat":52.77139,"lon":-1.36408,"c":"史","q":"Q7106521","d":"Village in England","k":["civil parish","village"]},
 {"i":"en6592123","n":"Derby School","lat":52.9202,"lon":-1.4766,"c":"史","q":"Q5261507","y":1160,"d":"Former school in Derby, England","k":["former educational institution","grammar school"]},
 {"i":"en7137374","n":"Derby Litchurch Lane Works","lat":52.906,"lon":-1.459,"c":"史","q":"Q5261424","y":1840,"d":"Railway rolling stock factory in Derbyshire, England","k":["railway workshop"]},
@@ -352,5 +352,6 @@
 {"i":"en78133570","n":"Stonebow Village","lat":52.777,"lon":-1.265,"c":"史","q":"Q76953120","d":"Civil parish in Leicestershire, England","k":["civil parish"]},
 {"i":"en80324691","n":"FCV Grace Dieu","lat":52.7576,"lon":-1.3523,"c":"史","q":"Q135350313","d":"Association football club in England","k":["association football club"]},
 {"i":"en80650717","n":"Greatest Gathering","lat":52.9059,"lon":-1.4589,"c":"史","q":"Q135916090","d":"2025 railway exhibition in Derby, England","k":["planned event"]},
-{"i":"en83707002","n":"Derbyshire South","lat":52.9232,"lon":-1.474,"c":"史","q":"Q140600789","d":"Proposed unitary authority area in England","k":["unitary authority area"]}
+{"i":"en83707002","n":"Derbyshire South","lat":52.9232,"lon":-1.474,"c":"史","q":"Q140600789","d":"Proposed unitary authority area in England","k":["unitary authority area"]},
+{"i":"en85141181","n":"Long Eaton Library","lat":52.89583,"lon":-1.27278,"c":"史","d":"Historic building in Debryshire, England"}
 ]

@@ -113,7 +113,7 @@
 {"i":"en3842684","n":"Seaham Red Star F.C.","lat":54.84347,"lon":-1.36389,"c":"史","q":"Q7440480","y":1973,"d":"Association football club in England","k":["association football club"]},
 {"i":"en3865399","n":"Farringdon Community Academy","lat":54.87292,"lon":-1.42754,"c":"史","q":"Q5436288","y":2013,"d":"Academy in Farringdon, Tyne and Wear, England","k":["academy school","secondary school"]},
 {"i":"en3883261","n":"Sunderland Central","lat":54.904,"lon":-1.381,"c":"史","q":"Q988171","y":2010,"d":"UK Parliament constituency (since 2010)","k":["constituency of the House of Commons"]},
-{"i":"en3922480","n":"Sunderland A.F.C. Women","lat":54.82083,"lon":-1.45583,"c":"史","q":"Q7639686","y":1989,"d":"Football club","k":["women's association football club","women's association football team"]},
+{"i":"en3922480","n":"Sunderland A.F.C. Women","lat":54.82083,"lon":-1.45583,"c":"史","q":"Q7639686","y":1989,"d":"Football club in Hetton-le-Hole","k":["women's association football club","women's association football team"]},
 {"i":"en3950415","n":"Academy of Light","lat":54.94353,"lon":-1.38968,"c":"史","q":"Q4671473","y":2003,"k":["training ground","venue"]},
 {"i":"en4444315","n":"Murton A.F.C.","lat":54.81282,"lon":-1.38895,"c":"史","q":"Q6939752","y":1891,"d":"Association football club in England","k":["association football club"]},
 {"i":"en4499885","n":"Sunderland High School","lat":54.8975,"lon":-1.38,"c":"史","q":"Q7639726","y":1883,"d":"Private school in Sunderland, Tyne and Wear, England","k":["high school"]},
@@ -293,5 +293,6 @@
 {"i":"en81380159","n":"Mackem Shibboleth","lat":54.9052,"lon":-1.3901,"c":"史","q":"Q137324450","d":"Public Art in Sunderland, Tyne and Wear, England","k":["mural"]},
 {"i":"en82168259","n":"Harton Down Hill","lat":54.98258,"lon":-1.39214,"c":"史","q":"Q138026031","d":"Protected area in Tyne and Wear, England","k":["site of special scientific interest"]},
 {"i":"en82544877","n":"All Saints' Church, Penshaw","lat":54.87883,"lon":-1.48834,"c":"史","q":"Q138683953","d":"Church in Sunderland, Tyne and Wear","k":["building"]},
+{"i":"en83913260","n":"Pop Recs","lat":54.90799,"lon":-1.37644,"c":"史","d":"Music and arts venue in Sunderland, England"},
 {"i":"en84691180","n":"Dene Holme","lat":54.757,"lon":-1.293,"c":"史","q":"Q141990402","d":"English country house in County Durham","k":["English country house"]}
 ]

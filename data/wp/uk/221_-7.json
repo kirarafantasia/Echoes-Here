@@ -76,5 +76,5 @@
 {"i":"en76807762","n":"Boulmer Lifeboat Station","lat":55.42,"lon":-1.58222,"c":"史","q":"Q125965979","d":"Independent lifeboat station in Northumberland, England","k":["lifeboat station"]},
 {"i":"en77206921","n":"Amble Lifeboat Station","lat":55.33644,"lon":-1.58167,"c":"史","q":"Q108283805","d":"RNLI Lifeboat station in Northumberland, England","k":["lifeboat station"]},
 {"i":"en78026895","n":"Craster Lifeboat Station","lat":55.47267,"lon":-1.59406,"c":"史","q":"Q108283807","d":"RNLI Lifeboat station in Northumberland, England","k":["lifeboat station"]},
-{"i":"en78528213","n":"Pinnace No. 1386 sinking","lat":55.338,"lon":-1.567,"c":"史","q":"Q135642312","d":"Boat sinking in North-East England"}
+{"i":"en78528213","n":"Pinnace No. 1386 sinking","lat":55.338,"lon":-1.567,"c":"史","q":"Q135642312","d":"Boat sinking in North-East England","k":["sinking"]}
 ]

@@ -138,7 +138,7 @@
 {"i":"en50526931","n":"Aldbrough Beck","lat":54.48764,"lon":-1.56606,"c":"史","q":"Q24993837","d":"Stream in North Yorkshire, England","k":["river"]},
 {"i":"en50550619","n":"Killerby, North Yorkshire","lat":54.361,"lon":-1.599,"c":"史","q":"Q19802955","d":"Civil parish in North Yorkshire, England","k":["civil parish"]},
 {"i":"en51725542","n":"Bedale Leech House","lat":54.28918,"lon":-1.58959,"c":"史","q":"Q28035340","d":"Leech livestck house in Bedale, North Yorkshire, England","k":["building"]},
-{"i":"en58089443","n":"Catterick Bridge explosion","lat":54.39175,"lon":-1.65345,"c":"史","q":"Q60741314","d":"1944 railway explosion in North Yorkshire, England"},
+{"i":"en58089443","n":"Catterick Bridge explosion","lat":54.39175,"lon":-1.65345,"c":"史","q":"Q60741314","d":"1944 railway explosion in North Yorkshire, England","k":["explosion"]},
 {"i":"en60343389","n":"Masons Gin","lat":54.2942,"lon":-1.5755,"c":"史","q":"Q65086603","d":"Company based in North Yorkshire, England","k":["alcohol brand"]},
 {"i":"en62929665","n":"Friary Community Hospital","lat":54.4051,"lon":-1.7386,"c":"史","q":"Q30293115","y":1999,"d":"Hospital in North Yorkshire, England","k":["hospital","medical organization"]},
 {"i":"en62930334","n":"Victoria Hospital, Richmond","lat":54.4062,"lon":-1.7364,"c":"史","q":"Q84236260","y":1899,"d":"Hospital in North Yorkshire, England","k":["hospital"]},

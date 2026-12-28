@@ -547,5 +547,6 @@
 {"i":"en81536219","n":"Royal Blackheath Golf Club","lat":51.44558,"lon":0.05556,"c":"史","q":"Q14289218","d":"Golf club located in London, England","k":["golf club","golf course"]},
 {"i":"en82626408","n":"Holy Trinity Woolwich","lat":51.49211,"lon":0.06872,"c":"史","q":"Q138775942","d":"Former church in Woolwich, England","k":["church building"]},
 {"i":"en82672471","n":"Deus Lunus statue, Royal Arsenal","lat":51.4923,"lon":0.0694,"c":"史","q":"Q138789765","d":"Roman sculpture in London","k":["sculpture"]},
-{"i":"en82788344","n":"Pilot Inn","lat":51.49622,"lon":0.01027,"c":"史","q":"Q138817347","d":"Pub and restaurant in London, England","k":["hotel","pub"]}
+{"i":"en82788344","n":"Pilot Inn","lat":51.49622,"lon":0.01027,"c":"史","q":"Q138817347","d":"Pub and restaurant in London, England","k":["hotel","pub"]},
+{"i":"en85147291","n":"The Black Boy, Avery Hill","lat":51.4457,"lon":0.0846,"c":"史","d":"Pub in the Royal Borough of Greenwich, England"}
 ]

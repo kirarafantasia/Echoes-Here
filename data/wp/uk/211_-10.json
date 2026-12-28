@@ -112,5 +112,6 @@
 {"i":"en77732386","n":"Blore, Newcastle-under-Lyme","lat":52.908,"lon":-2.416,"c":"史","q":"Q130004684","d":"Hamlet in Staffordshire, England","k":["hamlet"]},
 {"i":"en78713774","n":"Chetwynd Aston","lat":52.75503,"lon":-2.36752,"c":"史","q":"Q21097108","d":"Village in England","k":["civil parish","hamlet"]},
 {"i":"en78715743","n":"Chetwynd End","lat":52.77299,"lon":-2.38095,"c":"史","q":"Q131830764","d":"Suburb of Newport in Shropshire, England","k":["suburb"]},
-{"i":"en80944956","n":"Gnosall Heath","lat":52.77997,"lon":-2.26164,"c":"史","q":"Q87064962","d":"Village in Staffordshire, England","k":["village"]}
+{"i":"en80944956","n":"Gnosall Heath","lat":52.77997,"lon":-2.26164,"c":"史","q":"Q87064962","d":"Village in Staffordshire, England","k":["village"]},
+{"i":"en85109881","n":"Anchor Inn, High Offley","lat":52.82765,"lon":-2.33507,"c":"史","q":"Q133253706","d":"Pub in Staffordshire, England","k":["pub"]}
 ]
